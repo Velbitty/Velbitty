@@ -11,7 +11,7 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 new vm.Script(script);
 const dictionaries=script.slice(script.indexOf('const ORIGINAL='),script.indexOf('let language='));
 const context=vm.createContext({});
-vm.runInContext(dictionaries+';this.data={ORIGINAL,UI,PROJECTS,ASSETS};',context);
+vm.runInContext(dictionaries+';this.data={ORIGINAL,UI,PROJECTS,ASSETS,ADDITIONS};',context);
 const {ORIGINAL,UI,PROJECTS,ASSETS}=context.data;
 for(const name of ['coast','botanical']){
  assert(ASSETS[name].startsWith('data:image/webp;base64,'),'Photograph must be available offline');
@@ -19,21 +19,33 @@ for(const name of ['coast','botanical']){
 }
 const languages=['ko','en','ja','zh','fr','es'];
 assert.deepEqual(Object.keys(ORIGINAL).sort(),languages.slice().sort());
-assert.equal(PROJECTS.length,8);
-assert.deepEqual(Array.from(PROJECTS,p=>p.repo),['Illustracy','Scanner','Chordity','efx','Upscaly','Film_Sim','MacGuard','Photo_Scorer']);
+assert.equal(PROJECTS.length,9);
+assert.deepEqual(Array.from(PROJECTS,p=>p.repo),['Illustracy','Scanner','Chordity','efx','Upscaly','Film_Sim','MacGuard','Photo_Scorer','Posty']);
 const required=[...html.matchAll(/data-ui="([^"]+)"/g)].map(m=>m[1]).filter(key=>!key.includes('${'));
 const uiKeys=Object.keys(UI.en).sort();
 for(const lang of languages){
  assert.deepEqual(Object.keys(UI[lang]).sort(),uiKeys,`UI schema differs: ${lang}`);
  for(const key of required)assert(UI[lang][key],`Missing UI ${lang}.${key}`);
- assert.equal(ORIGINAL[lang].project_names.length,8);
- assert.equal(ORIGINAL[lang].project_descriptions.length,8);
- assert.equal(UI[lang].categories.length,8);
+ assert.equal(ORIGINAL[lang].project_names.length,9);
+ assert.equal(ORIGINAL[lang].project_descriptions.length,9);
+ assert.equal(UI[lang].categories.length,9);
  assert.equal(UI[lang].photoMetricNames.length,7);
- assert.equal(UI[lang].demoInstructions.length,8);
+ assert.equal(UI[lang].demoInstructions.length,9);
+ assert.equal(UI[lang].postyStates.length,2);
+ assert.equal(Object.keys(UI[lang].metrics).length,6);
+ for(const key of ['illustracy','posity','chordity','analog-soul','upscaly','posty']){
+  const [value,detail]=UI[lang].metrics[key];
+  const links=Object.values(context.data.ADDITIONS.references[key]);
+  assert(links.length && links.every(url=>new URL(url).protocol==='https:'));
+  assert(value && detail && PROJECTS.some(p=>p.id===key));
+ }
  assert.equal(ORIGINAL[lang].principles.length,20);
  for(const p of PROJECTS)assert(lang==='en'||ORIGINAL[lang].art[p.banner],`Missing banner ${lang}.${p.id}`);
 }
+assert(html.includes('data-filter="writing"') && html.includes('data-ui="origin"'));
+assert(!html.includes('github.com/Velvitty') && html.includes('github.com/Velbitty/'));
+assert(UI.ko.origin.includes('처음부터 독자적으로'));
+assert(UI.ko.metrics.posity[1].includes('189') && UI.ko.metrics.posity[1].includes('27'));
 assert(!/<script[^>]+src="https?:/i.test(html),'Unexpected external script');
 for(const tag of html.matchAll(/<link\b[^>]*>/gi)){
  if(/href="https?:/i.test(tag[0]))assert(/rel="canonical"/i.test(tag[0]),'Unexpected external runtime dependency');
@@ -41,7 +53,7 @@ for(const tag of html.matchAll(/<link\b[^>]*>/gi)){
 assert(html.includes('<link rel="canonical" href="https://yeon.at/portfolio/">'));
 assert(html.includes('<meta name="robots" content="index,follow">'));
 assert(!fs.existsSync('dist/qa.html'),'Remove temporary QA harness before packaging');
-console.log('PASS: JavaScript syntax, six locale schemas, 48 translated project banners, eight repository links, seven photo criteria, no external runtime dependencies, public canonical URL, release contents.');
+console.log('PASS: JavaScript syntax, six locale schemas, 54 translated project banners, nine repository links, seven photo criteria, no external runtime dependencies, public canonical URL, release contents.');
 
 // Compare the embedded model against geometry read from the source repository.
 const reference=fs.readFileSync('mobius-reference.svg','utf8');

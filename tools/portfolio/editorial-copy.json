@@ -1,22 +1,23 @@
 {
   "ko": {
     "source": {
-      "intro": "사진에 깊이를. 소리에 온기를. 창작에 가능성을.",
+      "intro": "파일을 서버로 올리지 않아도, 브라우저가 작업실이 됩니다.",
       "promise": "작은 터치. 깊은 변화.",
       "projects_title": "쓸수록, 선명해지는 가능성.",
-      "projects_intro": "여덟 개의 도구. 저마다 다른 감각.",
+      "projects_intro": "자동 모드에서는 파일을 여는 순간 사진과 음원의 특성을 읽고, 파일마다 알맞은 프리셋을 설정합니다.",
       "approach_title": "복잡함을 덜어, 가능성을 더하다.",
       "principles_lead": "필요를 발견하고. 근거로 만들고. 누구나 쓰도록.",
       "closing_lead": "작은 도구. 오래 남는 변화.",
       "project_descriptions": [
-        "한 장의 일러스트를 편집 가능한 레이어와 PSD로. 가려진 부분은 추정해 보완합니다.",
-        "네거티브를 사진으로. 밝기·색 균형부터 일괄 출력까지.",
-        "음원의 코드와 박을 추정하고, 합성 피아노로 확인하세요.",
-        "음색·다이내믹스·공간감. 나만의 소리를 만들고 WAV로.",
-        "이미지에 맞춘 확대와 노이즈 억제. 16비트 PNG까지.",
+        "완성된 한 장에서 배경과 러프까지 분리합니다. 선화, 채색, 그림자를 따로 다듬을 수 있는 PSD로 저장하세요.",
+        "일반 변환은 필름 네거티브 스캔에, Ai+는 디지털 인화용 sRGB 색공간에 맞춰 컷마다 색과 노출을 조정합니다.",
+        "음악을 입력받고 코드와 비트, 스트로크를 스스로 추출해 피아노와 기타, 드럼처럼 다양한 악기로 연주합니다.",
+        "음원에 맞춰 음색과 공간감을 다듬고, 프리셋에 따라 초고역을 합성해 384 kHz · 32비트 부동소수점 WAV로 저장합니다.",
+        "이미지에 어울리는 프리셋을 자동으로 찾습니다. 가는 선은 더 선명하게, 곡선은 유려하게 복원하세요.",
         "필름 색감, 그레인, 빛 번짐. 사진에 다른 분위기를.",
         "브라우저 페이지를 PIN으로 잠그고, 변화를 감지·기록합니다.",
-        "사진을 읽는 7가지 기준. 픽셀과 규칙으로 평가하고 개선점을 짚습니다."
+        "사진을 읽는 7가지 기준. 픽셀과 규칙으로 평가하고 개선점을 짚습니다.",
+        "줄거리 한 줄에서 한국어 소설 초안까지. 오프라인에서 장별로 다듬고 Word 문서로 내보냅니다."
       ]
     },
     "art": {
@@ -29,11 +30,12 @@
       "A watchful browser.": "당신의 자리를 지키다.",
       "A fresh perspective on every photo.": "좋은 사진엔, 이유가 있다.",
       "Small ideas.": "생각을,",
-      "Useful possibilities.": "감각으로."
+      "Useful possibilities.": "감각으로.",
+      "From plot to page.": "한 줄에서 한 권으로."
     },
     "ui": {
       "discover": "직접 느껴 보세요",
-      "selected": "01 / 여덟 가지 가능성",
+      "selected": "01 / 아홉 가지 가능성",
       "built": "02 / 만드는 이유",
       "tryTitle": "보는 순간에서, 만지는 순간으로.",
       "tryHelp": "카드를 누르고. 사진의 세로줄을 움직이고. 감각을 바꿔 보세요.",
@@ -48,27 +50,64 @@
       "photoAltBotanical": "이슬 맺힌 분홍 코스모스와 흰 꽃의 생성 예시 이미지",
       "gallery0": "빛을, 다시.",
       "gallery1": "디테일을, 더 깊이.",
-      "gallery2": "소리를, 만지다."
+      "gallery2": "소리를, 만지다.",
+      "origin": "저는 다른 프로그램을 참고하지 않고, 모든 프로그램을 처음부터 독자적으로 설계하고 개발했습니다.",
+      "writing": "글쓰기",
+      "postyTitle": "내일의 편지",
+      "postyText": "내일 날짜가 찍힌 편지가 오늘 아침 도착했다.",
+      "postyStates": [
+        "줄거리",
+        "첫 문장"
+      ],
+      "testTitle": "개발 후 진행한 비교와 측정",
+      "testNote": "도구마다 다른 조건에서 측정한 결과입니다. 각 수치는 해당 표본과 설정에 적용됩니다.",
+      "metrics": {
+        "illustracy": [
+          "1752.76%",
+          "개발자 평가 185장. v0.1에 비해 v0.61g의 분해능 지수는 1752.76%입니다. 균형 오류율은 15.33%에서 0.88%로 낮아졌습니다."
+        ],
+        "posity": [
+          "7배",
+          "합성 네거티브 216장에서 12색 평균 색상각 오차가 더 작았던 횟수는 Posity Ai+ 189회, negfix8 기본 설정 27회입니다."
+        ],
+        "chordity": [
+          "96.9%",
+          "v1.26.7이 합성 반주 48곡의 1,536박 중 1,488박에서 근음을 맞혔습니다. 일렉기타의 감은 현과 스틸 단선, 드럼 막의 진동, 벽면 반사를 물리 모델로 구현했습니다."
+        ],
+        "analog-soul": [
+          "384 kHz",
+          "iFi K2HD의 192 kHz에 비해 출력 표본률은 두 배입니다. 최대 설정에서 191–192 kHz 구간까지 합성 성분을 확인했습니다."
+        ],
+        "upscaly": [
+          "167.90%",
+          "합성 차트 90장을 2배로 확대했을 때 waifu2x CUnet에 비하여 원본과 RGB가 정확히 일치한 픽셀 수가 167.90%였습니다. 일치율은 각각 79.34%와 47.25%입니다."
+        ],
+        "posty": [
+          "144 / 144",
+          "같은 줄거리에 144가지 설정을 적용해 모든 조합에서 지정 분량의 Word 초안을 생성했습니다."
+        ]
+      }
     }
   },
   "en": {
     "source": {
-      "intro": "Depth in images. Warmth in sound. Room to create.",
+      "intro": "Your browser is your studio. No file uploads needed.",
       "promise": "Small touch. Lasting change.",
       "projects_title": "Possibility. Put to work.",
-      "projects_intro": "Eight tools. Eight ways to feel more.",
+      "projects_intro": "In automatic mode, the tools analyse each photo or track as it opens and select a preset to suit the file.",
       "approach_title": "Less friction. More possibility.",
       "principles_lead": "Find the need. Build on evidence. Open it to everyone.",
       "closing_lead": "Small tools. Lasting change.",
       "project_descriptions": [
-        "Turn a flat illustration into editable layers and PSD. Hidden areas are estimated.",
-        "Negatives into photographs. Balance light and color, then export in batches.",
-        "Estimate chords and beats. Hear them back on a synthesized piano.",
-        "Tone, dynamics, space. Shape your sound and export WAV.",
-        "Image-aware enlargement and noise reduction. Export up to 16-bit PNG.",
+        "Separate even the background and rough sketch. Edit ink, colour and shadows independently in a layered PSD.",
+        "Scan film negatives in standard mode or use Ai+ for digital prints in sRGB. Colour and exposure adapt to each frame.",
+        "Chordity extracts chords, beats and strums from music and plays them on piano, guitar and drums.",
+        "Shape tone and space, synthesise high frequencies by preset and export a 384 kHz, 32-bit float WAV.",
+        "Automatic presets bring out fine lines and smooth curves as you enlarge an image.",
         "Film color, grain and halation. Give your images another atmosphere.",
         "PIN-lock a browser page. Detect changes and keep an event log.",
-        "Seven ways to read a photo. Pixel- and rule-based scores with improvement tips."
+        "Seven ways to read a photo. Pixel- and rule-based scores with improvement tips.",
+        "Turn a synopsis into a Korean novel offline. Edit each chapter and export the draft to Word."
       ]
     },
     "art": {
@@ -81,11 +120,12 @@
       "A watchful browser.": "Keep watch over your space.",
       "A fresh perspective on every photo.": "A good photo has its reasons.",
       "Small ideas.": "Ideas.",
-      "Useful possibilities.": "In motion."
+      "Useful possibilities.": "In motion.",
+      "From plot to page.": "From plot to page."
     },
     "ui": {
       "discover": "Feel it for yourself",
-      "selected": "01 / EIGHT POSSIBILITIES",
+      "selected": "01 / NINE POSSIBILITIES",
       "built": "02 / THE REASON TO BUILD",
       "tryTitle": "From looking to feeling.",
       "tryHelp": "Tap a card. Drag the line in a photo. Change the feeling.",
@@ -100,27 +140,64 @@
       "photoAltBotanical": "Generated sample of dewy pink cosmos and white flowers",
       "gallery0": "Light, rediscovered.",
       "gallery1": "Look a little closer.",
-      "gallery2": "Sound you can shape."
+      "gallery2": "Sound you can shape.",
+      "origin": "I designed and developed every program independently from scratch, without using other programs as references.",
+      "writing": "Writing",
+      "postyTitle": "Tomorrow’s letter",
+      "postyText": "A letter dated tomorrow arrived this morning.",
+      "postyStates": [
+        "Outline",
+        "Opening line"
+      ],
+      "testTitle": "Comparisons after development",
+      "testNote": "Each result applies to the samples and settings described here.",
+      "metrics": {
+        "illustracy": [
+          "1752.76%",
+          "On 185 developer test images, the separation index reached 1752.76% of v0.1 in v0.61g. Balanced error fell from 15.33% to 0.88%."
+        ],
+        "posity": [
+          "7×",
+          "Across 216 synthetic negatives, Ai+ had lower mean hue error for 12 colours in 189 cases. Default negfix8 won 27."
+        ],
+        "chordity": [
+          "96.9%",
+          "Version 1.26.7 identified roots on 1,488 of 1,536 beats in 48 synthetic tracks. Physical models cover wound and plain steel strings, drumheads and wall reflections."
+        ],
+        "analog-soul": [
+          "384 kHz",
+          "Twice the 192 kHz sample rate of iFi K2HD. At maximum settings, synthesised content reached the 191–192 kHz band."
+        ],
+        "upscaly": [
+          "167.90%",
+          "On 90 synthetic charts at 2×, the exact RGB match count was 167.90% of waifu2x CUnet’s. Match rates were 79.34% and 47.25%, respectively."
+        ],
+        "posty": [
+          "144 / 144",
+          "Using one synopsis, all 144 settings produced Word drafts of the requested length."
+        ]
+      }
     }
   },
   "ja": {
     "source": {
-      "intro": "写真に奥行きを。音に温もりを。創作に可能性を。",
+      "intro": "ファイルをアップロードせずに、ブラウザが制作スタジオに。",
       "promise": "小さなタッチ。深い変化。",
       "projects_title": "使うほど、広がる可能性。",
-      "projects_intro": "8つのツール。8つの感覚。",
+      "projects_intro": "自動モードではファイルを開くと写真や音源の特徴を読み取り、最適なプリセットを選びます。",
       "approach_title": "複雑さを減らし、可能性を増やす。",
       "principles_lead": "必要を見つける。根拠でつくる。誰もが使えるように。",
       "closing_lead": "小さな道具。長く残る変化。",
       "project_descriptions": [
-        "1枚のイラストを編集可能なレイヤーとPSDに。隠れた部分は推定して補完します。",
-        "ネガを写真へ。明るさと色の調整から一括出力まで。",
-        "音源のコードと拍を推定。合成ピアノで確かめられます。",
-        "音色、ダイナミクス、空間。音を整えてWAVへ。",
-        "画像に合った拡大とノイズ抑制。16ビットPNGにも対応。",
+        "一枚の絵から背景やラフまで分離。線画、彩色、影を個別に編集できるPSDに保存します。",
+        "通常はネガフィルムのスキャン、Ai+ではデジタルプリント用のsRGB色空間に合わせ、コマごとに色と露出を調整します。",
+        "楽曲からコード、ビート、ストロークを自動抽出し、ピアノやギター、ドラムで演奏します。",
+        "音色と空間を整え、プリセットに応じて超高域を合成。384 kHz・32ビット浮動小数点WAVに書き出します。",
+        "画像に合うプリセットを自動選択。細い線はくっきり、曲線は滑らかに拡大します。",
         "フィルムの色、粒子、光のにじみ。写真に新しい空気を。",
         "ブラウザのページをPINでロック。変化を検知して記録します。",
-        "写真を見る7つの視点。画素とルールに基づく評価と改善のヒント。"
+        "写真を見る7つの視点。画素とルールに基づく評価と改善のヒント。",
+        "あらすじから韓国語小説の草稿をオフラインで作成し、章ごとに編集してWordに出力します。"
       ]
     },
     "art": {
@@ -133,11 +210,12 @@
       "A watchful browser.": "あなたの場所を見守る。",
       "A fresh perspective on every photo.": "いい写真には、理由がある。",
       "Small ideas.": "発想を、",
-      "Useful possibilities.": "感覚へ。"
+      "Useful possibilities.": "感覚へ。",
+      "From plot to page.": "一行から、一冊へ。"
     },
     "ui": {
       "discover": "指先で体験する",
-      "selected": "01 / 8つの可能性",
+      "selected": "01 / 9つの可能性",
       "built": "02 / つくる理由",
       "tryTitle": "見る瞬間から、触れる瞬間へ。",
       "tryHelp": "カードをタップ。写真の縦線をドラッグ。感覚を変えてみてください。",
@@ -152,27 +230,64 @@
       "photoAltBotanical": "露をまとった薄桃色のコスモスと白い花の生成作例",
       "gallery0": "光を、もう一度。",
       "gallery1": "細部を、もっと深く。",
-      "gallery2": "音に、触れる。"
+      "gallery2": "音に、触れる。",
+      "origin": "ほかのプログラムを参考にせず、すべてのプログラムをゼロから独自に設計し、開発しました。",
+      "writing": "執筆",
+      "postyTitle": "明日の手紙",
+      "postyText": "明日の日付の手紙が、今朝届いた。",
+      "postyStates": [
+        "あらすじ",
+        "書き出し"
+      ],
+      "testTitle": "開発後の比較と測定",
+      "testNote": "各数値は記載のサンプルと設定における結果です。",
+      "metrics": {
+        "illustracy": [
+          "1752.76%",
+          "開発者評価185枚で、v0.61gの分解能指数はv0.1の1752.76%。均衡誤り率は15.33%から0.88%へ。"
+        ],
+        "posity": [
+          "7×",
+          "合成ネガ216枚で12色の平均色相角誤差が小さかった回数は、Ai+が189回、negfix8の初期設定が27回。"
+        ],
+        "chordity": [
+          "96.9%",
+          "v1.26.7は合成伴奏48曲の1,536拍中1,488拍で根音が一致。巻弦とプレーン弦、ドラムの膜、壁の反射を物理モデルで再現。"
+        ],
+        "analog-soul": [
+          "384 kHz",
+          "出力サンプルレートはiFi K2HDの192 kHzの2倍。最大設定では191–192 kHz帯まで合成成分を確認。"
+        ],
+        "upscaly": [
+          "167.90%",
+          "合成チャート90枚の2倍拡大で、RGB完全一致画素数はwaifu2x CUnetの167.90%。一致率は79.34%と47.25%。"
+        ],
+        "posty": [
+          "144 / 144",
+          "同じあらすじで全144通りの設定から、指定した長さのWord原稿を生成しました。"
+        ]
+      }
     }
   },
   "zh": {
     "source": {
-      "intro": "让照片有深度。让声音有温度。让创作有可能。",
+      "intro": "无需上传文件，浏览器就是你的工作室。",
       "promise": "轻轻一触。深深改变。",
       "projects_title": "越用，越见可能。",
-      "projects_intro": "八款工具。八种感受。",
+      "projects_intro": "在自动模式下，打开文件时即可分析照片或音轨的特点，自动选择适合的预设。",
       "approach_title": "少一些复杂，多一些可能。",
       "principles_lead": "发现需求。依据事实。让人人可用。",
       "closing_lead": "小工具。长久的改变。",
       "project_descriptions": [
-        "将单张插画拆为可编辑图层与PSD。遮挡区域通过推测补全。",
-        "将底片变成照片。从亮度与色彩平衡，到批量导出。",
-        "估算音源的和弦与节拍，用合成钢琴试听。",
-        "音色、动态与空间。塑造声音，导出WAV。",
-        "根据图像调整放大与降噪，支持16位PNG输出。",
+        "从一张插画中分离出背景和草稿，并保存为可单独编辑线稿、上色和阴影的分层 PSD。",
+        "普通模式扫描胶片负片，Ai+ 使用数码冲印的 sRGB 色彩空间，逐帧调整颜色和曝光。",
+        "自动提取音乐中的和弦、节拍和扫弦节奏，用钢琴、吉他和鼓等乐器演奏。",
+        "调整音色与空间感，按预设合成超高频，导出 384 kHz、32 位浮点 WAV。",
+        "自动选择适合图像的预设，放大后细线更清晰，曲线更流畅。",
         "胶片色彩、颗粒与光晕。为照片换一种氛围。",
         "以PIN锁定浏览器页面，检测并记录变化。",
-        "用七个角度读懂照片。基于像素与规则评分，给出改进建议。"
+        "用七个角度读懂照片。基于像素与规则评分，给出改进建议。",
+        "从故事梗概离线生成韩语小说初稿，逐章修改后导出 Word 文档。"
       ]
     },
     "art": {
@@ -185,11 +300,12 @@
       "A watchful browser.": "守护你的位置。",
       "A fresh perspective on every photo.": "好照片，自有道理。",
       "Small ideas.": "让灵感，",
-      "Useful possibilities.": "触手可及。"
+      "Useful possibilities.": "触手可及。",
+      "From plot to page.": "从一行到一本书。"
     },
     "ui": {
       "discover": "亲手感受",
-      "selected": "01 / 八种可能",
+      "selected": "01 / 九种可能",
       "built": "02 / 为何创造",
       "tryTitle": "从看见，到触动。",
       "tryHelp": "点击卡片，拖动照片中的竖线，改变感受。",
@@ -204,27 +320,64 @@
       "photoAltBotanical": "沾满露水的粉色波斯菊与白花的生成示例图片",
       "gallery0": "重新看见光。",
       "gallery1": "细节，再近一点。",
-      "gallery2": "亲手塑造声音。"
+      "gallery2": "亲手塑造声音。",
+      "origin": "我没有参考其他程序，所有程序都是我从零开始独立设计和开发的。",
+      "writing": "写作",
+      "postyTitle": "明天的信",
+      "postyText": "一封落款是明天的信，今天早上到了。",
+      "postyStates": [
+        "大纲",
+        "开篇"
+      ],
+      "testTitle": "开发完成后的对比与测量",
+      "testNote": "各项结果仅适用于所列样本和设置。",
+      "metrics": {
+        "illustracy": [
+          "1752.76%",
+          "开发者测试了 185 张图片。v0.61g 的分辨能力指数为 v0.1 的 1752.76%，平衡错误率从 15.33% 降至 0.88%。"
+        ],
+        "posity": [
+          "7×",
+          "在 216 张合成负片上比较 12 色平均色相角误差，Ai+ 在 189 张上更低，negfix8 默认设置为 27 张。"
+        ],
+        "chordity": [
+          "96.9%",
+          "v1.26.7 在 48 首合成伴奏的 1,536 拍中正确识别了 1,488 拍的根音。物理模型模拟缠弦、裸钢弦、鼓膜及墙面反射。"
+        ],
+        "analog-soul": [
+          "384 kHz",
+          "输出采样率是 iFi K2HD 的 192 kHz 的两倍。最高设置下，191–192 kHz 频段仍有合成成分。"
+        ],
+        "upscaly": [
+          "167.90%",
+          "90 张合成测试图放大 2 倍时，RGB 完全匹配的像素数为 waifu2x CUnet 的 167.90%，匹配率分别为 79.34% 和 47.25%。"
+        ],
+        "posty": [
+          "144 / 144",
+          "同一梗概在全部 144 种设置下均生成了符合指定篇幅的 Word 初稿。"
+        ]
+      }
     }
   },
   "fr": {
     "source": {
-      "intro": "Du relief dans l’image. De la chaleur dans le son. De l’espace pour créer.",
+      "intro": "Votre navigateur devient un atelier, sans envoyer vos fichiers à un serveur.",
       "promise": "Un geste. Une empreinte.",
       "projects_title": "Le possible, à portée de main.",
-      "projects_intro": "Huit outils. Huit façons de ressentir.",
+      "projects_intro": "En mode automatique, les outils analysent chaque photo ou piste audio à l’ouverture et choisissent un préréglage adapté.",
       "approach_title": "Moins de friction. Plus de possibles.",
       "principles_lead": "Écouter le besoin. Construire sur des faits. Ouvrir à tous.",
       "closing_lead": "De petits outils. Une empreinte durable.",
       "project_descriptions": [
-        "Une illustration en calques modifiables et PSD. Les zones cachées sont estimées.",
-        "Du négatif à la photo : lumière, équilibre des couleurs et export par lots.",
-        "Estimez accords et pulsations, puis écoutez-les au piano de synthèse.",
-        "Timbre, dynamique, espace. Façonnez le son et exportez en WAV.",
-        "Agrandissement adapté à l’image, réduction du bruit et PNG jusqu’à 16 bits.",
+        "Isolez même le fond et le croquis. Retouchez les traits, les couleurs et les ombres dans un PSD multicalque.",
+        "Numérisez vos négatifs ou activez Ai+ pour le tirage numérique sRGB. La couleur et l’exposition s’adaptent à chaque vue.",
+        "Accords, temps et coups de médiator sont extraits de la musique et rejoués au piano, à la guitare et à la batterie.",
+        "Modelez le son et l’espace, synthétisez les aigus selon le préréglage et exportez en WAV 384 kHz, 32 bits flottants.",
+        "Le préréglage automatique affine les traits et adoucit les courbes à l’agrandissement.",
         "Couleurs argentiques, grain et halo. Une autre atmosphère pour vos photos.",
         "Verrouillez une page par PIN. Détectez les changements et consignez les événements.",
-        "Sept regards sur une photo. Analyse par pixels et règles, avec pistes d’amélioration."
+        "Sept regards sur une photo. Analyse par pixels et règles, avec pistes d’amélioration.",
+        "Rédigez un roman en coréen hors ligne à partir d’un résumé. Ajustez chaque chapitre et exportez vers Word."
       ]
     },
     "art": {
@@ -237,11 +390,12 @@
       "A watchful browser.": "Veiller sur votre espace.",
       "A fresh perspective on every photo.": "Une belle photo a ses raisons.",
       "Small ideas.": "Des idées.",
-      "Useful possibilities.": "À ressentir."
+      "Useful possibilities.": "À ressentir.",
+      "From plot to page.": "De l’idée au livre."
     },
     "ui": {
       "discover": "À vous de ressentir",
-      "selected": "01 / HUIT POSSIBILITÉS",
+      "selected": "01 / NEUF POSSIBILITÉS",
       "built": "02 / POURQUOI CRÉER",
       "tryTitle": "Du regard au geste.",
       "tryHelp": "Touchez une carte. Glissez la ligne dans la photo. Changez la sensation.",
@@ -256,27 +410,64 @@
       "photoAltBotanical": "Exemple généré de cosmos roses et fleurs blanches couverts de rosée",
       "gallery0": "Retrouver la lumière.",
       "gallery1": "Regarder de plus près.",
-      "gallery2": "Façonner le son."
+      "gallery2": "Façonner le son.",
+      "origin": "J’ai conçu et développé chaque programme de façon indépendante, en partant de zéro, sans prendre d’autres logiciels comme modèles.",
+      "writing": "Écriture",
+      "postyTitle": "Lettre de demain",
+      "postyText": "Une lettre datée de demain est arrivée ce matin.",
+      "postyStates": [
+        "Résumé",
+        "Première phrase"
+      ],
+      "testTitle": "Comparaisons après développement",
+      "testNote": "Ces mesures correspondent aux échantillons et aux réglages indiqués.",
+      "metrics": {
+        "illustracy": [
+          "1752,76 %",
+          "Sur 185 images testées en interne, l’indice de séparation de la v0.61g atteint 1752,76 % de celui de la v0.1. Le taux d’erreur équilibré passe de 15,33 % à 0,88 %."
+        ],
+        "posity": [
+          "7×",
+          "Sur 216 négatifs synthétiques, l’erreur moyenne de teinte sur 12 couleurs est plus faible 189 fois pour Ai+ et 27 fois pour negfix8 par défaut."
+        ],
+        "chordity": [
+          "96,9 %",
+          "La v1.26.7 identifie la fondamentale sur 1 488 des 1 536 temps de 48 pistes synthétiques. Modélisation physique des cordes filées et lisses, des peaux et des réflexions murales."
+        ],
+        "analog-soul": [
+          "384 kHz",
+          "Fréquence d’échantillonnage double des 192 kHz du K2HD d’iFi. Au réglage maximal, le signal synthétisé atteint la bande 191–192 kHz."
+        ],
+        "upscaly": [
+          "167,90 %",
+          "Sur 90 mires synthétiques agrandies 2×, le nombre de pixels RVB identiques atteint 167,90 % de celui de waifu2x CUnet. Taux respectifs de 79,34 % et 47,25 %."
+        ],
+        "posty": [
+          "144 / 144",
+          "Avec le même résumé, les 144 configurations ont produit un manuscrit Word de la longueur demandée."
+        ]
+      }
     }
   },
   "es": {
     "source": {
-      "intro": "Profundidad en la imagen. Calidez en el sonido. Espacio para crear.",
+      "intro": "Tu navegador se convierte en un taller sin subir archivos a un servidor.",
       "promise": "Un gesto. Una huella.",
       "projects_title": "Posibilidades en tus manos.",
-      "projects_intro": "Ocho herramientas. Ocho formas de sentir.",
+      "projects_intro": "En modo automático, las herramientas analizan cada foto o pista al abrirla y eligen un ajuste adecuado para el archivo.",
       "approach_title": "Menos fricción. Más posibilidades.",
       "principles_lead": "Encontrar la necesidad. Crear con fundamento. Abrirlo a todos.",
       "closing_lead": "Pequeñas herramientas. Cambios que quedan.",
       "project_descriptions": [
-        "De una ilustración a capas editables y PSD. Las zonas ocultas se estiman.",
-        "Del negativo a la fotografía. Equilibra luz y color y exporta por lotes.",
-        "Estima acordes y pulsos. Escúchalos con un piano sintetizado.",
-        "Timbre, dinámica, espacio. Da forma al sonido y exporta WAV.",
-        "Ampliación adaptada a la imagen y reducción de ruido. PNG de hasta 16 bits.",
+        "Separa incluso el fondo y el boceto. Edita líneas, colores y sombras en un PSD por capas.",
+        "Digitaliza negativos o activa Ai+ para copias digitales en sRGB. El color y la exposición se ajustan en cada toma.",
+        "Extrae acordes, pulsos y rasgueos de la música y los interpreta con piano, guitarra y batería.",
+        "Ajusta el timbre y el espacio, sintetiza agudos según el preset y exporta WAV de 384 kHz y 32 bits flotantes.",
+        "El ajuste automático realza las líneas finas y suaviza las curvas al ampliar cada imagen.",
         "Color de película, grano y halos. Otra atmósfera para tus fotos.",
         "Bloquea una página con PIN. Detecta cambios y registra eventos.",
-        "Siete miradas sobre una foto. Evaluación por píxeles y reglas, con consejos para mejorar."
+        "Siete miradas sobre una foto. Evaluación por píxeles y reglas, con consejos para mejorar.",
+        "Crea una novela en coreano sin conexión a partir de una sinopsis. Edita cada capítulo y exporta a Word."
       ]
     },
     "art": {
@@ -289,11 +480,12 @@
       "A watchful browser.": "Cuida tu espacio.",
       "A fresh perspective on every photo.": "Una buena foto tiene sus razones.",
       "Small ideas.": "Ideas que",
-      "Useful possibilities.": "se sienten."
+      "Useful possibilities.": "se sienten.",
+      "From plot to page.": "De una idea a un libro."
     },
     "ui": {
       "discover": "Siéntelo tú mismo",
-      "selected": "01 / OCHO POSIBILIDADES",
+      "selected": "01 / NUEVE POSIBILIDADES",
       "built": "02 / POR QUÉ CREAR",
       "tryTitle": "De mirar a sentir.",
       "tryHelp": "Toca una tarjeta. Arrastra la línea en la foto. Cambia la sensación.",
@@ -308,7 +500,43 @@
       "photoAltBotanical": "Ejemplo generado de cosmos rosas y flores blancas con rocío",
       "gallery0": "Redescubre la luz.",
       "gallery1": "Mira un poco más cerca.",
-      "gallery2": "Da forma al sonido."
+      "gallery2": "Da forma al sonido.",
+      "origin": "Diseñé y desarrollé todos los programas de forma independiente, desde cero y sin tomar otros programas como referencia.",
+      "writing": "Escritura",
+      "postyTitle": "La carta de mañana",
+      "postyText": "Esta mañana llegó una carta fechada mañana.",
+      "postyStates": [
+        "Sinopsis",
+        "Primera frase"
+      ],
+      "testTitle": "Comparaciones tras el desarrollo",
+      "testNote": "Los resultados corresponden a las muestras y los ajustes indicados.",
+      "metrics": {
+        "illustracy": [
+          "1752,76 %",
+          "En 185 imágenes de prueba internas, el índice de separación de v0.61g alcanzó el 1752,76 % del de v0.1. El error equilibrado pasó del 15,33 % al 0,88 %."
+        ],
+        "posity": [
+          "7×",
+          "En 216 negativos sintéticos, el error medio de tono en 12 colores fue menor en 189 casos para Ai+ y en 27 para negfix8 con ajustes predeterminados."
+        ],
+        "chordity": [
+          "96,9 %",
+          "La v1.26.7 acertó la fundamental en 1488 de 1536 pulsos de 48 pistas sintéticas. Modela la física de las cuerdas entorchadas y lisas, los parches y las reflexiones en las paredes."
+        ],
+        "analog-soul": [
+          "384 kHz",
+          "Duplica la frecuencia de muestreo de 192 kHz de iFi K2HD. Con el ajuste máximo, la señal sintetizada alcanza la banda de 191–192 kHz."
+        ],
+        "upscaly": [
+          "167,90 %",
+          "En 90 cartas sintéticas ampliadas al doble, el número de píxeles RGB idénticos fue el 167,90 % del de waifu2x CUnet. Las tasas fueron del 79,34 % y del 47,25 %."
+        ],
+        "posty": [
+          "144 / 144",
+          "Con la misma sinopsis, las 144 configuraciones generaron borradores de Word de la extensión solicitada."
+        ]
+      }
     }
   }
 }

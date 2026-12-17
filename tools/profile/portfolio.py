@@ -33,7 +33,8 @@ PROJECTS = [
  ('Upscaly','upscaly','Upscaly','More room for every detail.',0),
  ('Film Filter Studio','film-filter-studio','Film_Sim','A little analog nostalgia.',0),
  ('MacGuard','macguard','MacGuard','A watchful browser.',2),
- ('Photo Scorer','photo-scorer','Photo_Scorer','A fresh perspective on every photo.',0)]
+ ('Photo Scorer','photo-scorer','Photo_Scorer','A fresh perspective on every photo.',0),
+ ('Posty','posty','Posty','From plot to page.',10)]
 LABELS = {
  'ko': ['사진 · 창작','음향','보안','직접 체험하기','카드를 눌러 체험 페이지로','GitHub에서는 미리보기. 체험 페이지에서는 직접 조작.','전체 체험 페이지 열기','원본 저장소','여덟 가지 가능성','만드는 이유'],
  'en': ['IMAGE · CREATE','AUDIO','SECURITY','Explore the experience','Tap the card to open the demo','Preview here. Interact on the full website.','Open the full experience','Source repository','Eight possibilities','Why I build'],
@@ -41,6 +42,9 @@ LABELS = {
  'zh': ['影像 · 创作','音频','安全','开启体验','点击卡片，打开体验页面','此处预览，完整网页支持交互操作。','打开完整体验','源码仓库','八种可能','创作的理由'],
  'fr': ['IMAGE · CRÉATION','AUDIO','SÉCURITÉ',"Passer à l’expérience",'Cliquez sur la carte pour essayer','Un aperçu ici. Une expérience sur le site.','Ouvrir l’expérience complète','Code source','Huit possibilités','Pourquoi créer'],
  'es': ['IMAGEN · CREACIÓN','AUDIO','SEGURIDAD','Abrir la experiencia','Pulsa la tarjeta para probar','Una vista previa aquí. Interacción en la web.','Abrir la experiencia completa','Código fuente','Ocho posibilidades','Por qué crear']}
+for language in LABELS:
+ LABELS[language][8]=COPY[language]['ui']['selected'].split(' / ')[-1]
+ LABELS[language].append(COPY[language]['ui']['writing'])
 LINK = 'https://yeon.at/portfolio/'
 INK='#303343'; MUTED='#747784'; PINK='#eabed1'; SKY='#b9dce9'; GOLD='#ead9ae'
 BOUNDS=[]
@@ -212,7 +216,7 @@ def mobius(scene):
 def hero(lang,mobile=False):
  c=COPY[lang];base=BASE[lang];w,h=(640,820) if mobile else (1200,580)
  s=SVG(lang,w,h,base['display_name']+' · '+c['art']['Small ideas.']+' '+c['art']['Useful possibilities.']);backdrop(s)
- s.add(s.text(base['display_name'],44,66,30,bold=True,width=250));s.add(s.text('VELVITTY',w-44,63,16,MUTED,True,width=180,anchor='end'))
+ s.add(s.text(base['display_name'],44,66,30,bold=True,width=250));s.add(s.text('VELBITTY',w-44,63,16,MUTED,True,width=180,anchor='end'))
  x=44;y=155 if mobile else 210;size=68 if mobile else 72
  s.add(s.text(c['art']['Small ideas.'],x,y,size,bold=True,width=545 if mobile else 530))
  s.add(s.text(c['art']['Useful possibilities.'],x,y+size*1.17,size,'url(#ink)',True,width=545 if mobile else 530))
@@ -222,7 +226,7 @@ def hero(lang,mobile=False):
  s.add('<g class="float">'+hero_print('coast',44 if mobile else 687,365 if mobile else 100,-10)+'</g>')
  s.add('<g class="float" style="animation-delay:-2.8s">'+hero_print('botanical',463 if mobile else 1001,639 if mobile else 395,9)+'</g>')
  by=h-43
- s.add(s.text('08',44,by,27,bold=True));s.add(s.text(c['ui']['statProjects'],93,by,17,MUTED,width=125))
+ s.add(s.text(f'{len(PROJECTS):02}',44,by,27,bold=True));s.add(s.text(c['ui']['statProjects'],93,by,17,MUTED,width=125))
  s.add(s.text('06',238,by,27,bold=True));s.add(s.text(c['ui']['statLanguages'],287,by,17,MUTED,width=130))
  s.add(s.text('01',448,by,27,bold=True));s.add(s.text(c['ui']['statBrowser'],497,by,17,MUTED,width=110))
  if not mobile:s.add(s.text(LABELS[lang][3]+' ↗',w-44,by,22,bold=True,width=420,anchor='end'))
@@ -230,6 +234,16 @@ def hero(lang,mobile=False):
 
 def art(s,index):
  # All artwork uses a 500 x 370 coordinate system.
+ if index==8:
+  book=rect(39,49,422,282,'#946777',16)
+  for side in ('','translate(500 0) scale(-1 1)'):
+   page=path('M250 73 Q154 32 55 58 V306 Q154 281 250 319Z','#e5d4c7',2,'#fff9ef')
+   page+=rect(82,92,84,7,'#a77989',3)
+   for j in range(8):
+    y=128+20*j
+    page+=path(f'M82 {y} Q150 {y-10} 222 {y+3}','#c3acb3',3)
+   book+=f'<g transform="{side or "translate(0 0)"}">{page}</g>'
+  return book+path('M270 60 V174 L288 159 L306 174 V49','#a56579',1,'#b87389')
  if index==0:
   s.css.append('@keyframes layers{0%,18%,100%{transform:translateY(0)}48%,74%{transform:translateY(var(--spread))}}.layer{animation:layers 5.2s cubic-bezier(.3,.05,.2,1) infinite}')
   out=''
@@ -300,7 +314,7 @@ def project(lang,index,mobile=False):
  s.add(s.text(c['art'][banner],x,y+122,30,'#79748e',True,width=tw))
  desc=c['source']['project_descriptions'][index]
  # Wrap by language-aware visual width instead of reducing paragraph type.
- chunks=[];current='';body_size=30 if mobile else 21
+ chunks=[];current='';body_size=(26 if slug in EXTRA['references'] else 30) if mobile else 21
  family='cjk-'+lang if lang in ('ko','ja','zh') else 'regular';font=FONTS[family]
  def measure(text):return sum(font['chars'][ch]['advance']/font['units'] if ch in font['chars'] else (1 if ord(ch)>0x2ff else .64) for ch in text)*body_size
  for token in (list(desc) if lang in ('ko','ja','zh') else desc.split(' ')):
@@ -308,6 +322,7 @@ def project(lang,index,mobile=False):
   if measure(nextline)>tw:chunks.append(current);current=token
   else:current=nextline
  if current:chunks.append(current)
+ assert len(chunks)<=5,(lang,canonical,chunks)
  for j,line in enumerate(chunks):s.add(s.text(line,x,y+170+j*(38 if mobile else 29),body_size,MUTED,width=tw))
  s.add(path(f'M{x} {h-82}H{w-42}', '#dcdfe7',1))
  s.add(s.text(LABELS[lang][4],x,h-39,20,bold=True,width=w-150));s.add(s.text('↗',w-54,h-38,29,anchor='middle'))
@@ -335,7 +350,7 @@ def language_buttons(lang):
    s.write('language'+('-active' if active else '')+('-mobile' if mobile else '')+'.svg')
 
 def picture(lang,slug,alt,href=None):
- version=3 if slug=='hero' else 1
+ version=4 if slug=='hero' else (2 if slug in EXTRA['references'] else 1)
  base=f'assets/portfolio/{lang}/';body=f'<picture><source media="(max-width: 640px)" srcset="{base}{slug}-mobile.svg?v={version}" /><img src="{base}{slug}.svg?v={version}" width="100%" alt="{esc(alt)}" /></picture>'
  if href:body=f'<a href="{href}">{body}</a>'
  return '<p align="center">'+body+'</p>'
@@ -343,27 +358,34 @@ def picture(lang,slug,alt,href=None):
 def readme(lang):
  b=BASE[lang];c=COPY[lang];labels=LABELS[lang];names=b['project_names']+EXTRA['locales'][lang]['project_names'];buttons=[]
  for dest in LANGS:
-  href='https://github.com/Velvitty' if dest=='ko' else f'https://github.com/Velvitty/Velvitty/blob/main/README.{dest}.md'
+  href='https://github.com/Velbitty' if dest=='ko' else f'https://github.com/Velbitty/Velbitty/blob/main/README.{dest}.md'
   slug='language'+('-active' if dest==lang else '');base=f'assets/portfolio/{dest}/{slug}'
   buttons.append(f'<a href="{href}"><picture><source media="(max-width: 640px)" srcset="{base}-mobile.svg?v=1" /><img src="{base}.svg?v=1" width="16%" alt="{esc(BASE[dest]["name"])}" /></picture></a>')
  full=LINK+'?lang='+lang
- out=['<!-- Generated by python tools/profile/portfolio.py. Source: tools/portfolio/. -->','<p align="center">'+''.join(buttons)+'</p>',picture(lang,'hero',b['display_name']+' — '+c['art']['Small ideas.']+' '+c['art']['Useful possibilities.'],full),'<p align="center"><strong>'+c['source']['intro']+'</strong></p>',f'<p align="center"><a href="{full}"><strong>{labels[6]} ↗</strong></a></p>','<p align="center">'+labels[5]+'</p>',picture(lang,'gallery',c['ui']['galleryTitle'],full+'#projects'),'<a id="projects"></a>','## '+c['source']['projects_title'],c['source']['projects_intro']]
+ out=['<!-- Generated by python tools/profile/portfolio.py. Source: tools/portfolio/. -->','<p align="center">'+''.join(buttons)+'</p>',picture(lang,'hero',b['display_name']+' — '+c['art']['Small ideas.']+' '+c['art']['Useful possibilities.'],full),'<p align="center"><strong>'+c['source']['intro']+'</strong></p>','<p align="center"><strong>'+c['ui']['origin']+'</strong><br>Yeony · Velbitty</p>',f'<p align="center"><a href="{full}"><strong>{labels[6]} ↗</strong></a></p>','<p align="center">'+labels[5]+'</p>',picture(lang,'gallery',c['ui']['galleryTitle'],full+'#projects'),'<a id="projects"></a>','## '+c['source']['projects_title'],c['source']['projects_intro']]
  for i,(_,slug,repo,banner,category) in enumerate(PROJECTS):out.append(picture(lang,slug,names[i]+' — '+c['art'][banner]+' '+c['source']['project_descriptions'][i],full+'#'+slug))
- out+=['<details>\n<summary><strong>'+b['project_details']+'</strong></summary>','| '+labels[7]+' | '+b['table_headers'][1]+' |\n| --- | --- |\n'+'\n'.join(f'| [{names[i]}](https://github.com/Velvitty/{p[2]}) | {c["source"]["project_descriptions"][i]} |' for i,p in enumerate(PROJECTS)),b['limitations'],'</details>','## '+c['source']['approach_title'],'**'+c['source']['principles_lead']+'**','<details>\n<summary><strong>'+b['principles_title']+'</strong></summary>',b['principles_intro']]
+ ui=c['ui']
+ out+=['### '+ui['testTitle'],ui['testNote']]
+ for i,(_,slug,_,_,_) in enumerate(PROJECTS):
+  if slug in ui['metrics']:
+   value,detail=ui['metrics'][slug]
+   links=' · '.join(f'[{label}]({url})' for label,url in EXTRA['references'][slug].items())
+   out.append(f'**{names[i]} · {value}**  \n{detail}  \n{links}')
+ out+=['<details>\n<summary><strong>'+b['project_details']+'</strong></summary>','| '+labels[7]+' | '+b['table_headers'][1]+' |\n| --- | --- |\n'+'\n'.join(f'| [{names[i]}](https://github.com/Velbitty/{p[2]}) | {c["source"]["project_descriptions"][i]} |' for i,p in enumerate(PROJECTS)),b['limitations'],'</details>','## '+c['source']['approach_title'],'**'+c['source']['principles_lead']+'**','<details>\n<summary><strong>'+b['principles_title']+'</strong></summary>',b['principles_intro']]
  for i,g in enumerate(b['principles_groups']):
   out += ['### '+g['title'],g['intro']]
   for j,p in enumerate(b['principles'][i*10:(i+1)*10]):out += [f'#### {j+1:02}. '+p['text'],'**'+b['reason_label']+'** — '+p['reason'],'**'+b['choice_label']+'** — '+p['choice']]
- out+=['</details>','<p align="center"><strong>'+c['source']['closing_lead']+'</strong></p>',f'<p align="center"><a href="{full}">{labels[6]} ↗</a> · <a href="https://github.com/Velvitty?tab=repositories">GitHub</a></p>']
+ out+=['</details>','<p align="center"><strong>'+c['source']['closing_lead']+'</strong></p>',f'<p align="center"><a href="{full}">{labels[6]} ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>']
  (ROOT/('README.md' if lang=='ko' else f'README.{lang}.md')).write_text('\n\n'.join(out)+'\n')
 
 def main():
  for lang in LANGS:
   for mobile in (False,True):
    hero(lang,mobile);gallery(lang,mobile)
-   for i in range(8):project(lang,i,mobile)
+   for i in range(len(PROJECTS)):project(lang,i,mobile)
   language_buttons(lang);readme(lang)
  for lang,title,text,x,y,width,w,h in BOUNDS:
   assert x>=-1 and x+width<=w+1 and 0<=y<=h,(lang,title,text,x,y,width,w,h)
- print('Built 6 localized READMEs and 144 responsive SVG assets; text bounds passed.')
+ print('Built 6 localized READMEs and 156 responsive SVG assets; text bounds passed.')
 
 if __name__=='__main__':main()
