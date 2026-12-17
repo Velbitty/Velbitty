@@ -1,12 +1,8 @@
 {
   "model_sha256": "8723d47dde695523f8a60e7411c8e07d9983fb48f7185dbf80f8bdc9bd8df137",
-  "tile_width": 512,
-  "tile_height": 240,
-  "displacement_scale": 896,
-  "paint_bounds": [
-    -142,
-    -96,
-    317,
-    209
-  ]
+  "strips": {
+    "surface.png": "93de4ffba71a0b75a1b5f87a75344477f6904888a2656ccf155ecd3f37057d19",
+    "edge.png": "ee4391ce28425c3ece8f9ae33f439a9c8aed6e5a805c8b49908dc52f2288a740",
+    "lighting.png": "9169875103708989cb80fe8046f79a846ce2f6f744bf93e6e05a4057fcb9fcab"
+  }
 }

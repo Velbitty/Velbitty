@@ -112,119 +112,90 @@ def photo_print(s,name,x,y,w,h,rotation=0):
 @cache
 def belt_asset(name):
     path = Path(__file__).with_name('belt') / name
-    mime = 'webp' if path.suffix == '.webp' else 'png'
-    return 'data:image/' + mime + ';base64,' + base64.b64encode(path.read_bytes()).decode()
+    return 'data:image/png;base64,' + base64.b64encode(path.read_bytes()).decode()
 
 
-def hero_print(name, x, y, rotation):
-    # The print and its soft shadow move together as one small bitmap.
-    return (f'<g transform="rotate({rotation} {x+64} {y+44})">'
-            f'<image x="{x-70}" y="{y-70}" width="268" height="252" '
-            f'href="{belt_asset(name + ".webp")}"/></g>')
+def hero_print(scene, name, x, y, width, height, rotation):
+    """Use the portfolio's landscape coast and portrait flower frames."""
+    clip = 'print-' + name
+    scene.defs.append(f'<clipPath id="{clip}">{rect(x+5,y+5,width-10,height-20,"white",2)}</clipPath>')
+    frame = rect(x,y,width,height,'#fffdf9',5,'filter="url(#shadow)"')
+    photo = image(name,x+5,y+5,width-10,height-20,f'clip-path="url(#{clip})"')
+    return f'<g transform="rotate({rotation} {x+width/2} {y+height/2})">{frame}{photo}</g>'
 
 
-def restore_axis_motion(layer):
-    """Draw the six reference tracks on their original side of the ribbon."""
-    layer_name = layer.get('data-axis-layer')
-    layer.attrib.pop('filter', None)
-    motion = next(child for child in layer if child.get('class') == 'mobius-axes-motion')
-    motion.set('class', 'mobius-axes-motion flow')
-    for track in motion:
-        path = track.find(q('path'))
-        name = path.get('data-axis')
-        path_id = f'axis-{layer_name}-{name}'
-        path.set('id', path_id)
-        # Each use inherits its own stroke. The visible path keeps the exact
-        # source d and brightness animations, as does the depth gate on track.
-        color = path.attrib.pop('stroke')
-        track.set('stroke', color)
-        core_index = list(track).index(path)
-        for width, stroke, opacity in ((9, color, '.15'), (6.5, '#111522', '.92')):
-            track.insert(core_index, ET.Element(q('use'), {
-                'href': '#' + path_id, 'stroke': stroke, 'stroke-width': str(width),
-                'opacity': opacity,
-            }))
-            core_index += 1
+@cache
+def belt_model():
+    """Use the live portfolio's projected faces, clipping, light and axis tracks."""
+    source = (SOURCE / 'mobius-reference.svg').read_bytes()
+    directory = Path(__file__).with_name('belt')
+    layout = json.loads((directory / 'layout.json').read_text())
+    if hashlib.sha256(source).hexdigest() != layout['model_sha256']:
+        raise ValueError('Source mesh changed; run bake_belt.py')
+    for name, digest in layout['strips'].items():
+        if hashlib.sha256((directory / name).read_bytes()).hexdigest() != digest:
+            raise ValueError(f'Unexpected {name}; run bake_belt.py')
 
-    still = next(child for child in layer if child.get('class') == 'mobius-axes-still')
-    layer.remove(still)
-    ET.SubElement(layer, q('image'), {
-        'class': 'mobius-axes-still still', 'x': '-254', 'y': '-254',
-        'width': '508', 'height': '508', 'href': belt_asset('axis-' + layer_name + '.png'),
-    })
+    model = ET.fromstring(source)
+    definitions = {element.get('id'): element for element in model.find(q('defs'))}
+    group = model.find(q('g'))
+    solid = next(el for el in group.iter() if el.get('class') == 'mobius-solid')
+    faces = [el for el in solid if el.get('data-material-face')]
+    if len(faces) != 720:
+        raise ValueError('Incomplete portfolio mesh')
+    defs = [xml(definitions[key]) for key in ('axis-focus', 'mb-shadow', 'mb-smooth-outline')]
+    cycles = set()
+    for name in ('surface', 'edge'):
+        key = f'mb-{name}-material'
+        motion = definitions[key].find('.//' + q('animateTransform'))
+        if motion.get('values') != '0 0;1200 0':
+            raise ValueError('The material period changed')
+        cycles.add(motion.get('dur'))
+        defs.append(f'<image id="{key}" x="-1200" y="0" width="2400" height="120" '
+                    f'preserveAspectRatio="none" href="{belt_asset(name + ".png")}"/>')
+    if len(cycles) != 1:
+        raise ValueError('Surface and edge have different periods')
+
+    # Put the translation INSIDE each unmodified projection, never on the
+    # silhouette. Animate the actual instances to avoid stale SVG use clones.
+    for face in faces:
+        defs.append(xml(definitions[face.get('clip-path')[5:-1]]))
+        face[0][0].set('class', 'belt-flow')
+    light = next(el for el in solid if el.get('data-continuous-lighting'))
+    light.set('href', belt_asset('lighting.png'))
+    # bake_light applies the same colour matrix and alpha once.
+    del light.attrib['filter'], light.attrib['opacity']
+    for axis in group.iter():
+        if axis.get('class') == 'mobius-axes-motion':
+            axis.set('class', 'mobius-axes-motion flow')
+        elif axis.get('class') == 'mobius-axes-still':
+            axis.set('class', 'mobius-axes-still still')
+    return ''.join(defs), xml(group), cycles.pop()
 
 
 def mobius(scene):
-    """Sample one moving material through the fixed mesh's precomputed UVs."""
-    source = (SOURCE / 'mobius-reference.svg').read_bytes()
-    layout = json.loads((Path(__file__).with_name('belt') / 'layout.json').read_text())
-    if hashlib.sha256(source).hexdigest() != layout['model_sha256']:
-        raise ValueError('Source mesh changed; regenerate the profile maps with bake_belt.py')
-    model = ET.fromstring(source)
-    definitions = {entry.get('id'): entry for entry in model.find(q('defs'))}
-    retained = ('mb-shadow', 'mb-smooth-outline', 'belt-pearl', 'belt-edge',
-                'belt-satin', 'mb-surface-motif', 'mb-edge-motif')
-    scene.defs.extend(xml(definitions[name]) for name in retained)
-
-    width, height = layout['tile_width'], layout['tile_height']
-    x, y, w, h = layout['paint_bounds']
-    paint_bounds = f'x="{x}" y="{y}" width="{w}" height="{h}"'
-    field = 'x="-210" y="-160" width="420" height="330"'
-    left, right = min(-210, -width//2)-32, max(210, width//2)+32
-    top, bottom = min(-160, -height//2)-16, max(170, height//2)+16
-    sampling_bounds = f'x="{left}" y="{top}" width="{right-left}" height="{bottom-top}"'
-
-    scene.defs.append(
-        f'<pattern id="belt-tile" patternUnits="userSpaceOnUse" x="{-width//2}" '
-        f'y="{-height//2}" width="{width}" height="{height}" '
-        'viewBox="0 0 1200 240" preserveAspectRatio="none">'
-        '<use href="#mb-surface-motif"/><use href="#mb-edge-motif" y="120"/></pattern>'
-    )
-    scene.defs.append(
-        '<filter id="belt-wrap" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" '
-        f'{sampling_bounds} color-interpolation-filters="sRGB">'
-        f'<feImage {field} href="{belt_asset("displacement.png")}" preserveAspectRatio="none" result="uv"/>'
-        f'<feDisplacementMap {paint_bounds} in="SourceGraphic" in2="uv" '
-        f'scale="{layout["displacement_scale"]}" xChannelSelector="R" yChannelSelector="G" result="surface"/>'
-        f'<feComposite {paint_bounds} in="surface" in2="uv" operator="in"/></filter>'
-    )
-    duration = definitions['mb-surface-material'].find('.//' + q('animateTransform')).get('dur')
-    scene.css.append(
-        '@keyframes belt-advance{from{transform:translateX(0)}'
-        f'to{{transform:translateX({width}px)}}}}'
-        f'.belt-transport{{animation:belt-advance {duration} linear infinite}}'
-    )
-
-    group = model.find(q('g'))
-    for axis in (element for element in group if element.get('data-axis-layer')):
-        restore_axis_motion(axis)
-    solid = next(element for element in group.iter() if element.get('class') == 'mobius-solid')
-    for element in list(solid)[1:]:
-        solid.remove(element)
-    paint = ET.SubElement(solid, q('g'), {'filter': 'url(#belt-wrap)'})
-    ET.SubElement(paint, q('rect'), {
-        'class': 'belt-transport', 'x': str(left-width), 'y': str(top),
-        'width': str(right-left+width), 'height': str(bottom-top), 'fill': 'url(#belt-tile)'
-    })
-    ET.SubElement(solid, q('image'), {
-        'x': '-210', 'y': '-160', 'width': '420', 'height': '330',
-        'href': belt_asset('lighting.png')
-    })
-    return xml(group)
+    definitions, artwork, duration = belt_model()
+    scene.defs.append(definitions)
+    scene.css.append('@keyframes belt-advance{from{transform:translateX(0)}'
+                     'to{transform:translateX(1200px)}}'
+                     f'.belt-flow{{animation:belt-advance {duration} linear infinite}}')
+    # Faint inclined orbit behind the strip, as in .hero-art on the website.
+    return ('<ellipse rx="249" ry="102" cy="-12" transform="rotate(-21)" '
+            'fill="none" stroke="#b8a9ce" stroke-opacity=".14"/>' + artwork)
 
 
 def hero(lang,mobile=False):
- c=COPY[lang];base=BASE[lang];w,h=(640,820) if mobile else (1200,580)
+ c=COPY[lang];base=BASE[lang];w,h=(640,884) if mobile else (1200,580)
  s=SVG(lang,w,h,base['display_name']+' · '+c['art']['Small ideas.']+' '+c['art']['Useful possibilities.']);backdrop(s)
  s.add(s.text(base['display_name'],44,66,30,bold=True,width=250));s.add(s.text('VELBITTY',w-44,63,16,MUTED,True,width=180,anchor='end'))
  x=44;y=155 if mobile else 210;size=68 if mobile else 72
  s.add(s.text(c['art']['Small ideas.'],x,y,size,bold=True,width=545 if mobile else 530))
  s.add(s.text(c['art']['Useful possibilities.'],x,y+size*1.17,size,'url(#ink)',True,width=545 if mobile else 530))
  s.add(s.text(c['source']['promise'],44,y+size*1.17+55,30 if mobile else 24,MUTED,width=545 if mobile else 510))
- mx,my,scale=(320,515,1.12) if mobile else (875,287,1.12)
+ mx,my,scale=(320,561,1.07) if mobile else (875,285,1.12)
  s.add(f'<g transform="translate({mx} {my}) scale({scale})">'+mobius(s)+'</g>')
- s.add('<g class="float">'+hero_print('coast',44 if mobile else 687,365 if mobile else 100,-10)+'</g>')
- s.add('<g class="float" style="animation-delay:-2.8s">'+hero_print('botanical',463 if mobile else 1001,639 if mobile else 395,9)+'</g>')
+ s.add('<g class="float">'+hero_print(s,'coast',37 if mobile else 592,691 if mobile else 421,110,85,-10)+'</g>')
+ s.add('<g class="float" style="animation-delay:-3s">'+hero_print(s,'botanical',504 if mobile else 1072,352 if mobile else 98,88,108,9)+'</g>')
  by=h-43
  s.add(s.text(f'{len(PROJECTS):02}',44,by,27,bold=True));s.add(s.text(c['ui']['statProjects'],93,by,17,MUTED,width=125))
  s.add(s.text('06',238,by,27,bold=True));s.add(s.text(c['ui']['statLanguages'],287,by,17,MUTED,width=130))
@@ -350,7 +321,7 @@ def language_buttons(lang):
    s.write('language'+('-active' if active else '')+('-mobile' if mobile else '')+'.svg')
 
 def picture(lang,slug,alt,href=None):
- version=4 if slug=='hero' else (2 if slug in EXTRA['references'] else 1)
+ version=5 if slug=='hero' else (2 if slug in EXTRA['references'] else 1)
  base=f'assets/portfolio/{lang}/';body=f'<picture><source media="(max-width: 640px)" srcset="{base}{slug}-mobile.svg?v={version}" /><img src="{base}{slug}.svg?v={version}" width="100%" alt="{esc(alt)}" /></picture>'
  if href:body=f'<a href="{href}">{body}</a>'
  return '<p align="center">'+body+'</p>'

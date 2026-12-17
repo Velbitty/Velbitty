@@ -28,20 +28,19 @@ conceptual examples, not real application processing results. Image provenance
 is documented in `assets/README.md`. The original WebP photos remain embedded
 at full quality in the interactive HTML.
 
-The profile precomputes material coordinates from the source Möbius's 720
-face clips, affine UV transforms and original paint order. Each display
-update moves one repeating tile through that map, following the original
-positive-X, 5.6-second cycle. The original outline masks the result. Six axis markers follow the source
-9-second position and brightness tracks, switching between back and front
-layers at the source depth crossings. Thin vector strokes outline the moving
-markers. Lighting and photo shadows are baked once. Reduced motion shows the
-source resting markers and the belt at its resting position. The interactive HTML uses its own
-120 Hz logical timeline and late-frame interpolation.
+The GitHub hero uses the same 720 projected faces as the interactive
+portfolio. Each original clip, affine matrix and depth layer comes directly
+from `mobius-reference.svg`. Two 1200 × 120 material tiles are repeated once
+and translated along the local X axis in a 5.6 s loop. The axis markers use
+the original 9 s SVG tracks and depth changes. The lighting matrix and opacity
+are applied once during baking. Reduced motion shows the resting state.
+The live portfolio retains its own 120 Hz logical timeline and drag controls.
 
-The normal profile build reads the committed assets from `tools/profile/belt/`
-and checks their source-model digest. To refresh them after changing the model
-or hero photos, run `python3 tools/profile/bake_belt.py` (NumPy, Pillow, and
-FFmpeg with librsvg), then run the standard profile generator.
+After changing a motif or the source model, run
+`python3 tools/profile/bake_belt.py` (NumPy, Pillow and FFmpeg with librsvg).
+The regular build uses the checked-in strips and lighting. Run
+`python3 tools/profile/portfolio.py` followed by `python3 tools/profile/check_belt.py`
+from the repository root to rebuild and verify both layouts in all six languages.
 
 Profile image captions describe opening the live demonstration, rather than
 implying that a README image is a working slider. The live page retains the
