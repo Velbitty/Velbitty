@@ -2,6 +2,18 @@
 
 <p align="center"><a href="https://github.com/Velbitty"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/language-mobile.svg?v=1" /><img src="assets/portfolio/ko/language.svg?v=1" width="16%" alt="한국어" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.en.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/language-mobile.svg?v=1" /><img src="assets/portfolio/en/language.svg?v=1" width="16%" alt="English" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.ja.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/language-mobile.svg?v=1" /><img src="assets/portfolio/ja/language.svg?v=1" width="16%" alt="日本語" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.zh.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/language-active-mobile.svg?v=1" /><img src="assets/portfolio/zh/language-active.svg?v=1" width="16%" alt="中文" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.fr.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/fr/language-mobile.svg?v=1" /><img src="assets/portfolio/fr/language.svg?v=1" width="16%" alt="Français" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.es.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/language-mobile.svg?v=1" /><img src="assets/portfolio/es/language.svg?v=1" width="16%" alt="Español" /></picture></a></p>
 
+<a id="yeony-pro-creative-suite"></a>
+
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — 在 yeon.pro 开始创作" /></picture></a></p>
+
+<p align="center"><strong>从插画中提取线稿，从歌曲中识别和弦。</strong><br>从修饰照片到撰写小说，六款创作应用汇聚一处。<br>无需上传文件，打开浏览器即可开始创作。</p>
+
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+
+<p align="center"><a href="https://yeon.pro/"><strong>在 yeon.pro 开始创作 ↗</strong></a> · <a href="https://yeon.pro/#install">安装指南</a></p>
+
+---
+
 <p align="center"><a href="https://yeon.at/portfolio/?lang=zh"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/hero-mobile.svg?v=5" /><img src="assets/portfolio/zh/hero.svg?v=5" width="100%" alt="延 — 让灵感， 触手可及。" /></picture></a></p>
 
 <p align="center"><strong>无需上传文件，浏览器就是你的工作室。</strong></p>
@@ -236,15 +248,3 @@ v1.26.7 在 48 首合成伴奏的 1,536 拍中正确识别了 1,488 拍的根音
 <p align="center"><strong>小工具。长久的改变。</strong></p>
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=zh">打开完整体验 ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
-
----
-
-<a id="yeony-pro-creative-suite"></a>
-
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — 在 yeon.pro 开始创作" /></picture></a></p>
-
-<p align="center"><strong>从插画中提取线稿，从歌曲中识别和弦。</strong><br>从修饰照片到撰写小说，六款创作应用汇聚一处。<br>无需上传文件，打开浏览器即可开始创作。</p>
-
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
-
-<p align="center"><a href="https://yeon.pro/"><strong>在 yeon.pro 开始创作 ↗</strong></a> · <a href="https://yeon.pro/#install">安装指南</a></p>

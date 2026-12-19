@@ -1,4 +1,4 @@
-"""Self-contained animated artwork for the Yeony Pro profile footer.
+"""Self-contained animated artwork for the Yeony Pro profile banner and app links.
 
 sync_suite.py keeps the header logo and both icon sets in sync with yeon.pro.
 Use the original header image, including the transparent padding.

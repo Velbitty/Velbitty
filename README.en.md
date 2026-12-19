@@ -2,6 +2,18 @@
 
 <p align="center"><a href="https://github.com/Velbitty"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/language-mobile.svg?v=1" /><img src="assets/portfolio/ko/language.svg?v=1" width="16%" alt="한국어" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.en.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/language-active-mobile.svg?v=1" /><img src="assets/portfolio/en/language-active.svg?v=1" width="16%" alt="English" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.ja.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/language-mobile.svg?v=1" /><img src="assets/portfolio/ja/language.svg?v=1" width="16%" alt="日本語" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.zh.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/language-mobile.svg?v=1" /><img src="assets/portfolio/zh/language.svg?v=1" width="16%" alt="中文" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.fr.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/fr/language-mobile.svg?v=1" /><img src="assets/portfolio/fr/language.svg?v=1" width="16%" alt="Français" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.es.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/language-mobile.svg?v=1" /><img src="assets/portfolio/es/language.svg?v=1" width="16%" alt="Español" /></picture></a></p>
 
+<a id="yeony-pro-creative-suite"></a>
+
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.pro" /></picture></a></p>
+
+<p align="center"><strong>Extract line art from an illustration or find the chords in a song.</strong><br>From retouching photos to writing a novel, explore six creative apps in one place.<br>Work right in your browser without uploading your files.</p>
+
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+
+<p align="center"><a href="https://yeon.pro/"><strong>Get started at yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Installation guide</a></p>
+
+---
+
 <p align="center"><a href="https://yeon.at/portfolio/?lang=en"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/hero-mobile.svg?v=5" /><img src="assets/portfolio/en/hero.svg?v=5" width="100%" alt="Yeony — Ideas. In motion." /></picture></a></p>
 
 <p align="center"><strong>Your browser is your studio. No file uploads needed.</strong></p>
@@ -236,15 +248,3 @@ These are the standards I want to uphold so needed features work reliably across
 <p align="center"><strong>Small tools. Lasting change.</strong></p>
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=en">Open the full experience ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
-
----
-
-<a id="yeony-pro-creative-suite"></a>
-
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.pro" /></picture></a></p>
-
-<p align="center"><strong>Extract line art from an illustration or find the chords in a song.</strong><br>From retouching photos to writing a novel, explore six creative apps in one place.<br>Work right in your browser without uploading your files.</p>
-
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
-
-<p align="center"><a href="https://yeon.pro/"><strong>Get started at yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Installation guide</a></p>

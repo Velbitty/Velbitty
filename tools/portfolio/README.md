@@ -11,7 +11,8 @@ six languages, two photographs, and the exact 720-face Möbius model.
 
 From the repository root, run `python3 tools/profile/portfolio.py` to regenerate
 the six READMEs, 156 portfolio SVGs and eight Yeony Pro SVGs in `assets/portfolio/`.
-The footer uses two banner layouts and six individually linked app tiles.
+The Yeony Pro banner and six app links appear between the language selector
+and the portfolio hero in each translation.
 The banner pairs photography and sound with a painted flower and a handwritten
 journal. Each app tile alternates between Pro and Reference artwork. Reduced
 motion shows the completed drawings and the Pro icons.
