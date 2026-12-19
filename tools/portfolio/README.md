@@ -12,10 +12,19 @@ six languages, two photographs, and the exact 720-face Möbius model.
 From the repository root, run `python3 tools/profile/portfolio.py` to regenerate
 the six READMEs, 156 portfolio SVGs and eight Yeony Pro SVGs in `assets/portfolio/`.
 The footer uses two banner layouts and six individually linked app tiles.
-The generator in `tools/profile/suite.py` embeds the transparent Yeony Pro header
-and the Pro icons from `tools/profile/suite-assets/`. To update the artwork, copy
-the originals from Creative-Suite, update the source revision and logo filename
-and digest in the generator, then rebuild. The SVGs honor reduced motion.
+The banner pairs photography and sound with a painted flower and a handwritten
+journal. Each app tile alternates between Pro and Reference artwork. Reduced
+motion shows the completed drawings and the Pro icons.
+
+The **Sync yeon.pro profile artwork** workflow checks for changes every five
+minutes and also supports manual runs. `python3 tools/profile/sync_suite.py`
+uses the latest successful Creative-Suite Pages revision for the entire set.
+It reads the header image and icon filenames from the deployed index, validates
+all 13 originals, rebuilds the eight SVGs and updates their content-based version
+strings in the six READMEs. An unchanged set produces no commit. If a download
+or validation fails, the published profile stays intact. For a local check, run
+`python3 tools/profile/sync_suite.py --from-dir /path/to/Creative-Suite`.
+
 The existing `python3 tools/profile/build.py` command also selects this edition;
 `--legacy` reproduces the previous profile. Locale principles remain in
 `tools/profile/locales/`, while short copy, photos and interactive source are here.
@@ -24,7 +33,8 @@ GitHub sanitizes page JavaScript and inline styling in Markdown. The profile
 therefore uses declarative SVG/CSS previews. Each project image opens the matching
 interactive card, with the selected locale and an anchor. Source repository links
 remain in the expandable project table. MacGuard is categorized as security.
-The 20 original principles and their explanations remain in all six languages.
+The 20 original principles reuse the two-column and mobile cards in
+`assets/aurora/` with two expandable explanations in each language.
 
 SVG images are self-contained: embedded JPEG photo derivatives, outlined glyphs
 from the existing licensed subsets, and system font fallbacks for newly used

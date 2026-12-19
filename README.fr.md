@@ -89,12 +89,18 @@ La séparation en calques, la reconstitution des esquisses et des arrière-plans
 
 **Écouter le besoin. Construire sur des faits. Ouvrir à tous.**
 
-<details>
-<summary><strong>Deux séries de dix principes pour des outils utiles</strong></summary>
+<a id="principles"></a>
+
+## Deux séries de dix principes pour des outils utiles
+
+**Je crois que la valeur du développement réside dans sa capacité à rendre possible le prochain geste de quelqu’un.**
 
 Si le besoin est mal compris, même une fonction sophistiquée peut avoir du mal à trouver son utilité. Si une fonction nécessaire est lente ou peu fiable, cette utilité ne dure pas. J’ai donc formulé **pourquoi je développe** dans les « Dix principes au service des utilisateurs », et **comment préserver cette valeur** dans les « Dix principes de développement de Yeony ». Ce sont les critères auxquels je souhaite revenir chaque fois que j’ajoute une fonction ou change de direction.
 
-### Dix principes au service des utilisateurs
+<p align="center"><picture><source media="(max-width: 640px)" srcset="assets/aurora/fr/principles-mobile.svg?v=3" /><img src="assets/aurora/fr/principles.svg?v=3" width="100%" alt="Dix principes au service des utilisateurs et dix principes de développement de Yeony. Chaque panneau présente les principes 1 à 10. Dépliez les sections ci-dessous pour lire le texte intégral et les raisons de chaque principe." /></picture></p>
+
+<details>
+<summary><strong>Dix principes au service des utilisateurs · Pour quoi est-ce que je crée ?</strong></summary>
 
 Ces principes partent des besoins des personnes pour aboutir à des résultats qui les aident réellement.
 
@@ -158,7 +164,10 @@ Ces principes partent des besoins des personnes pour aboutir à des résultats q
 
 **Choix et attentes** — Je souhaite examiner l’exactitude, la clarté et l’effort requis, depuis le démarrage jusqu’à l’exploitation du résultat. Si l’utilisateur peut enchaîner naturellement avec sa prochaine tâche, l’utilité à l’origine du développement se vérifie concrètement.
 
-### Dix principes de développement de Yeony
+</details>
+
+<details>
+<summary><strong>Dix principes de développement de Yeony · Comment préserver cette valeur ?</strong></summary>
 
 Voici les critères que je souhaite respecter pour que les fonctions nécessaires restent fiables dans des environnements variés et puissent être améliorées au fil du temps.
 
@@ -232,10 +241,10 @@ Voici les critères que je souhaite respecter pour que les fonctions nécessaire
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=1" /><img src="assets/portfolio/suite/banner.svg?v=1" width="100%" alt="Yeony Pro Creative Suite — Commencer sur yeon.pro" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — Commencer sur yeon.pro" /></picture></a></p>
 
 <p align="center"><strong>Isolez le tracé d’une illustration ou retrouvez les accords d’une chanson.</strong><br>De la retouche photo à l’écriture d’un roman, découvrez six applications de création réunies au même endroit.<br>Travaillez dans votre navigateur sans envoyer vos fichiers sur un serveur.</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=1" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=1" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=1" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=1" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=1" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
 <p align="center"><a href="https://yeon.pro/"><strong>Commencer sur yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Guide d’installation</a></p>

@@ -89,12 +89,18 @@ v1.26.7 在 48 首合成伴奏的 1,536 拍中正确识别了 1,488 拍的根音
 
 **发现需求。依据事实。让人人可用。**
 
-<details>
-<summary><strong>为实用而立的两组十项原则</strong></summary>
+<a id="principles"></a>
+
+## 为实用而立的两组十项原则
+
+**我认为，开发的价值在于让某个人的下一步行动成为可能。**
 
 如果误判需求，再精巧的功能也难以找到用武之地；即使功能确有必要，若运行缓慢或容易中断，也难以持续发挥作用。因此，我用“用户价值十项原则”梳理**为了什么而开发**，用“延的开发十项原则”说明**如何守护这些价值**。每当增加功能或调整方向时，我都希望回到这些判断标准。
 
-### 用户价值十项原则
+<p align="center"><picture><source media="(max-width: 640px)" srcset="assets/aurora/zh/principles-mobile.svg?v=3" /><img src="assets/aurora/zh/principles.svg?v=3" width="100%" alt="用户价值十项原则与延的开发十项原则。每张卡片列出一至十项原则。展开下方内容，即可阅读全文及每项原则的理由。" /></picture></p>
+
+<details>
+<summary><strong>用户价值十项原则 · 为了什么而开发</strong></summary>
 
 从人的需要出发，走向真正有帮助的结果。
 
@@ -158,7 +164,10 @@ v1.26.7 在 48 首合成伴奏的 1,536 拍中正确识别了 1,488 拍的根音
 
 **选择与期待** — 我希望从开始使用到结果的利用，检查准确性、易理解程度和所需付出。如果用户能自然地衔接自己的下一项任务，开发最初追求的“实用”就能通过真实结果得到验证。
 
-### 延的开发十项原则
+</details>
+
+<details>
+<summary><strong>延的开发十项原则 · 如何守护这些价值</strong></summary>
 
 让必要的功能在不同环境中可靠运行，并能够随着时间持续改进，这是我希望遵守的标准。
 
@@ -232,10 +241,10 @@ v1.26.7 在 48 首合成伴奏的 1,536 拍中正确识别了 1,488 拍的根音
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=1" /><img src="assets/portfolio/suite/banner.svg?v=1" width="100%" alt="Yeony Pro Creative Suite — 在 yeon.pro 开始创作" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — 在 yeon.pro 开始创作" /></picture></a></p>
 
 <p align="center"><strong>从插画中提取线稿，从歌曲中识别和弦。</strong><br>从修饰照片到撰写小说，六款创作应用汇聚一处。<br>无需上传文件，打开浏览器即可开始创作。</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=1" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=1" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=1" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=1" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=1" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
 <p align="center"><a href="https://yeon.pro/"><strong>在 yeon.pro 开始创作 ↗</strong></a> · <a href="https://yeon.pro/#install">安装指南</a></p>

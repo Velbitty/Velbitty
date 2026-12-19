@@ -89,12 +89,18 @@ La separación de capas, la reconstrucción de bocetos y fondos y el reconocimie
 
 **Encontrar la necesidad. Crear con fundamento. Abrirlo a todos.**
 
-<details>
-<summary><strong>Dos decálogos para crear herramientas útiles</strong></summary>
+<a id="principles"></a>
+
+## Dos decálogos para crear herramientas útiles
+
+**Creo que el valor del desarrollo consiste en hacer posible el siguiente paso de alguien.**
 
 Si se interpreta mal una necesidad, incluso una función sofisticada puede no encontrar su lugar. Si una función necesaria es lenta o poco fiable, resulta difícil mantener su utilidad. Por eso, he recogido **para qué desarrollo** en el «Decálogo del valor para el usuario» y **cómo proteger ese valor** en el «Decálogo de desarrollo de Yeony». Son los criterios a los que quiero volver cada vez que añado una función o cambio de rumbo.
 
-### Decálogo del valor para el usuario
+<p align="center"><picture><source media="(max-width: 640px)" srcset="assets/aurora/es/principles-mobile.svg?v=3" /><img src="assets/aurora/es/principles.svg?v=3" width="100%" alt="Decálogo del valor para el usuario y decálogo de desarrollo de Yeony. Cada panel muestra los principios del 1 al 10. Despliega las secciones siguientes para leer el texto completo y las razones de cada principio." /></picture></p>
+
+<details>
+<summary><strong>Decálogo del valor para el usuario · ¿Para qué desarrollo?</strong></summary>
 
 Estos principios parten de las necesidades de las personas para llegar a resultados que realmente ayuden.
 
@@ -158,7 +164,10 @@ Estos principios parten de las necesidades de las personas para llegar a resulta
 
 **Decisiones y expectativas** — Quiero revisar la exactitud, la claridad y el esfuerzo necesario desde el inicio hasta el aprovechamiento del resultado. Si el usuario puede continuar de forma natural con su siguiente tarea, la utilidad que motivó el desarrollo se confirma en la práctica.
 
-### Decálogo de desarrollo de Yeony
+</details>
+
+<details>
+<summary><strong>Decálogo de desarrollo de Yeony · ¿Cómo protejo ese valor?</strong></summary>
 
 Son los criterios que quiero respetar para que las funciones necesarias sean fiables en distintos entornos y puedan seguir mejorando con el tiempo.
 
@@ -232,10 +241,10 @@ Son los criterios que quiero respetar para que las funciones necesarias sean fia
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=1" /><img src="assets/portfolio/suite/banner.svg?v=1" width="100%" alt="Yeony Pro Creative Suite — Empezar en yeon.pro" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — Empezar en yeon.pro" /></picture></a></p>
 
 <p align="center"><strong>Separa los trazos de una ilustración o descubre los acordes de una canción.</strong><br>Desde retocar fotos hasta escribir una novela, tienes seis aplicaciones creativas en un solo lugar.<br>Trabaja en tu navegador sin subir tus archivos.</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=1" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=1" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=1" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=1" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=1" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
 <p align="center"><a href="https://yeon.pro/"><strong>Empezar en yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Guía de instalación</a></p>

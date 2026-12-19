@@ -1,0 +1,48 @@
+name: Sync yeon.pro profile artwork
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-yeon-profile.yml'
+      - 'tools/profile/sync_suite.py'
+      - 'tools/profile/suite*.py'
+  workflow_dispatch:
+  schedule:
+    - cron: '1,6,11,16,21,26,31,36,41,46,51,56 * * * *'
+
+permissions:
+  contents: write
+concurrency:
+  group: sync-yeon-profile
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Velbitty/Velbitty' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            tools/profile
+            tools/portfolio
+            assets/portfolio/suite
+      - name: Check the latest successful yeon.pro deployment
+        run: python3 -B tools/profile/sync_suite.py
+      - name: Publish only changed artwork and image versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- tools/profile/suite-assets/ assets/portfolio/suite/ README.md README.{en,ja,zh,fr,es}.md
+          if git diff --cached --quiet; then
+            echo 'The profile already matches yeon.pro.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync profile artwork with the latest yeon.pro deployment'
+          git -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

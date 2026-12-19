@@ -89,12 +89,18 @@ iFi K2HD의 192 kHz에 비해 출력 표본률은 두 배입니다. 최대 설�
 
 **필요를 발견하고. 근거로 만들고. 누구나 쓰도록.**
 
-<details>
-<summary><strong>쓰임을 위한 두 가지 10계명</strong></summary>
+<a id="principles"></a>
+
+## 쓰임을 위한 두 가지 10계명
+
+**개발의 가치는, 누군가의 다음 행동을 가능하게 하는 데 있다고 생각합니다.**
 
 필요를 잘못 짚으면 정교한 기능도 쓰일 자리를 찾기 어렵고, 필요한 기능도 느리거나 쉽게 멈추면 쓰임이 이어지기 어렵습니다. 그래서 **무엇을 위해 만들지**는 「이용자 가치 지향 10계명」으로, **그 가치를 어떻게 지킬지**는 「연이 개발 지향 10계명」으로 정리했습니다. 기능을 더하거나 방향을 바꿀 때마다 돌아보고 싶은 판단 기준입니다.
 
-### 이용자 가치 지향 10계명
+<p align="center"><picture><source media="(max-width: 640px)" srcset="assets/aurora/principles-mobile.svg?v=3" /><img src="assets/aurora/principles.svg?v=3" width="100%" alt="이용자 가치 지향 10계명과 연이 개발 지향 10계명. 각 카드에 원칙 1번부터 10번까지 담았습니다. 전체 원문과 각 원칙의 이유는 아래에서 펼쳐 읽을 수 있습니다." /></picture></p>
+
+<details>
+<summary><strong>이용자 가치 지향 10계명 · 무엇을 위해 만드는가</strong></summary>
 
 사람의 필요에서 출발해, 실제로 도움이 되는 결과에 닿기 위한 기준입니다.
 
@@ -158,7 +164,10 @@ iFi K2HD의 192 kHz에 비해 출력 표본률은 두 배입니다. 최대 설�
 
 **선택과 기대** — 시작부터 결과의 활용까지 살피며 정확성, 이해하기 쉬운 정도, 필요한 수고를 점검하고자 합니다. 이용자가 자신의 다음 작업으로 자연스럽게 이어 갈 수 있다면, 개발의 출발점이었던 ‘쓰임’도 실제 결과로 확인할 수 있을 것입니다.
 
-### 연이 개발 지향 10계명
+</details>
+
+<details>
+<summary><strong>연이 개발 지향 10계명 · 그 가치를 어떻게 지킬 것인가</strong></summary>
 
 필요한 기능이 다양한 환경에서 신뢰할 수 있게 동작하고, 시간이 지나도 개선될 수 있도록 지키고 싶은 기준입니다.
 
@@ -232,10 +241,10 @@ iFi K2HD의 192 kHz에 비해 출력 표본률은 두 배입니다. 최대 설�
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=1" /><img src="assets/portfolio/suite/banner.svg?v=1" width="100%" alt="Yeony Pro Creative Suite — yeon.pro에서 시작하기" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — yeon.pro에서 시작하기" /></picture></a></p>
 
 <p align="center"><strong>그림에서 선화를, 노래에서 코드를.</strong><br>사진 보정부터 소설 집필까지, 여섯 가지 창작 앱을 한곳에 모았습니다.<br>파일 업로드 없이 브라우저에서 바로 시작하세요.</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=1" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=1" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=1" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=1" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=1" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
 <p align="center"><a href="https://yeon.pro/"><strong>yeon.pro에서 시작하기 ↗</strong></a> · <a href="https://yeon.pro/#install">설치 안내</a></p>

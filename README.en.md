@@ -89,12 +89,18 @@ Layer separation, rough-sketch and background completion, and chord recognition 
 
 **Find the need. Build on evidence. Open it to everyone.**
 
-<details>
-<summary><strong>Two sets of ten principles for useful tools</strong></summary>
+<a id="principles"></a>
+
+## Two sets of ten principles for useful tools
+
+**I believe the value of development lies in making someone’s next action possible.**
 
 When a need is misunderstood, even a sophisticated feature can struggle to find a use. When a needed feature is slow or unreliable, that usefulness is hard to sustain. I therefore set out **what I build for** in “Ten Principles for User Value” and **how I protect that value** in “Yeony’s Ten Development Principles.” These are the criteria I want to revisit whenever I add a feature or change direction.
 
-### Ten Principles for User Value
+<p align="center"><picture><source media="(max-width: 640px)" srcset="assets/aurora/en/principles-mobile.svg?v=3" /><img src="assets/aurora/en/principles.svg?v=3" width="100%" alt="Ten Principles for User Value and Yeony’s Ten Development Principles. Each panel lists principles 1–10. Expand the sections below to read the full text and the reasoning behind each principle." /></picture></p>
+
+<details>
+<summary><strong>Ten Principles for User Value · What am I building for?</strong></summary>
 
 These principles begin with people’s needs and aim for outcomes that actually help.
 
@@ -158,7 +164,10 @@ These principles begin with people’s needs and aim for outcomes that actually 
 
 **Choice and expectation** — I want to examine accuracy, clarity, and effort from the first step through using the result. If people can move naturally into their next task, the usefulness that motivated development can be confirmed in practice.
 
-### Yeony’s Ten Development Principles
+</details>
+
+<details>
+<summary><strong>Yeony’s Ten Development Principles · How do I protect that value?</strong></summary>
 
 These are the standards I want to uphold so needed features work reliably across environments and can keep improving over time.
 
@@ -232,10 +241,10 @@ These are the standards I want to uphold so needed features work reliably across
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=1" /><img src="assets/portfolio/suite/banner.svg?v=1" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.pro" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.pro" /></picture></a></p>
 
 <p align="center"><strong>Extract line art from an illustration or find the chords in a song.</strong><br>From retouching photos to writing a novel, explore six creative apps in one place.<br>Work right in your browser without uploading your files.</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=1" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=1" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=1" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=1" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=1" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
 <p align="center"><a href="https://yeon.pro/"><strong>Get started at yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Installation guide</a></p>

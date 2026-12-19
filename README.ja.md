@@ -89,12 +89,18 @@ v1.26.7は合成伴奏48曲の1,536拍中1,488拍で根音が一致。巻弦と�
 
 **必要を見つける。根拠でつくる。誰もが使えるように。**
 
-<details>
-<summary><strong>役立つ道具のための二つの十箇条</strong></summary>
+<a id="principles"></a>
+
+## 役立つ道具のための二つの十箇条
+
+**開発の価値は、誰かの次の行動を可能にすることにあると考えています。**
 
 必要を取り違えると、精巧な機能でも使われる場を見つけにくくなります。必要な機能でも、遅かったり止まりやすかったりすれば、使い続けてもらうことは難しくなります。そこで、**何のために作るか**を「利用者の価値を大切にする十箇条」に、**その価値をどう守るか**を「ヨニの開発十箇条」にまとめました。機能を加えたり方向を変えたりするたびに、立ち返りたい判断の基準です。
 
-### 利用者の価値を大切にする十箇条
+<p align="center"><picture><source media="(max-width: 640px)" srcset="assets/aurora/ja/principles-mobile.svg?v=3" /><img src="assets/aurora/ja/principles.svg?v=3" width="100%" alt="利用者の価値を大切にする十箇条と、ヨニの開発十箇条。各カードに一から十までの原則を掲載しています。全文と各原則の理由は、下の項目を開いて読めます。" /></picture></p>
+
+<details>
+<summary><strong>利用者の価値を大切にする十箇条 · 何のために作るのか</strong></summary>
 
 人の必要から出発し、実際に役立つ結果へたどり着くための基準です。
 
@@ -158,7 +164,10 @@ v1.26.7は合成伴奏48曲の1,536拍中1,488拍で根音が一致。巻弦と�
 
 **選択と期待** — 開始から結果の活用までを見渡し、正確さ、分かりやすさ、必要な手間を点検したいと思います。利用者が次の作業へ自然につなげられるなら、開発の出発点だった「役立つこと」を実際の結果として確かめられます。
 
-### ヨニの開発十箇条
+</details>
+
+<details>
+<summary><strong>ヨニの開発十箇条 · その価値をどう守るのか</strong></summary>
 
 必要な機能がさまざまな環境で確実に動き、時間がたっても改善できるよう、守りたい基準です。
 
@@ -232,10 +241,10 @@ v1.26.7は合成伴奏48曲の1,536拍中1,488拍で根音が一致。巻弦と�
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=1" /><img src="assets/portfolio/suite/banner.svg?v=1" width="100%" alt="Yeony Pro Creative Suite — yeon.pro で始める" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — yeon.pro で始める" /></picture></a></p>
 
 <p align="center"><strong>イラストから線画を、好きな曲からコードを。</strong><br>写真の補正から小説の執筆まで、6つの創作アプリをひとつにまとめました。<br>ファイルをアップロードせずに、ブラウザですぐに始められます。</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=1" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=1" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=1" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=1" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=1" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
 <p align="center"><a href="https://yeon.pro/"><strong>yeon.pro で始める ↗</strong></a> · <a href="https://yeon.pro/#install">インストール方法</a></p>

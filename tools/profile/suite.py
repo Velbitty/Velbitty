@@ -1,32 +1,33 @@
 """Self-contained animated artwork for the Yeony Pro profile footer.
 
-Brand assets are byte-for-byte copies from Velbitty/Creative-Suite, revision
-93e4b250695f5eb49baa6c04917da38293e6f511. The header uses assets/yeony-073e7a66.webp
-and the six Pro tiles use <slug>/pro-icon-192.png (stored here as <slug>.png).
-Use the transparent header asset in its original square, including its padding.
+sync_suite.py keeps the header logo and both icon sets in sync with yeon.pro.
+Use the original header image, including the transparent padding.
 """
 from base64 import b64encode
 from functools import cache
 from html import escape
 from pathlib import Path
 from xml.etree import ElementTree as ET
-import hashlib
 import json
 
 HERE = Path(__file__).parent
 ASSETS = HERE / 'suite-assets'
-LOGO = 'yeony-073e7a66.webp'
 SLUGS = ('illustracy', 'posity', 'chordity', 'posty', 'analog-soul', 'upscaly')
 TINTS = ('#acb9ff', '#ffc582', '#dda3ff', '#ffa6bd', '#f4c784', '#7be0db')
 REDUCE = '@media(prefers-reduced-motion:reduce){*{animation:none!important}.sweep{display:none}}'
 
 
-@cache
+def asset(key):
+    pattern = 'yeony-*.*' if key == 'logo' else key + '.*'
+    matches = list(ASSETS.glob(pattern))
+    if len(matches) != 1:
+        raise ValueError(f'Expected one Yeony Pro asset for {key}, found {len(matches)}')
+    return matches[0]
+
+
 def data(path):
     raw = path.read_bytes()
-    if path.name == LOGO and not hashlib.sha256(raw).hexdigest().startswith('073e7a66'):
-        raise ValueError('Check the Yeony Pro header artwork and update its version')
-    fmt = 'jpeg' if path.suffix == '.jpg' else path.suffix[1:]
+    fmt = {'.jpg': 'jpeg', '.svg': 'svg+xml'}.get(path.suffix, path.suffix[1:])
     return f'data:image/{fmt};base64,' + b64encode(raw).decode('ascii')
 
 
@@ -209,14 +210,14 @@ def player():
 def ornaments():
     parts = []
     for i, (x,y,r,color) in enumerate([
-        (-221,-79,17,'pearl'), (168,135,16,'aqua'), (247,52,8,'pearl'),
-        (-126,-158,6,'aqua'), (-288,7,7,'aqua'), (-40,168,6,'pearl')
+        (-233,-31,14,'pearl'), (103,156,15,'aqua'), (257,33,8,'pearl'),
+        (-108,-153,7,'aqua'), (-288,7,7,'aqua'), (-40,168,6,'pearl')
     ]):
         parts.append(f'<g transform="translate({x} {y})"><circle class="float" '
                      f'style="animation-delay:-{i*1.3}s" r="{r}" fill="url(#{color})"/></g>')
     for i, (x,y,scale) in enumerate([
-        (-163,-126,.94),(-183,-142,.36),(58,-134,.52),(213,-31,.8),
-        (205,102,1.15),(224,119,.39),(-96,116,.75),(-250,22,.52)
+        (-91,-146,.63),(-65,-156,.37),(58,-134,.52),(213,-31,.8),
+        (206,30,.92),(224,45,.39),(-96,116,.75),(-250,22,.52)
     ]):
         parts.append(f'<g transform="translate({x} {y}) scale({scale})">'
                      f'<use href="#star" class="twinkle" style="animation-delay:-{i*.87}s" '
@@ -225,16 +226,22 @@ def ornaments():
 
 
 def banner(out, mobile):
+    if __package__:
+        from . import suite_creative
+    else:
+        import suite_creative
+    draw_motion, canvas = suite_creative.canvas()
+    ink_motion, journal = suite_creative.journal()
     w,h = (640,752) if mobile else (1200,460)
     cx,cy = (320,408) if mobile else (883,230)
     clouds,sky = aurora(w,h,mobile)
     # Use the mark's own alpha for its moving reflection, never a traced shape.
-    defs = PAINT + clouds + f"""
+    defs = PAINT + suite_creative.PAINT + clouds + f"""
     <clipPath id="page"><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="34"/></clipPath>
     <clipPath id="print"><rect x="-65" y="-49" width="130" height="90" rx="6"/></clipPath>
     <clipPath id="front"><rect x="-340" y="0" width="680" height="220"/></clipPath>
     <clipPath id="back"><rect x="-340" y="-220" width="680" height="220"/></clipPath>
-    <image id="mark" href="{data(ASSETS / LOGO)}" x="-185" y="-185" width="370" height="370"/>
+    <image id="mark" href="{data(asset('logo'))}" x="-185" y="-185" width="370" height="370"/>
     <mask id="shine" maskUnits="userSpaceOnUse" x="-185" y="-185" width="370" height="370"
           style="mask-type:alpha"><use href="#mark"/></mask>
     <mask id="pro-type" maskUnits="userSpaceOnUse" x="310" y="-94" width="200" height="111">
@@ -281,13 +288,13 @@ def banner(out, mobile):
           </g></g>
         </g>
         <g clip-path="url(#front)">{ring}</g>
-        {picture_frame()}{player()}{ornaments()}
+        {ornaments()}{picture_frame()}{player()}{canvas}{journal}
       </g>
       {wordmark}{button}
     </g>
     <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="34" fill="none" stroke="url(#rim)" stroke-width="2"/>"""
     write(out / ('banner-mobile.svg' if mobile else 'banner.svg'), w, h,
-          'Yeony Pro Creative Suite · yeon.pro', defs, MOTION, art)
+          'Yeony Pro Creative Suite · yeon.pro', defs, MOTION + draw_motion + ink_motion, art)
 
 
 def tile(out, slug, name, i):
@@ -301,6 +308,8 @@ def tile(out, slug, name, i):
     css = """
     @keyframes drift {0%,60%,100%{transform:translateY(0)}78%{transform:translateY(-7px)}}
     .app{animation:drift 6s ease-in-out infinite}
+    @keyframes alternate {0%,65%,94%,100%{opacity:0}70%,89%{opacity:1}}
+    .reference{animation:alternate 12s ease-in-out infinite}
     @media(max-width:96px){.name,.panel{display:none}.badge{transform:translate(96px,75px) scale(1.77)}}
     """
     art = f"""
@@ -311,7 +320,8 @@ def tile(out, slug, name, i):
     <g class="badge" transform="translate(96 59)">
       <ellipse cy="33" rx="53" ry="16" fill="url(#shade)"/>
       <g class="app" style="animation-delay:{i*.68-4.2:.2f}s">
-        <image href="{data(ASSETS/(slug+'.png'))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>
+        <image href="{data(asset(slug))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>
+        <image class="reference" opacity="0" href="{data(asset(slug+'-reference'))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>
       </g>
     </g>
     <g class="name">{label(name,96,126,21,'#282e48',-.02,True)}</g>"""

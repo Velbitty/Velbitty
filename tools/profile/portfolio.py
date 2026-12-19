@@ -326,7 +326,10 @@ def language_buttons(lang):
 
 def picture(lang,slug,alt,href=None):
  version=5 if slug=='hero' else (2 if slug in EXTRA['references'] else 1)
- base=f'assets/portfolio/{lang}/';body=f'<picture><source media="(max-width: 640px)" srcset="{base}{slug}-mobile.svg?v={version}" /><img src="{base}{slug}.svg?v={version}" width="100%" alt="{esc(alt)}" /></picture>'
+ def src(key):
+  if lang=='suite':return suite_src(key)
+  return f'assets/portfolio/{lang}/{key}.svg?v={version}'
+ body=f'<picture><source media="(max-width: 640px)" srcset="{src(slug+"-mobile")}" /><img src="{src(slug)}" width="100%" alt="{esc(alt)}" /></picture>'
  if href:body=f'<a href="{href}">{body}</a>'
  return '<p align="center">'+body+'</p>'
 
@@ -359,14 +362,18 @@ SUITE_COPY = {
 
 SUITE_NAMES = {slug:name for name,slug,*_ in PROJECTS if slug in suite.SLUGS}
 
+def suite_src(slug):
+ path=OUT/'suite'/f'{slug}.svg'
+ version=hashlib.sha256(path.read_bytes()).hexdigest()[:12]
+ return f'assets/portfolio/suite/{slug}.svg?v={version}'
+
 def suite_footer(lang):
  lead,description,privacy,start,install=SUITE_COPY[lang]
  url='https://yeon.pro/'
- assets='assets/portfolio/suite/'
  icons=[]
  for slug in suite.SLUGS:
   name=esc(SUITE_NAMES[slug])
-  icons.append(f'<a href="{url}?open={slug}" title="{name}"><img src="{assets}{slug}.svg?v=1" width="16%" alt="{name}" /></a>')
+  icons.append(f'<a href="{url}?open={slug}" title="{name}"><img src="{suite_src(slug)}" width="16%" alt="{name}" /></a>')
  return [
   '---',
   '<a id="yeony-pro-creative-suite"></a>',
@@ -392,11 +399,15 @@ def readme(lang):
    value,detail=ui['metrics'][slug]
    links=' · '.join(f'[{label}]({url})' for label,url in EXTRA['references'][slug].items())
    out.append(f'**{names[i]} · {value}**  \n{detail}  \n{links}')
- out+=['<details>\n<summary><strong>'+b['project_details']+'</strong></summary>','| '+labels[7]+' | '+b['table_headers'][1]+' |\n| --- | --- |\n'+'\n'.join(f'| [{names[i]}](https://github.com/Velbitty/{p[2]}) | {c["source"]["project_descriptions"][i]} |' for i,p in enumerate(PROJECTS)),b['limitations'],'</details>','## '+c['source']['approach_title'],'**'+c['source']['principles_lead']+'**','<details>\n<summary><strong>'+b['principles_title']+'</strong></summary>',b['principles_intro']]
+ out+=['<details>\n<summary><strong>'+b['project_details']+'</strong></summary>','| '+labels[7]+' | '+b['table_headers'][1]+' |\n| --- | --- |\n'+'\n'.join(f'| [{names[i]}](https://github.com/Velbitty/{p[2]}) | {c["source"]["project_descriptions"][i]} |' for i,p in enumerate(PROJECTS)),b['limitations'],'</details>','## '+c['source']['approach_title'],'**'+c['source']['principles_lead']+'**']
+ base='assets/aurora/'+('' if lang=='ko' else lang+'/')
+ art=f'<p align="center"><picture><source media="(max-width: 640px)" srcset="{base}principles-mobile.svg?v=3" /><img src="{base}principles.svg?v=3" width="100%" alt="{esc(b["principles_alt"])}" /></picture></p>'
+ out+=['<a id="principles"></a>','## '+b['principles_title'],'**'+b['principles_lead']+'**',b['principles_intro'],art]
  for i,g in enumerate(b['principles_groups']):
-  out += ['### '+g['title'],g['intro']]
+  out += ['<details>\n<summary><strong>'+g['title']+' · '+g['question']+'</strong></summary>',g['intro']]
   for j,p in enumerate(b['principles'][i*10:(i+1)*10]):out += [f'#### {j+1:02}. '+p['text'],'**'+b['reason_label']+'** — '+p['reason'],'**'+b['choice_label']+'** — '+p['choice']]
- out+=['</details>','<p align="center"><strong>'+c['source']['closing_lead']+'</strong></p>',f'<p align="center"><a href="{full}">{labels[6]} ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>']
+  out.append('</details>')
+ out+=['<p align="center"><strong>'+c['source']['closing_lead']+'</strong></p>',f'<p align="center"><a href="{full}">{labels[6]} ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>']
  out.extend(suite_footer(lang))
  (ROOT/('README.md' if lang=='ko' else f'README.{lang}.md')).write_text('\n\n'.join(out)+'\n')
 
