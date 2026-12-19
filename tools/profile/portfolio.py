@@ -9,6 +9,10 @@ from functools import cache
 import hashlib
 from html import escape
 import base64, json, math, re, xml.etree.ElementTree as ET
+if __package__:
+ from . import suite
+else:
+ import suite
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'tools/portfolio'
@@ -353,20 +357,22 @@ SUITE_COPY = {
         'Empezar en yeon.pro', 'Guía de instalación'),
 }
 
+SUITE_NAMES = {slug:name for name,slug,*_ in PROJECTS if slug in suite.SLUGS}
+
 def suite_footer(lang):
  lead,description,privacy,start,install=SUITE_COPY[lang]
  url='https://yeon.pro/'
- assets='https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/'
- names={slug:name for name,slug,*_ in PROJECTS}
+ assets='assets/portfolio/suite/'
  icons=[]
- for slug in ('illustracy','posity','chordity','posty','analog-soul','upscaly'):
-  name=esc(names[slug])
-  icons.append(f'<a href="{url}?open={slug}" title="{name}"><img src="{assets}{slug}/pro-icon-192.png" width="38" height="38" alt="{name}" /></a>')
+ for slug in suite.SLUGS:
+  name=esc(SUITE_NAMES[slug])
+  icons.append(f'<a href="{url}?open={slug}" title="{name}"><img src="{assets}{slug}.svg?v=1" width="16%" alt="{name}" /></a>')
  return [
   '---',
-  f'<h3 align="center"><a href="{url}"><img src="{assets}yeony.svg" width="52" height="46" alt="" /><br>Yeony Pro Creative Suite</a></h3>',
+  '<a id="yeony-pro-creative-suite"></a>',
+  picture('suite','banner','Yeony Pro Creative Suite — '+start,url),
   f'<p align="center"><strong>{esc(lead)}</strong><br>{esc(description)}<br>{esc(privacy)}</p>',
-  '<p align="center">'+' '.join(icons)+'</p>',
+  '<p align="center">'+''.join(icons)+'</p>',
   f'<p align="center"><a href="{url}"><strong>{esc(start)} ↗</strong></a> · <a href="{url}#install">{esc(install)}</a></p>',
  ]
 
@@ -395,6 +401,7 @@ def readme(lang):
  (ROOT/('README.md' if lang=='ko' else f'README.{lang}.md')).write_text('\n\n'.join(out)+'\n')
 
 def main():
+ suite.build(OUT/'suite',SUITE_NAMES)
  for lang in LANGS:
   for mobile in (False,True):
    hero(lang,mobile);gallery(lang,mobile)
@@ -402,6 +409,6 @@ def main():
   language_buttons(lang);readme(lang)
  for lang,title,text,x,y,width,w,h in BOUNDS:
   assert x>=-1 and x+width<=w+1 and 0<=y<=h,(lang,title,text,x,y,width,w,h)
- print('Built 6 localized READMEs and 156 responsive SVG assets; text bounds passed.')
+ print('Built 6 localized READMEs, 156 profile SVGs and 8 Yeony Pro SVGs; text bounds passed.')
 
 if __name__=='__main__':main()

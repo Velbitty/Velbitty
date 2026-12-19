@@ -10,7 +10,12 @@ external runtime dependency is needed. The output contains the CSS, JavaScript,
 six languages, two photographs, and the exact 720-face Möbius model.
 
 From the repository root, run `python3 tools/profile/portfolio.py` to regenerate
-the six READMEs and 156 responsive SVG assets in `assets/portfolio/`.
+the six READMEs, 156 portfolio SVGs and eight Yeony Pro SVGs in `assets/portfolio/`.
+The footer uses two banner layouts and six individually linked app tiles.
+The generator in `tools/profile/suite.py` embeds the transparent Yeony Pro header
+and the Pro icons from `tools/profile/suite-assets/`. To update the artwork, copy
+the originals from Creative-Suite, update the source revision and logo filename
+and digest in the generator, then rebuild. The SVGs honor reduced motion.
 The existing `python3 tools/profile/build.py` command also selects this edition;
 `--legacy` reproduces the previous profile. Locale principles remain in
 `tools/profile/locales/`, while short copy, photos and interactive source are here.
