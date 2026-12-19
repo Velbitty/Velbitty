@@ -227,3 +227,13 @@ Voici les critères que je souhaite respecter pour que les fonctions nécessaire
 <p align="center"><strong>De petits outils. Une empreinte durable.</strong></p>
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=fr">Ouvrir l’expérience complète ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+
+---
+
+<h3 align="center"><a href="https://yeon.pro/"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/yeony.svg" width="52" height="46" alt="" /><br>Yeony Pro Creative Suite</a></h3>
+
+<p align="center"><strong>Isolez le tracé d’une illustration ou retrouvez les accords d’une chanson.</strong><br>De la retouche photo à l’écriture d’un roman, découvrez six applications de création réunies au même endroit.<br>Travaillez dans votre navigateur sans envoyer vos fichiers sur un serveur.</p>
+
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/illustracy/pro-icon-192.png" width="38" height="38" alt="Illustracy" /></a> <a href="https://yeon.pro/?open=posity" title="Posity"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/posity/pro-icon-192.png" width="38" height="38" alt="Posity" /></a> <a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/chordity/pro-icon-192.png" width="38" height="38" alt="Chordity" /></a> <a href="https://yeon.pro/?open=posty" title="Posty"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/posty/pro-icon-192.png" width="38" height="38" alt="Posty" /></a> <a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/analog-soul/pro-icon-192.png" width="38" height="38" alt="Analog Soul" /></a> <a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/upscaly/pro-icon-192.png" width="38" height="38" alt="Upscaly" /></a></p>
+
+<p align="center"><a href="https://yeon.pro/"><strong>Commencer sur yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Guide d’installation</a></p>

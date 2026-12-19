@@ -326,6 +326,50 @@ def picture(lang,slug,alt,href=None):
  if href:body=f'<a href="{href}">{body}</a>'
  return '<p align="center">'+body+'</p>'
 
+SUITE_COPY = {
+ 'ko': ('그림에서 선화를, 노래에서 코드를.',
+        '사진 보정부터 소설 집필까지, 여섯 가지 창작 앱을 한곳에 모았습니다.',
+        '파일 업로드 없이 브라우저에서 바로 시작하세요.',
+        'yeon.pro에서 시작하기', '설치 안내'),
+ 'en': ('Extract line art from an illustration or find the chords in a song.',
+        'From retouching photos to writing a novel, explore six creative apps in one place.',
+        'Work right in your browser without uploading your files.',
+        'Get started at yeon.pro', 'Installation guide'),
+ 'ja': ('イラストから線画を、好きな曲からコードを。',
+        '写真の補正から小説の執筆まで、6つの創作アプリをひとつにまとめました。',
+        'ファイルをアップロードせずに、ブラウザですぐに始められます。',
+        'yeon.pro で始める', 'インストール方法'),
+ 'zh': ('从插画中提取线稿，从歌曲中识别和弦。',
+        '从修饰照片到撰写小说，六款创作应用汇聚一处。',
+        '无需上传文件，打开浏览器即可开始创作。',
+        '在 yeon.pro 开始创作', '安装指南'),
+ 'fr': ('Isolez le tracé d’une illustration ou retrouvez les accords d’une chanson.',
+        'De la retouche photo à l’écriture d’un roman, découvrez six applications de création réunies au même endroit.',
+        'Travaillez dans votre navigateur sans envoyer vos fichiers sur un serveur.',
+        'Commencer sur yeon.pro', 'Guide d’installation'),
+ 'es': ('Separa los trazos de una ilustración o descubre los acordes de una canción.',
+        'Desde retocar fotos hasta escribir una novela, tienes seis aplicaciones creativas en un solo lugar.',
+        'Trabaja en tu navegador sin subir tus archivos.',
+        'Empezar en yeon.pro', 'Guía de instalación'),
+}
+
+def suite_footer(lang):
+ lead,description,privacy,start,install=SUITE_COPY[lang]
+ url='https://yeon.pro/'
+ assets='https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/'
+ names={slug:name for name,slug,*_ in PROJECTS}
+ icons=[]
+ for slug in ('illustracy','posity','chordity','posty','analog-soul','upscaly'):
+  name=esc(names[slug])
+  icons.append(f'<a href="{url}?open={slug}" title="{name}"><img src="{assets}{slug}/pro-icon-192.png" width="38" height="38" alt="{name}" /></a>')
+ return [
+  '---',
+  f'<h3 align="center"><a href="{url}"><img src="{assets}yeony.svg" width="52" height="46" alt="" /><br>Yeony Pro Creative Suite</a></h3>',
+  f'<p align="center"><strong>{esc(lead)}</strong><br>{esc(description)}<br>{esc(privacy)}</p>',
+  '<p align="center">'+' '.join(icons)+'</p>',
+  f'<p align="center"><a href="{url}"><strong>{esc(start)} ↗</strong></a> · <a href="{url}#install">{esc(install)}</a></p>',
+ ]
+
 def readme(lang):
  b=BASE[lang];c=COPY[lang];labels=LABELS[lang];names=b['project_names']+EXTRA['locales'][lang]['project_names'];buttons=[]
  for dest in LANGS:
@@ -347,6 +391,7 @@ def readme(lang):
   out += ['### '+g['title'],g['intro']]
   for j,p in enumerate(b['principles'][i*10:(i+1)*10]):out += [f'#### {j+1:02}. '+p['text'],'**'+b['reason_label']+'** — '+p['reason'],'**'+b['choice_label']+'** — '+p['choice']]
  out+=['</details>','<p align="center"><strong>'+c['source']['closing_lead']+'</strong></p>',f'<p align="center"><a href="{full}">{labels[6]} ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>']
+ out.extend(suite_footer(lang))
  (ROOT/('README.md' if lang=='ko' else f'README.{lang}.md')).write_text('\n\n'.join(out)+'\n')
 
 def main():

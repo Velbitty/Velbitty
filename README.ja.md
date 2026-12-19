@@ -227,3 +227,13 @@ v1.26.7は合成伴奏48曲の1,536拍中1,488拍で根音が一致。巻弦と�
 <p align="center"><strong>小さな道具。長く残る変化。</strong></p>
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=ja">体験ページを開く ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+
+---
+
+<h3 align="center"><a href="https://yeon.pro/"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/yeony.svg" width="52" height="46" alt="" /><br>Yeony Pro Creative Suite</a></h3>
+
+<p align="center"><strong>イラストから線画を、好きな曲からコードを。</strong><br>写真の補正から小説の執筆まで、6つの創作アプリをひとつにまとめました。<br>ファイルをアップロードせずに、ブラウザですぐに始められます。</p>
+
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/illustracy/pro-icon-192.png" width="38" height="38" alt="Illustracy" /></a> <a href="https://yeon.pro/?open=posity" title="Posity"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/posity/pro-icon-192.png" width="38" height="38" alt="Posity" /></a> <a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/chordity/pro-icon-192.png" width="38" height="38" alt="Chordity" /></a> <a href="https://yeon.pro/?open=posty" title="Posty"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/posty/pro-icon-192.png" width="38" height="38" alt="Posty" /></a> <a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/analog-soul/pro-icon-192.png" width="38" height="38" alt="Analog Soul" /></a> <a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/upscaly/pro-icon-192.png" width="38" height="38" alt="Upscaly" /></a></p>
+
+<p align="center"><a href="https://yeon.pro/"><strong>yeon.pro で始める ↗</strong></a> · <a href="https://yeon.pro/#install">インストール方法</a></p>

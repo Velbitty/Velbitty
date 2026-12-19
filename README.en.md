@@ -227,3 +227,13 @@ These are the standards I want to uphold so needed features work reliably across
 <p align="center"><strong>Small tools. Lasting change.</strong></p>
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=en">Open the full experience ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+
+---
+
+<h3 align="center"><a href="https://yeon.pro/"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/yeony.svg" width="52" height="46" alt="" /><br>Yeony Pro Creative Suite</a></h3>
+
+<p align="center"><strong>Extract line art from an illustration or find the chords in a song.</strong><br>From retouching photos to writing a novel, explore six creative apps in one place.<br>Work right in your browser without uploading your files.</p>
+
+<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/illustracy/pro-icon-192.png" width="38" height="38" alt="Illustracy" /></a> <a href="https://yeon.pro/?open=posity" title="Posity"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/posity/pro-icon-192.png" width="38" height="38" alt="Posity" /></a> <a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/chordity/pro-icon-192.png" width="38" height="38" alt="Chordity" /></a> <a href="https://yeon.pro/?open=posty" title="Posty"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/posty/pro-icon-192.png" width="38" height="38" alt="Posty" /></a> <a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/analog-soul/pro-icon-192.png" width="38" height="38" alt="Analog Soul" /></a> <a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="https://raw.githubusercontent.com/Velbitty/Creative-Suite/main/upscaly/pro-icon-192.png" width="38" height="38" alt="Upscaly" /></a></p>
+
+<p align="center"><a href="https://yeon.pro/"><strong>Get started at yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Installation guide</a></p>
