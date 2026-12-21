@@ -12,7 +12,7 @@
 
 <p align="center"><a href="https://yeon.pro/"><strong>Get started at yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Installation guide</a></p>
 
-<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/play-mobile.svg?v=1" /><img src="assets/portfolio/en/play.svg?v=1" width="100%" alt="After school, my room becomes a studio — Try all six apps in Korean" /></picture></a></p>
+<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/play-mobile.svg?v=2" /><img src="assets/portfolio/en/play.svg?v=2" width="100%" alt="How long will you keep dreaming about it? — Try all six apps in Korean" /></picture></a></p>
 
 <p align="center">Color a fish, edit a sunset photo, and play a backing track with four chords.<br><a href="https://yeon.pro/play/"><strong>Try all six apps in Korean ↗</strong></a></p>
 

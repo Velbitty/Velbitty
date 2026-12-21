@@ -325,7 +325,7 @@ def language_buttons(lang):
    s.write('language'+('-active' if active else '')+('-mobile' if mobile else '')+'.svg')
 
 def picture(lang,slug,alt,href=None):
- version=5 if slug=='hero' else (2 if slug in EXTRA['references'] else 1)
+ version=5 if slug=='hero' else (2 if slug=='play' or slug in EXTRA['references'] else 1)
  def src(key):
   if lang=='suite':return suite_src(key)
   return f'assets/portfolio/{lang}/{key}.svg?v={version}'
@@ -371,22 +371,22 @@ def suite_src(slug):
 # itself is in Korean; the other languages make that clear before the click.
 PLAY_URL = 'https://yeon.pro/play/'
 PLAY_COPY = {
- 'ko': (('방과 후,','내 방이 작업실'),
+ 'ko': (('언제까지','상상만','하실 건가요?'),
         '물고기에 색을 칠하고, 노을을 보정하고, 네 개의 코드로 반주를 만들어 보세요.',
         '여섯 앱 체험하기'),
- 'en': (('After school, my room','becomes a studio'),
+ 'en': (('How long will you','keep dreaming','about it?'),
         'Color a fish, edit a sunset photo, and play a backing track with four chords.',
         'Try all six apps in Korean'),
- 'ja': (('放課後、私の部屋が','スタジオに'),
+ 'ja': (('いつまで','想像だけで','終わらせますか？'),
         '魚に色を塗り、夕焼けの写真を補正して、4つのコードで伴奏を作ってみましょう。',
         '6つのアプリを体験する（韓国語）'),
- 'zh': (('放学后，我的房间','就是工作室'),
+ 'zh': (('你还打算','只想不做','到什么时候？'),
         '给小鱼上色，调出晚霞的色彩，再用四个和弦编一段伴奏。',
         '体验六款应用（韩语）'),
- 'fr': (('Après les cours,','ma chambre devient','un studio'),
+ 'fr': (('Vous allez','juste en rêver','encore longtemps ?'),
         'Coloriez un poisson, retouchez un coucher de soleil et créez un accompagnement avec quatre accords.',
         'Essayer les six applis en coréen'),
- 'es': (('Después de clase,','mi cuarto se convierte','en un estudio'),
+ 'es': (('¿Hasta cuándo','vas a seguir','solo soñando?'),
         'Colorea un pez, retoca una foto del atardecer y crea un acompañamiento con cuatro acordes.',
         'Probar las seis aplicaciones en coreano'),
 }
@@ -416,11 +416,11 @@ def play_banner(lang,mobile=False):
   glyph=font['chars'].get(c)
   return glyph['advance']/font['units'] if glyph else (1 if ord(c)>0x2ff else .64)
  width=max(sum(map(advance,line)) for line in lines)
- size=min(52 if mobile else 72,(split-x*1.65)/width)
+ size=min(49 if mobile else 57,(split-x*1.65)/width)
  step=size*1.21
  y=(130 if mobile else 136)+.34*size-(len(lines)-1)*step/2
  for i,line in enumerate(lines):
-  s.add(s.text(line,x,y+i*step,size,'#ffffff' if i==0 else '#74f0de',True))
+  s.add(s.text(line,x,y+i*step,size,'#74f0de' if i==1 else '#ffffff',True))
  by=238 if mobile else 254
  s.add(f'<g transform="translate({x} {by})">'+rect(0,0,284,70,'#ffffff',15))
  s.add(suite.label('yeon.pro/play',24,45,30,'#20295a',-.035))
