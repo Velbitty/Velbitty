@@ -12,6 +12,10 @@
 
 <p align="center"><a href="https://yeon.pro/"><strong>yeon.pro에서 시작하기 ↗</strong></a> · <a href="https://yeon.pro/#install">설치 안내</a></p>
 
+<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/play-mobile.svg?v=1" /><img src="assets/portfolio/ko/play.svg?v=1" width="100%" alt="방과 후, 내 방이 작업실 — 여섯 앱 체험하기" /></picture></a></p>
+
+<p align="center">물고기에 색을 칠하고, 노을을 보정하고, 네 개의 코드로 반주를 만들어 보세요.<br><a href="https://yeon.pro/play/"><strong>여섯 앱 체험하기 ↗</strong></a></p>
+
 ---
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=ko"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/hero-mobile.svg?v=5" /><img src="assets/portfolio/ko/hero.svg?v=5" width="100%" alt="연이 — 생각을, 감각으로." /></picture></a></p>

@@ -12,6 +12,10 @@
 
 <p align="center"><a href="https://yeon.pro/"><strong>在 yeon.pro 开始创作 ↗</strong></a> · <a href="https://yeon.pro/#install">安装指南</a></p>
 
+<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/play-mobile.svg?v=1" /><img src="assets/portfolio/zh/play.svg?v=1" width="100%" alt="放学后，我的房间就是工作室 — 体验六款应用（韩语）" /></picture></a></p>
+
+<p align="center">给小鱼上色，调出晚霞的色彩，再用四个和弦编一段伴奏。<br><a href="https://yeon.pro/play/"><strong>体验六款应用（韩语） ↗</strong></a></p>
+
 ---
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=zh"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/hero-mobile.svg?v=5" /><img src="assets/portfolio/zh/hero.svg?v=5" width="100%" alt="延 — 让灵感， 触手可及。" /></picture></a></p>

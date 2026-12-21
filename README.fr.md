@@ -12,6 +12,10 @@
 
 <p align="center"><a href="https://yeon.pro/"><strong>Commencer sur yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Guide d’installation</a></p>
 
+<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/fr/play-mobile.svg?v=1" /><img src="assets/portfolio/fr/play.svg?v=1" width="100%" alt="Après les cours, ma chambre devient un studio — Essayer les six applis en coréen" /></picture></a></p>
+
+<p align="center">Coloriez un poisson, retouchez un coucher de soleil et créez un accompagnement avec quatre accords.<br><a href="https://yeon.pro/play/"><strong>Essayer les six applis en coréen ↗</strong></a></p>
+
 ---
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=fr"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/fr/hero-mobile.svg?v=5" /><img src="assets/portfolio/fr/hero.svg?v=5" width="100%" alt="Yeony — Des idées. À ressentir." /></picture></a></p>

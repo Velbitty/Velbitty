@@ -12,6 +12,10 @@
 
 <p align="center"><a href="https://yeon.pro/"><strong>yeon.pro で始める ↗</strong></a> · <a href="https://yeon.pro/#install">インストール方法</a></p>
 
+<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/play-mobile.svg?v=1" /><img src="assets/portfolio/ja/play.svg?v=1" width="100%" alt="放課後、私の部屋がスタジオに — 6つのアプリを体験する（韓国語）" /></picture></a></p>
+
+<p align="center">魚に色を塗り、夕焼けの写真を補正して、4つのコードで伴奏を作ってみましょう。<br><a href="https://yeon.pro/play/"><strong>6つのアプリを体験する（韓国語） ↗</strong></a></p>
+
 ---
 
 <p align="center"><a href="https://yeon.at/portfolio/?lang=ja"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/hero-mobile.svg?v=5" /><img src="assets/portfolio/ja/hero.svg?v=5" width="100%" alt="ヨニ — 発想を、 感覚へ。" /></picture></a></p>
