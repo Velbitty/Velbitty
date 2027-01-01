@@ -1,0 +1,76 @@
+name: Verify profile links
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/portfolio/app-urls.json
+      - .github/workflows/verify-profile-links.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            tools/portfolio/app-urls.json
+          sparse-checkout-cone-mode: false
+      - name: Check published pages and HTTPS redirects
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from http.client import HTTPConnection
+          from urllib.parse import urlsplit
+          from concurrent.futures import ThreadPoolExecutor
+          from html import unescape
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          urls = json.loads(Path('tools/portfolio/app-urls.json').read_text()).values()
+          pages = [*urls, 'https://g.yeon.at/', 'https://yeon.at/', 'https://yeon.at/play/',
+                   'https://yeon.at/portfolio/', 'https://mytyl.app/', 'https://mytyl.app/use/']
+          titles = {
+              'https://mytyl.app/use/': '언제까지 참고만 계실 건가요?',
+              'https://macguard.yeon.at/': 'MacGuard',
+              'https://photo-score.yeon.at/': 'Photo Score',
+              'https://film.yeon.at/': 'Film Filter Studio',
+              'https://g.yeon.at/': '400자 짤 압축기',
+          }
+
+          def verify(url):
+              if not re.fullmatch(r'https://(?:(?:[a-z0-9-]+[.])?yeon[.]at|mytyl[.]app)/[a-z0-9./-]*', url):
+                  return 'Unexpected URL in profile'
+              try:
+                  with urlopen(url, timeout=20) as page:
+                      if page.geturl() != url or page.status != 200:
+                          return f'{url} unexpected destination {page.geturl()} ({page.status})'
+                      html = page.read(2_000_000).decode('utf-8', 'replace')
+                      match = re.search(r'<title[^>]*>([^<]*)</title>', html, re.I)
+                      title = unescape(match[1]).strip() if match else ''
+                      if not title or titles.get(url, '') not in title:
+                          return f'{url} incorrect title {title[:80]}'
+                  if url.endswith('.yeon.at/') or url in urls:
+                      dest = urlsplit(url)
+                      conn = HTTPConnection(dest.hostname, timeout=20)
+                      try:
+                          conn.request('HEAD', dest.path)
+                          redirect = conn.getresponse()
+                          if redirect.status not in (301, 302, 307, 308) or redirect.getheader('Location') != url:
+                              return f'{url} missing HTTP to HTTPS redirect ({redirect.status})'
+                      finally:
+                          conn.close()
+                  print(f'OK {url} {title[:80]}')
+              except Exception as error:
+                  return f'{url} {error}'
+
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              failures = list(filter(None, pool.map(verify, pages)))
+          if failures:
+              raise SystemExit('\n'.join(failures))
+          PY
