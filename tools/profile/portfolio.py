@@ -444,8 +444,8 @@ def liberal_promo(lang):
   icons.append(f'<a href="https://{slug}.mytyl.app/" title="{name}"><img src="{src}" width="20%" alt="{name} ({mark})" /></a>')
  use=LIBERAL_URL+'use/'
  return [
-  '<a id="yeony-pro-liberal-suite"></a>',
-  picture('liberal','banner','Yeony Pro Liberal Suite — '+start,LIBERAL_URL),
+  '<a id="mytyl-app-liberal-suite"></a>',
+  picture('liberal','banner','Mytyl App Liberal Suite — '+start,LIBERAL_URL),
   f'<p align="center"><strong>{esc(lead)}</strong><br>{esc(description)}</p>',
   '<p align="center">'+''.join(icons)+'</p>',
   f'<p align="center"><a href="{LIBERAL_URL}"><strong>{esc(start)} ↗</strong></a> · <a href="{LIBERAL_URL}#install">{esc(install)}</a></p>',

@@ -238,6 +238,10 @@ def banner(out, mobile, *, liberal=False):
         colors = suite_liberal.warm(PAINT)
         clouds, sky = aurora(w, h, mobile, suite_liberal.CLOUDS)
         logo, name, domain = 'mytyl', 'Liberal Suite', 'mytyl.app'
+        brand, suffix = 'Mytyl', 'App'
+        size, spacing = 98, 0
+        # Leave room below the baseline for both descending p strokes.
+        suffix_x, suffix_width, suffix_height = 292, 198, 115
         ink, muted, arrow = '#37191d', '#704241', '#ffca93'
     else:
         if __package__:
@@ -251,6 +255,9 @@ def banner(out, mobile, *, liberal=False):
         colors = PAINT + suite_creative.PAINT
         clouds, sky = aurora(w,h,mobile)
         logo, name, domain = 'logo', 'Creative Suite', 'yeon.at'
+        brand, suffix = 'Yeony', 'Pro'
+        size, spacing = 106, -.056
+        suffix_x, suffix_width, suffix_height = 319, 173, 100
         ink, muted, arrow = '#232b49', '#495171', '#aef6ff'
     # Use the mark's own alpha for its moving reflection, never a traced shape.
     defs = colors + clouds + f"""
@@ -261,8 +268,8 @@ def banner(out, mobile, *, liberal=False):
     <image id="mark" href="{data(asset(logo))}" x="-185" y="-185" width="370" height="370"/>
     <mask id="shine" maskUnits="userSpaceOnUse" x="-185" y="-185" width="370" height="370"
           style="mask-type:alpha"><use href="#mark"/></mask>
-    <mask id="pro-type" maskUnits="userSpaceOnUse" x="310" y="-94" width="200" height="111">
-      {label('Pro',319,0,106,'white',-.056)}
+    <mask id="pro-type" maskUnits="userSpaceOnUse" x="{suffix_x-9}" y="-94" width="{suffix_width+27}" height="{suffix_height+11}">
+      {label(suffix,suffix_x,0,size,'white',spacing)}
     </mask>
     <clipPath id="pill"><rect width="236" height="70" rx="35"/></clipPath>
     """
@@ -271,8 +278,8 @@ def banner(out, mobile, *, liberal=False):
     subtitle = label(name, 241 if mobile else 3, 86, 60, muted, -.045, mobile, 'regular')
     wordmark = f"""
     <g transform="translate({title_x} {title_y})">
-      {label('Yeony',0,0,106,ink,-.056)}
-      <rect x="319" y="-85" width="173" height="100" fill="url(#pro)" mask="url(#pro-type)"/>
+      {label(brand,0,0,size,ink,spacing)}
+      <rect x="{suffix_x}" y="-85" width="{suffix_width}" height="{suffix_height}" fill="url(#pro)" mask="url(#pro-type)"/>
       {subtitle}
     </g>"""
     bx,by = (202,635) if mobile else (66,302)
@@ -311,7 +318,7 @@ def banner(out, mobile, *, liberal=False):
     </g>
     <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="34" fill="none" stroke="url(#rim)" stroke-width="2"/>"""
     write(out / ('banner-mobile.svg' if mobile else 'banner.svg'), w, h,
-          f'Yeony Pro {name} · {domain}', defs, MOTION + motion, art)
+          f'{brand} {suffix} {name} · {domain}', defs, MOTION + motion, art)
 
 
 def tile(out, slug, name, i, *, pro_only=False, tint=None):
