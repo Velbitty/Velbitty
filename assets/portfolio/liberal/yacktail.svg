@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 150" width="192" height="150" role="img" aria-labelledby="title">
+<title id="title">Yacktail</title>
+<defs>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="#ffcd38"/><stop offset=".95" stop-color="#f8faff"/>
+    </linearGradient>
+    <clipPath id="icon"><rect x="-36" y="-36" width="72" height="72" rx="17"/></clipPath>
+    <radialGradient id="shade"><stop stop-color="#ffcd38"/><stop offset="1" stop-color="#ffcd38" stop-opacity="0"/></radialGradient></defs>
+<style>
+    @keyframes drift {0%,60%,100%{transform:translateY(0)}78%{transform:translateY(-7px)}}
+    .app{animation:drift 6s ease-in-out infinite}
+    @media(max-width:96px){.name,.panel{display:none}.badge{transform:translate(96px,75px) scale(1.77)}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.sweep{display:none}}</style>
+
+    <g class="panel">
+      <rect x="5" y="3" width="182" height="144" rx="25" fill="#fcfdff"/>
+      <rect x="5" y="3" width="182" height="144" rx="25" fill="url(#paper)" fill-opacity=".38" stroke="#ffcd38" stroke-opacity=".6" stroke-width="1.5"/>
+    </g>
+    <g class="badge" transform="translate(96 59)">
+      <ellipse cy="33" rx="53" ry="16" fill="url(#shade)"/>
+      <g class="app" style="animation-delay:-4.20s">
+        <image href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTkyIDE5MiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KIDx0aXRsZT5ZdDwvdGl0bGU+CiA8ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZGYyOSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmYmUwMCIvPjwvbGluZWFyR3JhZGllbnQ+CiA8L2RlZnM+CiA8cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgcng9IjQ1IiBmaWxsPSJ1cmwoI2cpIi8+CiA8IS0tIEhhbGYtcGl4ZWwgY2VudGVybGluZXMgcHV0IGJvdGggZWRnZXMgb2YgYSAzcHggc3Ryb2tlIG9uIHRoZSBwaXhlbCBncmlkLiAtLT4KIDxnIGZpbGw9IiMwMDRiNDgiIHN0cm9rZT0iIzAwMmIyYiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc2hhcGUtcmVuZGVyaW5nPSJnZW9tZXRyaWNQcmVjaXNpb24iPgogIDxwYXRoIGQ9Ik0zNS41IDYwLjVINjAuNUw3NC41IDg3LjUgODguNSA2MC41SDExMi41TDg1LjUgMTA1LjVWMTMxLjVINjMuNVYxMDUuNVoiLz4KICA8cGF0aCBkPSJNMTE5LjUgNjMuNUgxMzkuNVY3Ny41SDE1My41VjkyLjVIMTM5LjVWMTEwLjVRMTM5LjUgMTE2LjUgMTQ1LjUgMTE2LjVRMTUwIDExNi41IDE1NC41IDExNC41VjEyOS41UTE0OCAxMzIuNSAxMzguNSAxMzIuNVExMTkuNSAxMzIuNSAxMTkuNSAxMTMuNVY5Mi41SDExMC41Vjc3LjVIMTE5LjVaIi8+CiA8L2c+Cjwvc3ZnPgo=" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>
+      </g>
+    </g>
+    <g class="name"><g aria-label="Yacktail" fill="#282e48" transform="translate(55.56 126) scale(0.021 -0.021)"><path transform="translate(0.00 0)" d="M313 415 460 714H626L390 278V0H236V273L0 714H166Z"/><path transform="translate(606.00 0)" d="M317 556Q419 556 473.5 507.5Q528 459 528 364V0H423L394 74H390Q354 30 315.5 10.0Q277 -10 208 -10Q136 -10 88.0 32.0Q40 74 40 161Q40 246 102.0 289.5Q164 333 287 338L378 341V358Q378 407 355.5 426.5Q333 446 294 446Q257 446 218.0 434.0Q179 422 141 405L97 508Q140 530 195.5 543.0Q251 556 317 556ZM321 250Q249 248 221.5 227.0Q194 206 194 168Q194 133 213.5 116.5Q233 100 266 100Q313 100 345.5 128.0Q378 156 378 208V253Z"/><path transform="translate(1185.00 0)" d="M311 -10Q232 -10 172.5 19.5Q113 49 80.0 111.0Q47 173 47 270Q47 370 83.0 433.5Q119 497 181.0 526.5Q243 556 322 556Q369 556 412.0 546.0Q455 536 488 519L443 405Q413 418 382.5 426.5Q352 435 322 435Q264 435 232.5 394.0Q201 353 201 271Q201 190 232.5 151.0Q264 112 320 112Q362 112 401.0 123.5Q440 135 473 154V31Q441 12 402.5 1.0Q364 -10 311 -10Z"/><path transform="translate(1681.00 0)" d="M227 420Q227 389 224.5 358.5Q222 328 219 297H221Q236 318 252.0 339.5Q268 361 286 380L439 546H607L390 309L620 0H448L291 221L227 170V0H78V760H227Z"/><path transform="translate(2281.00 0)" d="M308 109Q333 109 356.0 114.0Q379 119 402 126V15Q378 5 342.5 -2.5Q307 -10 265 -10Q216 -10 177.5 6.0Q139 22 116.5 61.5Q94 101 94 171V434H23V497L105 547L148 662H243V546H396V434H243V171Q243 140 261.0 124.5Q279 109 308 109Z"/><path transform="translate(2695.00 0)" d="M317 556Q419 556 473.5 507.5Q528 459 528 364V0H423L394 74H390Q354 30 315.5 10.0Q277 -10 208 -10Q136 -10 88.0 32.0Q40 74 40 161Q40 246 102.0 289.5Q164 333 287 338L378 341V358Q378 407 355.5 426.5Q333 446 294 446Q257 446 218.0 434.0Q179 422 141 405L97 508Q140 530 195.5 543.0Q251 556 317 556ZM321 250Q249 248 221.5 227.0Q194 206 194 168Q194 133 213.5 116.5Q233 100 266 100Q313 100 345.5 128.0Q378 156 378 208V253Z"/><path transform="translate(3274.00 0)" d="M150 761Q183 761 207.5 745.5Q232 730 232 687Q232 646 207.5 630.0Q183 614 150 614Q116 614 92.0 630.0Q68 646 68 687Q68 730 92.0 745.5Q116 761 150 761ZM225 546V0H74V546Z"/><path transform="translate(3553.00 0)" d="M224 0H73V760H224Z"/></g></g>
+</svg>

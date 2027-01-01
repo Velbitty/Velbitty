@@ -2,19 +2,35 @@
 
 <p align="center"><a href="https://github.com/Velbitty"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/language-mobile.svg?v=1" /><img src="assets/portfolio/ko/language.svg?v=1" width="16%" alt="한국어" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.en.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/language-active-mobile.svg?v=1" /><img src="assets/portfolio/en/language-active.svg?v=1" width="16%" alt="English" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.ja.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/language-mobile.svg?v=1" /><img src="assets/portfolio/ja/language.svg?v=1" width="16%" alt="日本語" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.zh.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/language-mobile.svg?v=1" /><img src="assets/portfolio/zh/language.svg?v=1" width="16%" alt="中文" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.fr.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/fr/language-mobile.svg?v=1" /><img src="assets/portfolio/fr/language.svg?v=1" width="16%" alt="Français" /></picture></a><a href="https://github.com/Velbitty/Velbitty/blob/main/README.es.md"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/language-mobile.svg?v=1" /><img src="assets/portfolio/es/language.svg?v=1" width="16%" alt="Español" /></picture></a></p>
 
+<a id="yeony-pro-liberal-suite"></a>
+
+<p align="center"><a href="https://mytyl.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/liberal/banner-mobile.svg?v=18c8d6c0643e" /><img src="assets/portfolio/liberal/banner.svg?v=a84f005bf7eb" width="100%" alt="Yeony Pro Liberal Suite — Get started at mytyl.app" /></picture></a></p>
+
+<p align="center"><strong>Track symptoms in Yacktail. Record what happened in Pansamurai.</strong><br>Prepare questions for your doctor and a timeline for a legal consultation.</p>
+
+<p align="center"><a href="https://mytyl.app/?open=yacktail" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://mytyl.app/?open=pansamurai" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
+
+<p align="center"><a href="https://mytyl.app/"><strong>Get started at mytyl.app ↗</strong></a> · <a href="https://mytyl.app/#install">Installation guide</a></p>
+
+<p align="center"><a href="https://mytyl.app/use/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/use-mobile.svg?v=1cbec45759b1" /><img src="assets/portfolio/en/use.svg?v=a6473613bb72" width="100%" alt="How much longer will you put up with it? — Try both writing exercises in Korean" /></picture></a></p>
+
+<p align="center">Whether you’re in pain or someone has wronged you, start with one sentence.<br><a href="https://mytyl.app/use/"><strong>Try both writing exercises in Korean ↗</strong></a></p>
+
+---
+
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.pro/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=13f8b1df4345" /><img src="assets/portfolio/suite/banner.svg?v=b48cb2dfb9bb" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.pro" /></picture></a></p>
+<p align="center"><a href="https://yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=ff6220a1cec2" /><img src="assets/portfolio/suite/banner.svg?v=f1df073e7a33" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.at" /></picture></a></p>
 
 <p align="center"><strong>Extract line art from an illustration or find the chords in a song.</strong><br>From retouching photos to writing a novel, explore six creative apps in one place.<br>Work right in your browser without uploading your files.</p>
 
-<p align="center"><a href="https://yeon.pro/?open=illustracy" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://yeon.pro/?open=posity" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://yeon.pro/?open=chordity" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://yeon.pro/?open=posty" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://yeon.pro/?open=analog-soul" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://yeon.pro/?open=upscaly" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://illustracy.yeon.at/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeon.at/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeon.at/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeon.at/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeon.at/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeon.at/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
-<p align="center"><a href="https://yeon.pro/"><strong>Get started at yeon.pro ↗</strong></a> · <a href="https://yeon.pro/#install">Installation guide</a></p>
+<p align="center"><a href="https://yeon.at/"><strong>Get started at yeon.at ↗</strong></a> · <a href="https://yeon.at/#install">Installation guide</a></p>
 
-<p align="center"><a href="https://yeon.pro/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/play-mobile.svg?v=2" /><img src="assets/portfolio/en/play.svg?v=2" width="100%" alt="How long will you keep dreaming about it? — Try all six apps in Korean" /></picture></a></p>
+<p align="center"><a href="https://yeon.at/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/play-mobile.svg?v=aaf4c364dec6" /><img src="assets/portfolio/en/play.svg?v=54dc2bb8eedb" width="100%" alt="How long will you keep dreaming about it? — Try all six apps in Korean" /></picture></a></p>
 
-<p align="center">Color a fish, edit a sunset photo, and play a backing track with four chords.<br><a href="https://yeon.pro/play/"><strong>Try all six apps in Korean ↗</strong></a></p>
+<p align="center">Color a fish, edit a sunset photo, and play a backing track with four chords.<br><a href="https://yeon.at/play/"><strong>Try all six apps in Korean ↗</strong></a></p>
 
 ---
 
@@ -36,23 +52,23 @@
 
 In automatic mode, the tools analyse each photo or track as it opens and select a preset to suit the file.
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#illustracy"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/en/illustracy.svg?v=2" width="100%" alt="Illustracy — Beyond the flat image. Separate even the background and rough sketch. Edit ink, colour and shadows independently in a layered PSD." /></picture></a></p>
+<p align="center"><a href="https://illustracy.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/en/illustracy.svg?v=2" width="100%" alt="Illustracy — Beyond the flat image. Separate even the background and rough sketch. Edit ink, colour and shadows independently in a layered PSD." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#posity"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posity-mobile.svg?v=2" /><img src="assets/portfolio/en/posity.svg?v=2" width="100%" alt="Posity — Bring memory to light. Scan film negatives in standard mode or use Ai+ for digital prints in sRGB. Colour and exposure adapt to each frame." /></picture></a></p>
+<p align="center"><a href="https://scanner.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posity-mobile.svg?v=2" /><img src="assets/portfolio/en/posity.svg?v=2" width="100%" alt="Posity — Bring memory to light. Scan film negatives in standard mode or use Ai+ for digital prints in sRGB. Colour and exposure adapt to each frame." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#chordity"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/chordity-mobile.svg?v=2" /><img src="assets/portfolio/en/chordity.svg?v=2" width="100%" alt="Chordity — See the harmony. Chordity extracts chords, beats and strums from music and plays them on piano, guitar and drums." /></picture></a></p>
+<p align="center"><a href="https://chordity.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/chordity-mobile.svg?v=2" /><img src="assets/portfolio/en/chordity.svg?v=2" width="100%" alt="Chordity — See the harmony. Chordity extracts chords, beats and strums from music and plays them on piano, guitar and drums." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#analog-soul"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/en/analog-soul.svg?v=2" width="100%" alt="Analog Soul — Give sound a pulse. Shape tone and space, synthesise high frequencies by preset and export a 384 kHz, 32-bit float WAV." /></picture></a></p>
+<p align="center"><a href="https://efx.yeon.at/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/en/analog-soul.svg?v=2" width="100%" alt="Analog Soul — Give sound a pulse. Shape tone and space, synthesise high frequencies by preset and export a 384 kHz, 32-bit float WAV." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#upscaly"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/en/upscaly.svg?v=2" width="100%" alt="Upscaly — Small details. Big difference. Automatic presets bring out fine lines and smooth curves as you enlarge an image." /></picture></a></p>
+<p align="center"><a href="https://upscaly.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/en/upscaly.svg?v=2" width="100%" alt="Upscaly — Small details. Big difference. Automatic presets bring out fine lines and smooth curves as you enlarge an image." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#film-filter-studio"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/en/film-filter-studio.svg?v=1" width="100%" alt="Film Filter Studio — Today, in yesterday’s color. Film color, grain and halation. Give your images another atmosphere." /></picture></a></p>
+<p align="center"><a href="https://film.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/en/film-filter-studio.svg?v=1" width="100%" alt="Film Filter Studio — Today, in yesterday’s color. Film color, grain and halation. Give your images another atmosphere." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#macguard"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/macguard-mobile.svg?v=1" /><img src="assets/portfolio/en/macguard.svg?v=1" width="100%" alt="MacGuard — Keep watch over your space. PIN-lock a browser page. Detect changes and keep an event log." /></picture></a></p>
+<p align="center"><a href="https://macguard.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/macguard-mobile.svg?v=1" /><img src="assets/portfolio/en/macguard.svg?v=1" width="100%" alt="MacGuard — Keep watch over your space. PIN-lock a browser page. Detect changes and keep an event log." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#photo-scorer"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/en/photo-scorer.svg?v=1" width="100%" alt="Photo Scorer — A good photo has its reasons. Seven ways to read a photo. Pixel- and rule-based scores with improvement tips." /></picture></a></p>
+<p align="center"><a href="https://photo-score.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/en/photo-scorer.svg?v=1" width="100%" alt="Photo Scorer — A good photo has its reasons. Seven ways to read a photo. Pixel- and rule-based scores with improvement tips." /></picture></a></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#posty"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posty-mobile.svg?v=2" /><img src="assets/portfolio/en/posty.svg?v=2" width="100%" alt="Posty — From plot to page. Turn a synopsis into a Korean novel offline. Edit each chapter and export the draft to Word." /></picture></a></p>
+<p align="center"><a href="https://posty.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posty-mobile.svg?v=2" /><img src="assets/portfolio/en/posty.svg?v=2" width="100%" alt="Posty — From plot to page. Turn a synopsis into a Korean novel offline. Edit each chapter and export the draft to Word." /></picture></a></p>
 
 ### Comparisons after development
 

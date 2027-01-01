@@ -11,7 +11,7 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 new vm.Script(script);
 const dictionaries=script.slice(script.indexOf('const ORIGINAL='),script.indexOf('let language='));
 const context=vm.createContext({});
-vm.runInContext(dictionaries+';this.data={ORIGINAL,UI,PROJECTS,ASSETS,ADDITIONS};',context);
+vm.runInContext(dictionaries+';this.data={ORIGINAL,UI,PROJECTS,ASSETS,ADDITIONS,APP_URLS};',context);
 const {ORIGINAL,UI,PROJECTS,ASSETS}=context.data;
 for(const name of ['coast','botanical']){
  assert(ASSETS[name].startsWith('data:image/webp;base64,'),'Photograph must be available offline');
@@ -20,6 +20,12 @@ for(const name of ['coast','botanical']){
 const languages=['ko','en','ja','zh','fr','es'];
 assert.deepEqual(Object.keys(ORIGINAL).sort(),languages.slice().sort());
 assert.equal(PROJECTS.length,9);
+assert.deepEqual(Object.keys(context.data.APP_URLS).sort(),Array.from(PROJECTS,p=>p.id).sort());
+for (const {id} of PROJECTS) {
+ const url = new URL(context.data.APP_URLS[id]);
+ assert(url.protocol==='https:' && /^[a-z0-9-]+\.yeon\.at$/.test(url.host),id);
+}
+assert(html.includes('href="${esc(APP_URLS[p.id])}"'));
 assert.deepEqual(Array.from(PROJECTS,p=>p.repo),['Illustracy','Scanner','Chordity','efx','Upscaly','Film_Sim','MacGuard','Photo_Scorer','Posty']);
 const required=[...html.matchAll(/data-ui="([^"]+)"/g)].map(m=>m[1]).filter(key=>!key.includes('${'));
 const uiKeys=Object.keys(UI.en).sort();
@@ -53,7 +59,7 @@ for(const tag of html.matchAll(/<link\b[^>]*>/gi)){
 assert(html.includes('<link rel="canonical" href="https://yeon.at/portfolio/">'));
 assert(html.includes('<meta name="robots" content="index,follow">'));
 assert(!fs.existsSync('dist/qa.html'),'Remove temporary QA harness before packaging');
-console.log('PASS: JavaScript syntax, six locale schemas, 54 translated project banners, nine repository links, seven photo criteria, no external runtime dependencies, public canonical URL, release contents.');
+console.log('PASS: JavaScript syntax, six locale schemas, 54 translated project banners, nine app and repository links, seven photo criteria, no external runtime dependencies, public canonical URL, release contents.');
 
 // Compare the embedded model against geometry read from the source repository.
 const reference=fs.readFileSync('mobius-reference.svg','utf8');

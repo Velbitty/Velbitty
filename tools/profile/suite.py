@@ -1,6 +1,6 @@
 """Self-contained animated artwork for the Yeony Pro profile banner and app links.
 
-sync_suite.py keeps the header logo and both icon sets in sync with yeon.pro.
+sync_suite.py keeps the header logo and both icon sets in sync with yeon.at.
 Use the original header image, including the transparent padding.
 """
 from base64 import b64encode
@@ -59,6 +59,8 @@ def write(dest, width, height, title, defs, styles, content):
            f'width="{width}" height="{height}" role="img" aria-labelledby="title">\n'
            f'<title id="title">{escape(title)}</title>\n<defs>{defs}</defs>\n'
            f'<style>{styles}\n{REDUCE}</style>\n{content}\n</svg>\n')
+    if dest.parent.name == 'liberal':
+        svg = '\n'.join(line.rstrip() for line in svg.split('\n'))
     ET.fromstring(svg)
     dest.write_text(svg, encoding='utf-8')
 
@@ -119,8 +121,7 @@ PAINT = """
 """
 
 
-def aurora(w, h, mobile):
-    colors = ('#77e6ed', '#a5acff', '#ffc1df', '#ffddad', '#ffffff')
+def aurora(w, h, mobile, colors=('#77e6ed', '#a5acff', '#ffc1df', '#ffddad', '#ffffff')):
     defs = ''.join(f'<radialGradient id="cloud{i}"><stop stop-color="{color}"/>'
                    f'<stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient>'
                    for i, color in enumerate(colors))
@@ -225,23 +226,39 @@ def ornaments():
     return ''.join(parts)
 
 
-def banner(out, mobile):
-    if __package__:
-        from . import suite_creative
-    else:
-        import suite_creative
-    draw_motion, canvas = suite_creative.canvas()
-    ink_motion, journal = suite_creative.journal()
+def banner(out, mobile, *, liberal=False):
     w,h = (640,752) if mobile else (1200,460)
     cx,cy = (320,408) if mobile else (883,230)
-    clouds,sky = aurora(w,h,mobile)
+    if liberal:
+        if __package__:
+            from . import suite_liberal
+        else:
+            import suite_liberal
+        scenes, motion = suite_liberal.ornaments()
+        colors = suite_liberal.warm(PAINT)
+        clouds, sky = aurora(w, h, mobile, suite_liberal.CLOUDS)
+        logo, name, domain = 'mytyl', 'Liberal Suite', 'mytyl.app'
+        ink, muted, arrow = '#37191d', '#704241', '#ffca93'
+    else:
+        if __package__:
+            from . import suite_creative
+        else:
+            import suite_creative
+        draw_motion, canvas = suite_creative.canvas()
+        ink_motion, journal = suite_creative.journal()
+        scenes = ornaments() + picture_frame() + player() + canvas + journal
+        motion = draw_motion + ink_motion
+        colors = PAINT + suite_creative.PAINT
+        clouds, sky = aurora(w,h,mobile)
+        logo, name, domain = 'logo', 'Creative Suite', 'yeon.at'
+        ink, muted, arrow = '#232b49', '#495171', '#aef6ff'
     # Use the mark's own alpha for its moving reflection, never a traced shape.
-    defs = PAINT + suite_creative.PAINT + clouds + f"""
+    defs = colors + clouds + f"""
     <clipPath id="page"><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="34"/></clipPath>
     <clipPath id="print"><rect x="-65" y="-49" width="130" height="90" rx="6"/></clipPath>
     <clipPath id="front"><rect x="-340" y="0" width="680" height="220"/></clipPath>
     <clipPath id="back"><rect x="-340" y="-220" width="680" height="220"/></clipPath>
-    <image id="mark" href="{data(asset('logo'))}" x="-185" y="-185" width="370" height="370"/>
+    <image id="mark" href="{data(asset(logo))}" x="-185" y="-185" width="370" height="370"/>
     <mask id="shine" maskUnits="userSpaceOnUse" x="-185" y="-185" width="370" height="370"
           style="mask-type:alpha"><use href="#mark"/></mask>
     <mask id="pro-type" maskUnits="userSpaceOnUse" x="310" y="-94" width="200" height="111">
@@ -251,10 +268,10 @@ def banner(out, mobile):
     """
     # The brand and call to action stay upright while the artwork moves around them.
     title_x,title_y = (79,111) if mobile else (63,162)
-    subtitle = label('Creative Suite', 241 if mobile else 3, 86, 60, '#495171', -.045, mobile, 'regular')
+    subtitle = label(name, 241 if mobile else 3, 86, 60, muted, -.045, mobile, 'regular')
     wordmark = f"""
     <g transform="translate({title_x} {title_y})">
-      {label('Yeony',0,0,106,'#232b49',-.056)}
+      {label('Yeony',0,0,106,ink,-.056)}
       <rect x="319" y="-85" width="173" height="100" fill="url(#pro)" mask="url(#pro-type)"/>
       {subtitle}
     </g>"""
@@ -268,8 +285,8 @@ def banner(out, mobile):
           <rect x="-62" y="-80" width="124" height="160" transform="skewX(-22)" fill="url(#flare)" opacity=".45"/>
         </g></g>
       </g>
-      {label('yeon.pro',37,44,31,'#ffffff',-.025)}
-      <path d="M184 44L202 26M185 26H202V43" class="arrow" stroke="#aef6ff" stroke-width="3.4"
+      {label(domain,102,44,31,'#ffffff',-.025,True)}
+      <path d="M184 44L202 26M185 26H202V43" class="arrow" stroke="{arrow}" stroke-width="3.4"
            fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     </g>"""
     ring = orbit(290,109,-18,10.4,-1.2,13,'pearl')
@@ -288,23 +305,26 @@ def banner(out, mobile):
           </g></g>
         </g>
         <g clip-path="url(#front)">{ring}</g>
-        {ornaments()}{picture_frame()}{player()}{canvas}{journal}
+        {scenes}
       </g>
       {wordmark}{button}
     </g>
     <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="34" fill="none" stroke="url(#rim)" stroke-width="2"/>"""
     write(out / ('banner-mobile.svg' if mobile else 'banner.svg'), w, h,
-          'Yeony Pro Creative Suite · yeon.pro', defs, MOTION + draw_motion + ink_motion, art)
+          f'Yeony Pro {name} · {domain}', defs, MOTION + motion, art)
 
 
-def tile(out, slug, name, i):
+def tile(out, slug, name, i, *, pro_only=False, tint=None):
     """One real link per app. Use more space for its mark at phone widths."""
+    tint = tint or TINTS[i]
+    alternate = '' if pro_only else f'''
+        <image class="reference" opacity="0" href="{data(asset(slug+'-reference'))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>'''
     defs = f"""
     <linearGradient id="paper" x2=".3" y2="1">
-      <stop stop-color="{TINTS[i]}"/><stop offset=".95" stop-color="#f8faff"/>
+      <stop stop-color="{tint}"/><stop offset=".95" stop-color="#f8faff"/>
     </linearGradient>
     <clipPath id="icon"><rect x="-36" y="-36" width="72" height="72" rx="17"/></clipPath>
-    <radialGradient id="shade"><stop stop-color="{TINTS[i]}"/><stop offset="1" stop-color="{TINTS[i]}" stop-opacity="0"/></radialGradient>"""
+    <radialGradient id="shade"><stop stop-color="{tint}"/><stop offset="1" stop-color="{tint}" stop-opacity="0"/></radialGradient>"""
     css = """
     @keyframes drift {0%,60%,100%{transform:translateY(0)}78%{transform:translateY(-7px)}}
     .app{animation:drift 6s ease-in-out infinite}
@@ -312,16 +332,17 @@ def tile(out, slug, name, i):
     .reference{animation:alternate 12s ease-in-out infinite}
     @media(max-width:96px){.name,.panel{display:none}.badge{transform:translate(96px,75px) scale(1.77)}}
     """
+    if pro_only:
+        css = css[:css.index('    @keyframes alternate')] + css[css.index('    @media'):]
     art = f"""
     <g class="panel">
       <rect x="5" y="3" width="182" height="144" rx="25" fill="#fcfdff"/>
-      <rect x="5" y="3" width="182" height="144" rx="25" fill="url(#paper)" fill-opacity=".38" stroke="{TINTS[i]}" stroke-opacity=".6" stroke-width="1.5"/>
+      <rect x="5" y="3" width="182" height="144" rx="25" fill="url(#paper)" fill-opacity=".38" stroke="{tint}" stroke-opacity=".6" stroke-width="1.5"/>
     </g>
     <g class="badge" transform="translate(96 59)">
       <ellipse cy="33" rx="53" ry="16" fill="url(#shade)"/>
       <g class="app" style="animation-delay:{i*.68-4.2:.2f}s">
-        <image href="{data(asset(slug))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>
-        <image class="reference" opacity="0" href="{data(asset(slug+'-reference'))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>
+        <image href="{data(asset(slug))}" x="-36" y="-36" width="72" height="72" clip-path="url(#icon)"/>{alternate}
       </g>
     </g>
     <g class="name">{label(name,96,126,21,'#282e48',-.02,True)}</g>"""
@@ -334,3 +355,14 @@ def build(out, names):
         banner(out, mobile)
     for index, slug in enumerate(SLUGS):
         tile(out, slug, names[slug], index)
+
+
+LIBERAL = {'yacktail':'Yacktail', 'pansamurai':'Pansamurai'}
+
+
+def build_liberal(out):
+    out.mkdir(parents=True, exist_ok=True)
+    for mobile in (False, True):
+        banner(out, mobile, liberal=True)
+    for i, (slug, name) in enumerate(LIBERAL.items()):
+        tile(out, slug, name, i, pro_only=True, tint=('#ffcd38', '#77a6c7')[i])

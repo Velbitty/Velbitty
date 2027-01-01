@@ -10,14 +10,23 @@ external runtime dependency is needed. The output contains the CSS, JavaScript,
 six languages, two photographs, and the exact 720-face Möbius model.
 
 From the repository root, run `python3 tools/profile/portfolio.py` to regenerate
-the six READMEs, 156 portfolio SVGs and eight Yeony Pro SVGs in `assets/portfolio/`.
-The Yeony Pro banner and six app links appear between the language selector
-and the portfolio hero in each translation.
-The banner pairs photography and sound with a painted flower and a handwritten
-journal. Each app tile alternates between Pro and Reference artwork. Reduced
-motion shows the completed drawings and the Pro icons.
+the six READMEs and the SVGs in `assets/portfolio/`. After the language selector,
+each profile shows Liberal Suite, its two launch links, and the `/use/` sampler.
+Creative Suite and its six launch links and `/play/` sampler follow.
 
-The **Sync yeon.pro profile artwork** workflow checks for changes every five
+The Liberal Suite artwork uses the original `assets/mytyl.webp` and the
+`yacktail/pro-icon.svg` and `pansamurai/pro-icon.svg` files from Liberal-Suite.
+The copies are in `tools/profile/suite-assets/` as `mytyl.webp`, `yacktail.svg`,
+and `pansamurai.svg`. Keep both Pro marks visible. The full `use/desk.webp`
+photograph is stored as `tools/portfolio/assets/use-profile.webp`.
+The sampler headlines use a few additional Noto Sans CJK Bold outlines in
+`tools/profile/use-glyphs.json` under the license in `tools/profile/FONT-LICENSES-CJK.txt`.
+Run the profile build after changing those originals or the localized copy.
+
+Creative Suite tiles alternate between the Pro and Reference artwork.
+Reduced motion shows the completed drawings and the Pro icons.
+
+The **Sync yeon.at profile artwork** workflow checks for changes every five
 minutes and also supports manual runs. `python3 tools/profile/sync_suite.py`
 uses the latest successful Creative-Suite Pages revision for the entire set.
 It reads the header image and icon filenames from the deployed index, validates

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+ <title>Ps</title>
+ <defs>
+  <linearGradient id="g" x2="1" y2="1"><stop stop-color="#214d71"/><stop offset="1" stop-color="#142f48"/></linearGradient>
+ </defs>
+ <rect width="192" height="192" rx="45" fill="url(#g)"/>
+ <!-- Half-pixel centerlines put both edges of a 3px stroke on the pixel grid. -->
+ <g fill="#ffe4a5" stroke="#bc8126" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" shape-rendering="geometricPrecision">
+  <path fill-rule="evenodd" d="M35.5 131.5V60.5H68.5Q98.5 60.5 98.5 85.5Q98.5 111.5 68 111.5H56.5V131.5ZM56.5 76.5V95.5H66.5Q77.5 95.5 77.5 85.5Q77.5 76.5 66.5 76.5Z"/>
+  <path d="M153.5 79.5V94.5Q144 89.5 133 89.5Q125.5 89.5 125.5 93Q125.5 96 138.5 98.5Q157.5 102 157.5 114.5Q157.5 132.5 130 132.5Q116 132.5 105.5 128.5V113.5Q118 119 130.5 119Q137.5 119 137.5 115.5Q137.5 113 125 110.5Q105.5 107 105.5 94Q105.5 76 132 76Q145 76 153.5 79.5Z"/>
+ </g>
+</svg>

@@ -26,8 +26,10 @@ LANGS = ('ko','en','ja','zh','fr','es')
 BASE = {lang:json.loads((ROOT/f'tools/profile/locales/{lang}.json').read_text()) for lang in LANGS}
 COPY = json.loads((SOURCE/'editorial-copy.json').read_text())
 EXTRA = json.loads((SOURCE/'project-additions.json').read_text())
+APP_URLS = json.loads((SOURCE/'app-urls.json').read_text())
 FONTS = json.loads((ROOT/'tools/profile/latin-glyphs.json').read_text())
 FONTS.update(json.loads((ROOT/'tools/profile/cjk-glyphs.json').read_text()))
+USE_GLYPHS = json.loads((ROOT/'tools/profile/use-glyphs.json').read_text())
 PHOTOS = {name:'data:image/jpeg;base64,'+base64.b64encode((SOURCE/f'assets/{name}-profile.jpg').read_bytes()).decode() for name in ('coast','botanical')}
 PROJECTS = [
  ('Illustracy','illustracy','Illustracy','One image. New layers.',0),
@@ -65,11 +67,11 @@ def image(name,x,y,w,h,more=''):
 class SVG:
  def __init__(self,lang,w,h,title):
   self.lang,self.w,self.h,self.title=lang,w,h,title
-  self.defs=[];self.body=[];self.css=[];self.glyphs={}
+  self.defs=[];self.body=[];self.css=[];self.glyphs={};self.extra={}
  def add(self,s):self.body.append(s)
  def text(self,text,x,y,size=24,color=INK,bold=False,width=None,anchor='start'):
   family=('cjk-'+self.lang+('-bold' if bold else '')) if self.lang in ('ko','ja','zh') else ('bold' if bold else 'regular')
-  f=FONTS[family];chars=f['chars'];units=f['units']
+  f=FONTS[family];chars={**f['chars'],**self.extra} if self.extra else f['chars'];units=f['units']
   advances=[chars[c]['advance']/units if c in chars else (1 if ord(c)>0x2ff else .64) for c in text]
   measure=sum(advances)*size
   if width and measure>width:size*=width/measure;measure=width
@@ -325,9 +327,9 @@ def language_buttons(lang):
    s.write('language'+('-active' if active else '')+('-mobile' if mobile else '')+'.svg')
 
 def picture(lang,slug,alt,href=None):
- version=5 if slug=='hero' else (2 if slug=='play' or slug in EXTRA['references'] else 1)
+ version=5 if slug=='hero' else (2 if slug in EXTRA['references'] else 1)
  def src(key):
-  if lang=='suite':return suite_src(key)
+  if lang in ('suite','liberal') or slug in ('use','play'):return suite_src(key,lang)
   return f'assets/portfolio/{lang}/{key}.svg?v={version}'
  body=f'<picture><source media="(max-width: 640px)" srcset="{src(slug+"-mobile")}" /><img src="{src(slug)}" width="100%" alt="{esc(alt)}" /></picture>'
  if href:body=f'<a href="{href}">{body}</a>'
@@ -337,39 +339,39 @@ SUITE_COPY = {
  'ko': ('그림에서 선화를, 노래에서 코드를.',
         '사진 보정부터 소설 집필까지, 여섯 가지 창작 앱을 한곳에 모았습니다.',
         '파일 업로드 없이 브라우저에서 바로 시작하세요.',
-        'yeon.pro에서 시작하기', '설치 안내'),
+        'yeon.at에서 시작하기', '설치 안내'),
  'en': ('Extract line art from an illustration or find the chords in a song.',
         'From retouching photos to writing a novel, explore six creative apps in one place.',
         'Work right in your browser without uploading your files.',
-        'Get started at yeon.pro', 'Installation guide'),
+        'Get started at yeon.at', 'Installation guide'),
  'ja': ('イラストから線画を、好きな曲からコードを。',
         '写真の補正から小説の執筆まで、6つの創作アプリをひとつにまとめました。',
         'ファイルをアップロードせずに、ブラウザですぐに始められます。',
-        'yeon.pro で始める', 'インストール方法'),
+        'yeon.at で始める', 'インストール方法'),
  'zh': ('从插画中提取线稿，从歌曲中识别和弦。',
         '从修饰照片到撰写小说，六款创作应用汇聚一处。',
         '无需上传文件，打开浏览器即可开始创作。',
-        '在 yeon.pro 开始创作', '安装指南'),
+        '在 yeon.at 开始创作', '安装指南'),
  'fr': ('Isolez le tracé d’une illustration ou retrouvez les accords d’une chanson.',
         'De la retouche photo à l’écriture d’un roman, découvrez six applications de création réunies au même endroit.',
         'Travaillez dans votre navigateur sans envoyer vos fichiers sur un serveur.',
-        'Commencer sur yeon.pro', 'Guide d’installation'),
+        'Commencer sur yeon.at', 'Guide d’installation'),
  'es': ('Separa los trazos de una ilustración o descubre los acordes de una canción.',
         'Desde retocar fotos hasta escribir una novela, tienes seis aplicaciones creativas en un solo lugar.',
         'Trabaja en tu navegador sin subir tus archivos.',
-        'Empezar en yeon.pro', 'Guía de instalación'),
+        'Empezar en yeon.at', 'Guía de instalación'),
 }
 
 SUITE_NAMES = {slug:name for name,slug,*_ in PROJECTS if slug in suite.SLUGS}
 
-def suite_src(slug):
- path=OUT/'suite'/f'{slug}.svg'
+def suite_src(slug,folder='suite'):
+ path=OUT/folder/f'{slug}.svg'
  version=hashlib.sha256(path.read_bytes()).hexdigest()[:12]
- return f'assets/portfolio/suite/{slug}.svg?v={version}'
+ return f'assets/portfolio/{folder}/{slug}.svg?v={version}'
 
 # Keep the interactive sampler next to the six app launchers. The sampler
 # itself is in Korean; the other languages make that clear before the click.
-PLAY_URL = 'https://yeon.pro/play/'
+PLAY_URL = 'https://yeon.at/play/'
 PLAY_COPY = {
  'ko': (('언제까지','상상만','하실 건가요?'),
         '물고기에 색을 칠하고, 노을을 보정하고, 네 개의 코드로 반주를 만들어 보세요.',
@@ -391,56 +393,126 @@ PLAY_COPY = {
         'Probar las seis aplicaciones en coreano'),
 }
 
-def play_title(lang):
- return ('' if lang in ('ja','zh') else ' ').join(PLAY_COPY[lang][0])
+LIBERAL_URL = 'https://mytyl.app/'
+USE_COPY = {
+ 'ko': (('언제까지','참고만','계실 건가요?'),
+        '증상은 약테일에, 사건의 경위는 판사무라이에.',
+        '진료 전에 물어볼 질문과 법률 상담에 필요한 기록을 정리해 보세요.',
+        'mytyl.app에서 시작하기',
+        '아파도, 억울해도 어디서부터 말해야 할지 막막하다면 한 줄부터 적어 보세요.',
+        '상담 메모와 경위서 작성해 보기'),
+ 'en': (('How much longer','will you put up','with it?'),
+        'Track symptoms in Yacktail. Record what happened in Pansamurai.',
+        'Prepare questions for your doctor and a timeline for a legal consultation.',
+        'Get started at mytyl.app',
+        'Whether you’re in pain or someone has wronged you, start with one sentence.',
+        'Try both writing exercises in Korean'),
+ 'ja': (('いつまで','我慢を','続けますか？'),
+        '症状はYacktailに、出来事の経緯はPansamuraiに。',
+        '診察で聞きたいことや、法律相談で伝えたいことを整理してみましょう。',
+        'mytyl.app で始める',
+        'つらいときも、悔しいときも、何から話せばいいか迷ったら、まずは一行から。',
+        '診察用メモと経緯書の作成を体験する（韓国語）'),
+ 'zh': (('你还要','默默忍受','到什么时候？'),
+        '用 Yacktail 记录症状，用 Pansamurai 梳理事情的经过。',
+        '整理就诊时想问的问题和法律咨询时需要的记录。',
+        '在 mytyl.app 开始使用',
+        '身体不舒服，或是受了委屈，不知道从何说起时，就先写下一句话。',
+        '试写就诊备忘和事情经过（韩语）'),
+ 'fr': (('Combien de temps','allez-vous encore','tout supporter ?'),
+        'Notez vos symptômes dans Yacktail et retracez les faits dans Pansamurai.',
+        'Préparez vos questions pour le médecin et vos notes pour une consultation juridique.',
+        'Commencer sur mytyl.app',
+        'En cas de douleur ou d’injustice, si les mots vous manquent, commencez par une phrase.',
+        'Essayer les deux exercices en coréen'),
+ 'es': (('¿Hasta cuándo','vas a seguir','aguantando?'),
+        'Anota tus síntomas en Yacktail y relata los hechos en Pansamurai.',
+        'Prepara tus preguntas para la consulta médica y tus notas para una consulta jurídica.',
+        'Empezar en mytyl.app',
+        'Si sientes dolor o has sufrido una injusticia y no sabes por dónde empezar, escribe una frase.',
+        'Probar ambos ejercicios en coreano'),
+}
 
-def play_banner(lang,mobile=False):
- lines,_,action=PLAY_COPY[lang]
- w,h,split,x=(720,340,374,32) if mobile else (1200,372,622,64)
- s=SVG(lang,w,h,play_title(lang)+' — '+action)
+
+def liberal_promo(lang):
+ lines,lead,description,start,caption,action=USE_COPY[lang]
+ install=SUITE_COPY[lang][-1]
+ icons=[]
+ for slug,name in suite.LIBERAL.items():
+  mark={'yacktail':'Yt','pansamurai':'Ps'}[slug]
+  src=suite_src(slug,'liberal')
+  icons.append(f'<a href="{LIBERAL_URL}?open={slug}" title="{name}"><img src="{src}" width="20%" alt="{name} ({mark})" /></a>')
+ use=LIBERAL_URL+'use/'
+ return [
+  '<a id="yeony-pro-liberal-suite"></a>',
+  picture('liberal','banner','Yeony Pro Liberal Suite — '+start,LIBERAL_URL),
+  f'<p align="center"><strong>{esc(lead)}</strong><br>{esc(description)}</p>',
+  '<p align="center">'+''.join(icons)+'</p>',
+  f'<p align="center"><a href="{LIBERAL_URL}"><strong>{esc(start)} ↗</strong></a> · <a href="{LIBERAL_URL}#install">{esc(install)}</a></p>',
+  picture(lang,'use',sampler_title(lang,lines)+' — '+action,use),
+  f'<p align="center">{esc(caption)}<br><a href="{use}"><strong>{esc(action)} ↗</strong></a></p>',
+  '---',
+ ]
+
+
+def sampler_title(lang,lines):
+ return ('' if lang in ('ja','zh') else ' ').join(lines)
+
+def sampler_banner(lang,mobile=False,*,use=False):
+ lines,*_,action=(USE_COPY if use else PLAY_COPY)[lang]
+ slug='use' if use else 'play'
+ if use:
+  # Keep the full square photo visible, including the pencil and both folders.
+  w,h,split,x=(720,350,370,32) if mobile else (1200,474,726,70)
+  bg,accent,ink,arrow,domain='#401620','#ffac83','#601a25','#c62817','mytyl.app/use'
+ else:
+  w,h,split,x=(720,340,374,32) if mobile else (1200,372,622,64)
+  bg,accent,ink,arrow,domain='#11163a','#74f0de','#20295a','#3046dc','yeon.at/play'
+ s=SVG(lang,w,h,sampler_title(lang,lines)+' — '+action)
+ if use:s.extra=USE_GLYPHS.get(lang,{})
  s.defs.append(f'<clipPath id="panel"><rect width="{w}" height="{h}" rx="30"/></clipPath>')
  s.css.append("""
  @keyframes star{0%,55%,100%{opacity:.12;transform:scale(.42)}73%{opacity:1;transform:scale(1.12) rotate(45deg)}}
  @keyframes point{0%,68%,100%{transform:translate(0,0)}82%{transform:translate(4px,-4px)}}
  .glint{animation:star 4.8s ease-in-out infinite}.point{animation:point 3.4s ease-in-out infinite}
  """)
- cover=suite.data(SOURCE/'assets/play-profile.webp')
- s.add('<g clip-path="url(#panel)">'+rect(0,0,w,h,'#11163a'))
+ cover=suite.data(SOURCE/f'assets/{slug}-profile.webp')
+ s.add('<g clip-path="url(#panel)">'+rect(0,0,w,h,bg))
  s.add(f'<image href="{cover}" x="{split}" y="0" width="{w-split}" height="{h}" preserveAspectRatio="xMidYMid slice"/>')
- for i,(px,py,r) in enumerate(((.32,.4,13),(.48,.15,10),(.18,.68,8))):
+ for i,(px,py,r) in enumerate(() if use else ((.32,.4,13),(.48,.15,10),(.18,.68,8))):
   s.add(f'<g transform="translate({split+(w-split)*px:.1f} {h*py:.1f})"><g class="glint" style="animation-delay:-{i*1.6}s"><path d="M0 -12Q1 0 12 0Q1 1 0 12Q-1 1 -12 0Q-1 -1 0 -12Z" fill="#fff6bc" transform="scale({r/12:.2f})"/></g></g>')
  family='cjk-'+lang+'-bold' if lang in ('ko','ja','zh') else 'bold'
  font=FONTS[family]
  # Match SVG.text's fallback if the optional font subset is regenerated.
  def advance(c):
-  glyph=font['chars'].get(c)
+  glyph=s.extra.get(c) or font['chars'].get(c)
   return glyph['advance']/font['units'] if glyph else (1 if ord(c)>0x2ff else .64)
  width=max(sum(map(advance,line)) for line in lines)
- size=min(49 if mobile else 57,(split-x*1.65)/width)
+ size=min(49 if mobile else (76 if use else 57),(split-x*1.65)/width)
  step=size*1.21
- y=(130 if mobile else 136)+.34*size-(len(lines)-1)*step/2
+ y=(130 if mobile else (174 if use else 136))+.34*size-(len(lines)-1)*step/2
  for i,line in enumerate(lines):
-  s.add(s.text(line,x,y+i*step,size,'#74f0de' if i==1 else '#ffffff',True))
- by=238 if mobile else 254
+  s.add(s.text(line,x,y+i*step,size,accent if i==1 else '#ffffff',True))
+ by=238 if mobile else (332 if use else 254)
  s.add(f'<g transform="translate({x} {by})">'+rect(0,0,284,70,'#ffffff',15))
- s.add(suite.label('yeon.pro/play',24,45,30,'#20295a',-.035))
- s.add('<path class="point" d="M235 45L255 25M236 25H255V44" fill="none" stroke="#3046dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>')
- s.write('play-mobile.svg' if mobile else 'play.svg')
+ s.add(suite.label(domain,24,45,30,ink,-.035))
+ s.add(f'<path class="point" d="M235 45L255 25M236 25H255V44" fill="none" stroke="{arrow}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>')
+ s.write(slug+('-mobile.svg' if mobile else '.svg'))
 
 def play_promo(lang):
  _,caption,action=PLAY_COPY[lang]
  return [
-  picture(lang,'play',play_title(lang)+' — '+action,PLAY_URL),
+  picture(lang,'play',sampler_title(lang,PLAY_COPY[lang][0])+' — '+action,PLAY_URL),
   f'<p align="center">{esc(caption)}<br><a href="{PLAY_URL}"><strong>{esc(action)} ↗</strong></a></p>',
  ]
 
 def suite_promo(lang):
  lead,description,privacy,start,install=SUITE_COPY[lang]
- url='https://yeon.pro/'
+ url='https://yeon.at/'
  icons=[]
  for slug in suite.SLUGS:
   name=esc(SUITE_NAMES[slug])
-  icons.append(f'<a href="{url}?open={slug}" title="{name}"><img src="{suite_src(slug)}" width="16%" alt="{name}" /></a>')
+  icons.append(f'<a href="{APP_URLS[slug]}" title="{name}"><img src="{suite_src(slug)}" width="16%" alt="{name}" /></a>')
  return [
   '<a id="yeony-pro-creative-suite"></a>',
   picture('suite','banner','Yeony Pro Creative Suite — '+start,url),
@@ -457,10 +529,11 @@ def readme(lang):
   buttons.append(f'<a href="{href}"><picture><source media="(max-width: 640px)" srcset="{base}-mobile.svg?v=1" /><img src="{base}.svg?v=1" width="16%" alt="{esc(BASE[dest]["name"])}" /></picture></a>')
  full=LINK+'?lang='+lang
  out=['<!-- Generated by python tools/profile/portfolio.py. Source: tools/portfolio/. -->','<p align="center">'+''.join(buttons)+'</p>']
+ out.extend(liberal_promo(lang))
  out.extend(suite_promo(lang))
  out.extend(play_promo(lang))
  out+=['---',picture(lang,'hero',b['display_name']+' — '+c['art']['Small ideas.']+' '+c['art']['Useful possibilities.'],full),'<p align="center"><strong>'+c['source']['intro']+'</strong></p>','<p align="center"><strong>'+c['ui']['origin']+'</strong><br>Yeony · Velbitty</p>',f'<p align="center"><a href="{full}"><strong>{labels[6]} ↗</strong></a></p>','<p align="center">'+labels[5]+'</p>',picture(lang,'gallery',c['ui']['galleryTitle'],full+'#projects'),'<a id="projects"></a>','## '+c['source']['projects_title'],c['source']['projects_intro']]
- for i,(_,slug,repo,banner,category) in enumerate(PROJECTS):out.append(picture(lang,slug,names[i]+' — '+c['art'][banner]+' '+c['source']['project_descriptions'][i],full+'#'+slug))
+ for i,(_,slug,repo,banner,category) in enumerate(PROJECTS):out.append(picture(lang,slug,names[i]+' — '+c['art'][banner]+' '+c['source']['project_descriptions'][i],APP_URLS[slug]))
  ui=c['ui']
  out+=['### '+ui['testTitle'],ui['testNote']]
  for i,(_,slug,_,_,_) in enumerate(PROJECTS):
@@ -481,13 +554,15 @@ def readme(lang):
 
 def main():
  suite.build(OUT/'suite',SUITE_NAMES)
+ suite.build_liberal(OUT/'liberal')
  for lang in LANGS:
   for mobile in (False,True):
-   play_banner(lang,mobile);hero(lang,mobile);gallery(lang,mobile)
+   sampler_banner(lang,mobile,use=True);sampler_banner(lang,mobile)
+   hero(lang,mobile);gallery(lang,mobile)
    for i in range(len(PROJECTS)):project(lang,i,mobile)
   language_buttons(lang);readme(lang)
  for lang,title,text,x,y,width,w,h in BOUNDS:
   assert x>=-1 and x+width<=w+1 and 0<=y<=h,(lang,title,text,x,y,width,w,h)
- print('Built 6 localized READMEs, 168 profile SVGs and 8 Yeony Pro SVGs; text bounds passed.')
+ print('Built 6 localized READMEs, 180 profile SVGs and 12 Suite SVGs. Text bounds passed.')
 
 if __name__=='__main__':main()

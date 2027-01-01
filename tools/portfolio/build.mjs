@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+const appURLs=JSON.parse(fs.readFileSync('app-urls.json','utf8'));
 const locales=JSON.parse(fs.readFileSync('source-locales.json','utf8'));
 const additions=JSON.parse(fs.readFileSync('project-additions.json','utf8'));
 const interactions=JSON.parse(fs.readFileSync('interaction-copy.json','utf8'));
@@ -16,5 +17,5 @@ const assets=Object.fromEntries(['coast','botanical'].map(name=>[name,'data:imag
 const template=fs.readFileSync('index.template.html','utf8').replace('__EXPERIENCE_CSS__',()=>fs.readFileSync('experience.css','utf8')).replace('__EXPERIENCE_SCRIPT__',()=>fs.readFileSync('experience.js','utf8')).replace('__EDITORIAL_COPY__',()=>JSON.stringify(editorial).replaceAll('<','\\u003c')).replace('__VISUAL_ASSETS__',()=>JSON.stringify(assets));
 const mobius=fs.readFileSync('mobius-reference.svg','utf8');
 fs.mkdirSync('dist',{recursive:true});
-fs.writeFileSync('dist/index.html',template.replace('__SOURCE_LOCALES__',JSON.stringify(locales).replaceAll('<','\\u003c')).replace('__PROJECT_ADDITIONS__',JSON.stringify(additions).replaceAll('<','\\u003c')).replace('__INTERACTION_COPY__',JSON.stringify(interactions).replaceAll('<','\\u003c')).replace('__MOBIUS_REFERENCE__',mobius));
+fs.writeFileSync('dist/index.html',template.replace('__APP_URLS__',()=>JSON.stringify(appURLs)).replace('__SOURCE_LOCALES__',JSON.stringify(locales).replaceAll('<','\\u003c')).replace('__PROJECT_ADDITIONS__',JSON.stringify(additions).replaceAll('<','\\u003c')).replace('__INTERACTION_COPY__',JSON.stringify(interactions).replaceAll('<','\\u003c')).replace('__MOBIUS_REFERENCE__',mobius));
 console.log('Built self-contained portfolio: dist/index.html');

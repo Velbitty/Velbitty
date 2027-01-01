@@ -1,0 +1,12 @@
+<svg viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+ <title>Yt</title>
+ <defs>
+  <linearGradient id="g" x2="1" y2="1"><stop stop-color="#ffdf29"/><stop offset="1" stop-color="#ffbe00"/></linearGradient>
+ </defs>
+ <rect width="192" height="192" rx="45" fill="url(#g)"/>
+ <!-- Half-pixel centerlines put both edges of a 3px stroke on the pixel grid. -->
+ <g fill="#004b48" stroke="#002b2b" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" shape-rendering="geometricPrecision">
+  <path d="M35.5 60.5H60.5L74.5 87.5 88.5 60.5H112.5L85.5 105.5V131.5H63.5V105.5Z"/>
+  <path d="M119.5 63.5H139.5V77.5H153.5V92.5H139.5V110.5Q139.5 116.5 145.5 116.5Q150 116.5 154.5 114.5V129.5Q148 132.5 138.5 132.5Q119.5 132.5 119.5 113.5V92.5H110.5V77.5H119.5Z"/>
+ </g>
+</svg>
