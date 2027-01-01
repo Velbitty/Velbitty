@@ -23,54 +23,39 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Check published pages and HTTPS redirects
         run: |
-          python3 - <<'PY'
-          import json, re
-          from http.client import HTTPConnection
-          from urllib.parse import urlsplit
-          from concurrent.futures import ThreadPoolExecutor
-          from html import unescape
-          from pathlib import Path
-          from urllib.request import urlopen
-
-          urls = json.loads(Path('tools/portfolio/app-urls.json').read_text()).values()
-          pages = [*urls, 'https://g.yeon.at/', 'https://yeon.at/', 'https://yeon.at/play/',
-                   'https://yeon.at/portfolio/', 'https://mytyl.app/', 'https://mytyl.app/use/']
-          titles = {
-              'https://mytyl.app/use/': '언제까지 참고만 계실 건가요?',
-              'https://macguard.yeon.at/': 'MacGuard',
-              'https://photo-score.yeon.at/': 'Photo Score',
-              'https://film.yeon.at/': 'Film Filter Studio',
-              'https://g.yeon.at/': '400자 짤 압축기',
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import assert from 'node:assert/strict';
+          const apps = Object.values(JSON.parse(readFileSync('tools/portfolio/app-urls.json', 'utf8')));
+          const pages = [...apps, 'https://g.yeon.at/', 'https://yeon.at/', 'https://yeon.at/play/',
+            'https://yeon.at/portfolio/', 'https://mytyl.app/', 'https://mytyl.app/use/'];
+          const titles = new Map([
+            ['https://mytyl.app/use/', '언제까지 참고만 계실 건가요?'],
+            ['https://macguard.yeon.at/', 'MacGuard'],
+            ['https://photo-score.yeon.at/', 'Photo Score'],
+            ['https://film.yeon.at/', 'Film Filter Studio'],
+            ['https://g.yeon.at/', '400자 짤 압축기']
+          ]);
+          const get = url => fetch(url, {redirect:'manual', signal:AbortSignal.timeout(20000), cache:'no-store'});
+          async function verify(url) {
+            assert.match(url, /^https:\/\/(?:(?:[a-z0-9-]+\.)?yeon\.at|mytyl\.app)\/[a-z0-9./-]*$/);
+            const response = await get(url);
+            assert.equal(response.status, 200, 'HTTPS returned ' + response.status);
+            const title = (await response.text()).match(/<title[^>]*>([^<]*)<\/title>/i)?.[1].trim();
+            assert(title && title.includes(titles.get(url) ?? ''), 'Unexpected page title');
+            const redirect = await get(url.replace('https:', 'http:'));
+            await redirect.body?.cancel();
+            assert([301, 308].includes(redirect.status), 'HTTP returned ' + redirect.status);
+            assert.equal(redirect.headers.get('location'), url);
+            console.log('OK', url, title.slice(0, 80));
           }
-
-          def verify(url):
-              if not re.fullmatch(r'https://(?:(?:[a-z0-9-]+[.])?yeon[.]at|mytyl[.]app)/[a-z0-9./-]*', url):
-                  return 'Unexpected URL in profile'
-              try:
-                  with urlopen(url, timeout=20) as page:
-                      if page.geturl() != url or page.status != 200:
-                          return f'{url} unexpected destination {page.geturl()} ({page.status})'
-                      html = page.read(2_000_000).decode('utf-8', 'replace')
-                      match = re.search(r'<title[^>]*>([^<]*)</title>', html, re.I)
-                      title = unescape(match[1]).strip() if match else ''
-                      if not title or titles.get(url, '') not in title:
-                          return f'{url} incorrect title {title[:80]}'
-                  if url.endswith('.yeon.at/') or url in urls:
-                      dest = urlsplit(url)
-                      conn = HTTPConnection(dest.hostname, timeout=20)
-                      try:
-                          conn.request('HEAD', dest.path)
-                          redirect = conn.getresponse()
-                          if redirect.status not in (301, 302, 307, 308) or redirect.getheader('Location') != url:
-                              return f'{url} missing HTTP to HTTPS redirect ({redirect.status})'
-                      finally:
-                          conn.close()
-                  print(f'OK {url} {title[:80]}')
-              except Exception as error:
-                  return f'{url} {error}'
-
-          with ThreadPoolExecutor(max_workers=4) as pool:
-              failures = list(filter(None, pool.map(verify, pages)))
-          if failures:
-              raise SystemExit('\n'.join(failures))
-          PY
+          for (let i = 0; i < pages.length; i += 4) {
+            await Promise.all(pages.slice(i, i+4).map(async url => {
+              try { await verify(url); }
+              catch (err) {
+                console.error(url, err.message, err.cause?.code ?? '');
+                process.exitCode = 1;
+              }
+            }));
+          }
+          NODE
