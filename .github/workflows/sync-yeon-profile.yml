@@ -1,4 +1,4 @@
-name: Sync yeon.at profile artwork
+name: Sync yeony.app profile artwork
 on:
   push:
     branches: [main]
@@ -30,7 +30,7 @@ jobs:
             tools/profile
             tools/portfolio
             assets/portfolio/suite
-      - name: Check the latest successful yeon.at deployment
+      - name: Check the latest successful yeony.app deployment
         run: python3 -B tools/profile/sync_suite.py
       - name: Publish only changed artwork and image versions
         env:
@@ -39,10 +39,10 @@ jobs:
           set -euo pipefail
           git add -- tools/profile/suite-assets/ assets/portfolio/suite/ README.md README.{en,ja,zh,fr,es}.md
           if git diff --cached --quiet; then
-            echo 'The profile already matches yeon.at.'
+            echo 'The profile already matches yeony.app.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Sync profile artwork with the latest yeon.at deployment'
+          git commit -m 'Sync profile artwork with the latest yeony.app deployment'
           git -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main

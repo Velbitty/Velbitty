@@ -51,7 +51,7 @@ LABELS = {
 for language in LABELS:
  LABELS[language][8]=COPY[language]['ui']['selected'].split(' / ')[-1]
  LABELS[language].append(COPY[language]['ui']['writing'])
-LINK = 'https://yeon.at/portfolio/'
+LINK = 'https://yeony.app/portfolio/'
 INK='#303343'; MUTED='#747784'; PINK='#eabed1'; SKY='#b9dce9'; GOLD='#ead9ae'
 BOUNDS=[]
 
@@ -339,27 +339,27 @@ SUITE_COPY = {
  'ko': ('그림에서 선화를, 노래에서 코드를.',
         '사진 보정부터 소설 집필까지, 여섯 가지 창작 앱을 한곳에 모았습니다.',
         '파일 업로드 없이 브라우저에서 바로 시작하세요.',
-        'yeon.at에서 시작하기', '설치 안내'),
+        'yeony.app에서 시작하기', '설치 안내'),
  'en': ('Extract line art from an illustration or find the chords in a song.',
         'From retouching photos to writing a novel, explore six creative apps in one place.',
         'Work right in your browser without uploading your files.',
-        'Get started at yeon.at', 'Installation guide'),
+        'Get started at yeony.app', 'Installation guide'),
  'ja': ('イラストから線画を、好きな曲からコードを。',
         '写真の補正から小説の執筆まで、6つの創作アプリをひとつにまとめました。',
         'ファイルをアップロードせずに、ブラウザですぐに始められます。',
-        'yeon.at で始める', 'インストール方法'),
+        'yeony.app で始める', 'インストール方法'),
  'zh': ('从插画中提取线稿，从歌曲中识别和弦。',
         '从修饰照片到撰写小说，六款创作应用汇聚一处。',
         '无需上传文件，打开浏览器即可开始创作。',
-        '在 yeon.at 开始创作', '安装指南'),
+        '在 yeony.app 开始创作', '安装指南'),
  'fr': ('Isolez le tracé d’une illustration ou retrouvez les accords d’une chanson.',
         'De la retouche photo à l’écriture d’un roman, découvrez six applications de création réunies au même endroit.',
         'Travaillez dans votre navigateur sans envoyer vos fichiers sur un serveur.',
-        'Commencer sur yeon.at', 'Guide d’installation'),
+        'Commencer sur yeony.app', 'Guide d’installation'),
  'es': ('Separa los trazos de una ilustración o descubre los acordes de una canción.',
         'Desde retocar fotos hasta escribir una novela, tienes seis aplicaciones creativas en un solo lugar.',
         'Trabaja en tu navegador sin subir tus archivos.',
-        'Empezar en yeon.at', 'Guía de instalación'),
+        'Empezar en yeony.app', 'Guía de instalación'),
 }
 
 SUITE_NAMES = {slug:name for name,slug,*_ in PROJECTS if slug in suite.SLUGS}
@@ -371,7 +371,7 @@ def suite_src(slug,folder='suite'):
 
 # Keep the interactive sampler next to the six app launchers. The sampler
 # itself is in Korean; the other languages make that clear before the click.
-PLAY_URL = 'https://yeon.at/play/'
+PLAY_URL = 'https://yeony.app/play/'
 PLAY_COPY = {
  'ko': (('언제까지','상상만','하실 건가요?'),
         '물고기에 색을 칠하고, 노을을 보정하고, 네 개의 코드로 반주를 만들어 보세요.',
@@ -467,7 +467,7 @@ def sampler_banner(lang,mobile=False,*,use=False):
   bg,accent,ink,arrow,domain='#401620','#ffac83','#601a25','#c62817','mytyl.app/use'
  else:
   w,h,split,x=(720,340,374,32) if mobile else (1200,372,622,64)
-  bg,accent,ink,arrow,domain='#11163a','#74f0de','#20295a','#3046dc','yeon.at/play'
+  bg,accent,ink,arrow,domain='#11163a','#74f0de','#20295a','#3046dc','yeony.app/play'
  s=SVG(lang,w,h,sampler_title(lang,lines)+' — '+action)
  if use:s.extra=USE_GLYPHS.get(lang,{})
  s.defs.append(f'<clipPath id="panel"><rect width="{w}" height="{h}" rx="30"/></clipPath>')
@@ -495,7 +495,7 @@ def sampler_banner(lang,mobile=False,*,use=False):
   s.add(s.text(line,x,y+i*step,size,accent if i==1 else '#ffffff',True))
  by=238 if mobile else (332 if use else 254)
  s.add(f'<g transform="translate({x} {by})">'+rect(0,0,284,70,'#ffffff',15))
- s.add(suite.label(domain,24,45,30,ink,-.035))
+ s.add(suite.label(domain,24,45 if use else 44,30 if use else 26,ink,-.035))
  s.add(f'<path class="point" d="M235 45L255 25M236 25H255V44" fill="none" stroke="{arrow}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></g>')
  s.write(slug+('-mobile.svg' if mobile else '.svg'))
 
@@ -508,14 +508,14 @@ def play_promo(lang):
 
 def suite_promo(lang):
  lead,description,privacy,start,install=SUITE_COPY[lang]
- url='https://yeon.at/'
+ url='https://yeony.app/'
  icons=[]
  for slug in suite.SLUGS:
   name=esc(SUITE_NAMES[slug])
   icons.append(f'<a href="{APP_URLS[slug]}" title="{name}"><img src="{suite_src(slug)}" width="16%" alt="{name}" /></a>')
  return [
   '<a id="yeony-pro-creative-suite"></a>',
-  picture('suite','banner','Yeony Pro Creative Suite — '+start,url),
+  picture('suite','banner','Yeony App Creative Suite — '+start,url),
   f'<p align="center"><strong>{esc(lead)}</strong><br>{esc(description)}<br>{esc(privacy)}</p>',
   '<p align="center">'+''.join(icons)+'</p>',
   f'<p align="center"><a href="{url}"><strong>{esc(start)} ↗</strong></a> · <a href="{url}#install">{esc(install)}</a></p>',

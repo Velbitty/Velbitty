@@ -20,31 +20,31 @@
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=ff6220a1cec2" /><img src="assets/portfolio/suite/banner.svg?v=f1df073e7a33" width="100%" alt="Yeony Pro Creative Suite — yeon.at에서 시작하기" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=849d75a35e45" /><img src="assets/portfolio/suite/banner.svg?v=3299e7a893e6" width="100%" alt="Yeony App Creative Suite — yeony.app에서 시작하기" /></picture></a></p>
 
 <p align="center"><strong>그림에서 선화를, 노래에서 코드를.</strong><br>사진 보정부터 소설 집필까지, 여섯 가지 창작 앱을 한곳에 모았습니다.<br>파일 업로드 없이 브라우저에서 바로 시작하세요.</p>
 
-<p align="center"><a href="https://illustracy.yeon.at/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeon.at/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeon.at/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeon.at/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeon.at/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeon.at/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeony.app/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeony.app/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeony.app/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeony.app/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeony.app/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
-<p align="center"><a href="https://yeon.at/"><strong>yeon.at에서 시작하기 ↗</strong></a> · <a href="https://yeon.at/#install">설치 안내</a></p>
+<p align="center"><a href="https://yeony.app/"><strong>yeony.app에서 시작하기 ↗</strong></a> · <a href="https://yeony.app/#install">설치 안내</a></p>
 
-<p align="center"><a href="https://yeon.at/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/play-mobile.svg?v=eedb81a855ae" /><img src="assets/portfolio/ko/play.svg?v=6586ad80e0c4" width="100%" alt="언제까지 상상만 하실 건가요? — 여섯 앱 체험하기" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/play-mobile.svg?v=241296de721c" /><img src="assets/portfolio/ko/play.svg?v=7338fb7973e6" width="100%" alt="언제까지 상상만 하실 건가요? — 여섯 앱 체험하기" /></picture></a></p>
 
-<p align="center">물고기에 색을 칠하고, 노을을 보정하고, 네 개의 코드로 반주를 만들어 보세요.<br><a href="https://yeon.at/play/"><strong>여섯 앱 체험하기 ↗</strong></a></p>
+<p align="center">물고기에 색을 칠하고, 노을을 보정하고, 네 개의 코드로 반주를 만들어 보세요.<br><a href="https://yeony.app/play/"><strong>여섯 앱 체험하기 ↗</strong></a></p>
 
 ---
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ko"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/hero-mobile.svg?v=5" /><img src="assets/portfolio/ko/hero.svg?v=5" width="100%" alt="연이 — 생각을, 감각으로." /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ko"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/hero-mobile.svg?v=5" /><img src="assets/portfolio/ko/hero.svg?v=5" width="100%" alt="연이 — 생각을, 감각으로." /></picture></a></p>
 
 <p align="center"><strong>파일을 서버로 올리지 않아도, 브라우저가 작업실이 됩니다.</strong></p>
 
 <p align="center"><strong>저는 다른 프로그램을 참고하지 않고, 모든 프로그램을 처음부터 독자적으로 설계하고 개발했습니다.</strong><br>Yeony · Velbitty</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ko"><strong>전체 체험 페이지 열기 ↗</strong></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ko"><strong>전체 체험 페이지 열기 ↗</strong></a></p>
 
 <p align="center">GitHub에서는 미리보기. 체험 페이지에서는 직접 조작.</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ko#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/gallery-mobile.svg?v=1" /><img src="assets/portfolio/ko/gallery.svg?v=1" width="100%" alt="감각이 움직이는 순간." /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ko#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/gallery-mobile.svg?v=1" /><img src="assets/portfolio/ko/gallery.svg?v=1" width="100%" alt="감각이 움직이는 순간." /></picture></a></p>
 
 <a id="projects"></a>
 
@@ -52,23 +52,23 @@
 
 자동 모드에서는 파일을 여는 순간 사진과 음원의 특성을 읽고, 파일마다 알맞은 프리셋을 설정합니다.
 
-<p align="center"><a href="https://illustracy.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/ko/illustracy.svg?v=2" width="100%" alt="일러스트레이시 — 한 장 너머의 가능성. 완성된 한 장에서 배경과 러프까지 분리합니다. 선화, 채색, 그림자를 따로 다듬을 수 있는 PSD로 저장하세요." /></picture></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/ko/illustracy.svg?v=2" width="100%" alt="일러스트레이시 — 한 장 너머의 가능성. 완성된 한 장에서 배경과 러프까지 분리합니다. 선화, 채색, 그림자를 따로 다듬을 수 있는 PSD로 저장하세요." /></picture></a></p>
 
-<p align="center"><a href="https://scanner.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/posity-mobile.svg?v=2" /><img src="assets/portfolio/ko/posity.svg?v=2" width="100%" alt="포지티 — 기억을, 다시 빛으로. 일반 변환은 필름 네거티브 스캔에, Ai+는 디지털 인화용 sRGB 색공간에 맞춰 컷마다 색과 노출을 조정합니다." /></picture></a></p>
+<p align="center"><a href="https://scanner.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/posity-mobile.svg?v=2" /><img src="assets/portfolio/ko/posity.svg?v=2" width="100%" alt="포지티 — 기억을, 다시 빛으로. 일반 변환은 필름 네거티브 스캔에, Ai+는 디지털 인화용 sRGB 색공간에 맞춰 컷마다 색과 노출을 조정합니다." /></picture></a></p>
 
-<p align="center"><a href="https://chordity.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/chordity-mobile.svg?v=2" /><img src="assets/portfolio/ko/chordity.svg?v=2" width="100%" alt="코디티 — 소리 속 화음을 보다. 음악을 입력받고 코드와 비트, 스트로크를 스스로 추출해 피아노와 기타, 드럼처럼 다양한 악기로 연주합니다." /></picture></a></p>
+<p align="center"><a href="https://chordity.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/chordity-mobile.svg?v=2" /><img src="assets/portfolio/ko/chordity.svg?v=2" width="100%" alt="코디티 — 소리 속 화음을 보다. 음악을 입력받고 코드와 비트, 스트로크를 스스로 추출해 피아노와 기타, 드럼처럼 다양한 악기로 연주합니다." /></picture></a></p>
 
-<p align="center"><a href="https://efx.yeon.at/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/ko/analog-soul.svg?v=2" width="100%" alt="아날로그 소울 — 소리에, 체온을. 음원에 맞춰 음색과 공간감을 다듬고, 프리셋에 따라 초고역을 합성해 384 kHz · 32비트 부동소수점 WAV로 저장합니다." /></picture></a></p>
+<p align="center"><a href="https://efx.yeony.app/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/ko/analog-soul.svg?v=2" width="100%" alt="아날로그 소울 — 소리에, 체온을. 음원에 맞춰 음색과 공간감을 다듬고, 프리셋에 따라 초고역을 합성해 384 kHz · 32비트 부동소수점 WAV로 저장합니다." /></picture></a></p>
 
-<p align="center"><a href="https://upscaly.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/ko/upscaly.svg?v=2" width="100%" alt="업스케일리 — 작은 디테일. 큰 차이. 이미지에 어울리는 프리셋을 자동으로 찾습니다. 가는 선은 더 선명하게, 곡선은 유려하게 복원하세요." /></picture></a></p>
+<p align="center"><a href="https://upscaly.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/ko/upscaly.svg?v=2" width="100%" alt="업스케일리 — 작은 디테일. 큰 차이. 이미지에 어울리는 프리셋을 자동으로 찾습니다. 가는 선은 더 선명하게, 곡선은 유려하게 복원하세요." /></picture></a></p>
 
-<p align="center"><a href="https://film.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/ko/film-filter-studio.svg?v=1" width="100%" alt="필름 필터 스튜디오 — 오늘에, 어제의 색. 필름 색감, 그레인, 빛 번짐. 사진에 다른 분위기를." /></picture></a></p>
+<p align="center"><a href="https://film.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/ko/film-filter-studio.svg?v=1" width="100%" alt="필름 필터 스튜디오 — 오늘에, 어제의 색. 필름 색감, 그레인, 빛 번짐. 사진에 다른 분위기를." /></picture></a></p>
 
-<p align="center"><a href="https://macguard.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/macguard-mobile.svg?v=1" /><img src="assets/portfolio/ko/macguard.svg?v=1" width="100%" alt="맥가드 — 당신의 자리를 지키다. 브라우저 페이지를 PIN으로 잠그고, 변화를 감지·기록합니다." /></picture></a></p>
+<p align="center"><a href="https://macguard.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/macguard-mobile.svg?v=1" /><img src="assets/portfolio/ko/macguard.svg?v=1" width="100%" alt="맥가드 — 당신의 자리를 지키다. 브라우저 페이지를 PIN으로 잠그고, 변화를 감지·기록합니다." /></picture></a></p>
 
-<p align="center"><a href="https://photo-score.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/ko/photo-scorer.svg?v=1" width="100%" alt="포토 스코어러 — 좋은 사진엔, 이유가 있다. 사진을 읽는 7가지 기준. 픽셀과 규칙으로 평가하고 개선점을 짚습니다." /></picture></a></p>
+<p align="center"><a href="https://photo-score.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/ko/photo-scorer.svg?v=1" width="100%" alt="포토 스코어러 — 좋은 사진엔, 이유가 있다. 사진을 읽는 7가지 기준. 픽셀과 규칙으로 평가하고 개선점을 짚습니다." /></picture></a></p>
 
-<p align="center"><a href="https://posty.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/posty-mobile.svg?v=2" /><img src="assets/portfolio/ko/posty.svg?v=2" width="100%" alt="포스티 — 한 줄에서 한 권으로. 줄거리 한 줄에서 한국어 소설 초안까지. 오프라인에서 장별로 다듬고 Word 문서로 내보냅니다." /></picture></a></p>
+<p align="center"><a href="https://posty.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ko/posty-mobile.svg?v=2" /><img src="assets/portfolio/ko/posty.svg?v=2" width="100%" alt="포스티 — 한 줄에서 한 권으로. 줄거리 한 줄에서 한국어 소설 초안까지. 오프라인에서 장별로 다듬고 Word 문서로 내보냅니다." /></picture></a></p>
 
 ### 개발 후 진행한 비교와 측정
 
@@ -267,4 +267,4 @@ iFi K2HD의 192 kHz에 비해 출력 표본률은 두 배입니다. 최대 설�
 
 <p align="center"><strong>작은 도구. 오래 남는 변화.</strong></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ko">전체 체험 페이지 열기 ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ko">전체 체험 페이지 열기 ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>

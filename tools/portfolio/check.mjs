@@ -23,7 +23,7 @@ assert.equal(PROJECTS.length,9);
 assert.deepEqual(Object.keys(context.data.APP_URLS).sort(),Array.from(PROJECTS,p=>p.id).sort());
 for (const {id} of PROJECTS) {
  const url = new URL(context.data.APP_URLS[id]);
- assert(url.protocol==='https:' && /^[a-z0-9-]+\.yeon\.at$/.test(url.host),id);
+ assert(url.protocol==='https:' && /^[a-z0-9-]+\.yeony\.app$/.test(url.host),id);
 }
 assert(html.includes('href="${esc(APP_URLS[p.id])}"'));
 assert.deepEqual(Array.from(PROJECTS,p=>p.repo),['Illustracy','Scanner','Chordity','efx','Upscaly','Film_Sim','MacGuard','Photo_Scorer','Posty']);
@@ -56,7 +56,7 @@ assert(!/<script[^>]+src="https?:/i.test(html),'Unexpected external script');
 for(const tag of html.matchAll(/<link\b[^>]*>/gi)){
  if(/href="https?:/i.test(tag[0]))assert(/rel="canonical"/i.test(tag[0]),'Unexpected external runtime dependency');
 }
-assert(html.includes('<link rel="canonical" href="https://yeon.at/portfolio/">'));
+assert(html.includes('<link rel="canonical" href="https://yeony.app/portfolio/">'));
 assert(html.includes('<meta name="robots" content="index,follow">'));
 assert(!fs.existsSync('dist/qa.html'),'Remove temporary QA harness before packaging');
 console.log('PASS: JavaScript syntax, six locale schemas, 54 translated project banners, nine app and repository links, seven photo criteria, no external runtime dependencies, public canonical URL, release contents.');

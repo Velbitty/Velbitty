@@ -1,6 +1,6 @@
 # Interactive portfolio and GitHub profile
 
-The self-contained website is served at `https://yeon.at/portfolio/`.
+The self-contained website is served at `https://yeony.app/portfolio/`.
 The root `index.html`, domain, and existing PWA implementation remain unchanged.
 This is the public GitHub copy of the approved photographic motion edition.
 
@@ -26,7 +26,7 @@ Run the profile build after changing those originals or the localized copy.
 Creative Suite tiles alternate between the Pro and Reference artwork.
 Reduced motion shows the completed drawings and the Pro icons.
 
-The **Sync yeon.at profile artwork** workflow checks for changes every five
+The **Sync yeony.app profile artwork** workflow checks for changes every five
 minutes and also supports manual runs. `python3 tools/profile/sync_suite.py`
 uses the latest successful Creative-Suite Pages revision for the entire set.
 It reads the header image and icon filenames from the deployed index, validates

@@ -1,4 +1,4 @@
-"""The illustration and writing miniatures for the animated Yeony Pro banner."""
+"""The illustration and writing miniatures for the animated Yeony App banner."""
 from math import hypot
 
 

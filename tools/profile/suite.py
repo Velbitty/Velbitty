@@ -1,6 +1,6 @@
-"""Self-contained animated artwork for the Yeony Pro profile banner and app links.
+"""Self-contained animated artwork for the Yeony App profile banner and app links.
 
-sync_suite.py keeps the header logo and both icon sets in sync with yeon.at.
+sync_suite.py keeps the header logo and both icon sets in sync with yeony.app.
 Use the original header image, including the transparent padding.
 """
 from base64 import b64encode
@@ -21,7 +21,7 @@ def asset(key):
     pattern = 'yeony-*.*' if key == 'logo' else key + '.*'
     matches = list(ASSETS.glob(pattern))
     if len(matches) != 1:
-        raise ValueError(f'Expected one Yeony Pro asset for {key}, found {len(matches)}')
+        raise ValueError(f'Expected one Yeony App asset for {key}, found {len(matches)}')
     return matches[0]
 
 
@@ -254,10 +254,10 @@ def banner(out, mobile, *, liberal=False):
         motion = draw_motion + ink_motion
         colors = PAINT + suite_creative.PAINT
         clouds, sky = aurora(w,h,mobile)
-        logo, name, domain = 'logo', 'Creative Suite', 'yeon.at'
-        brand, suffix = 'Yeony', 'Pro'
-        size, spacing = 106, -.056
-        suffix_x, suffix_width, suffix_height = 319, 173, 100
+        logo, name, domain = 'logo', 'Creative Suite', 'yeony.app'
+        brand, suffix = 'Yeony', 'App'
+        size, spacing = 98, -.035
+        suffix_x, suffix_width, suffix_height = 306, 190, 115
         ink, muted, arrow = '#232b49', '#495171', '#aef6ff'
     # Use the mark's own alpha for its moving reflection, never a traced shape.
     defs = colors + clouds + f"""
@@ -292,7 +292,7 @@ def banner(out, mobile, *, liberal=False):
           <rect x="-62" y="-80" width="124" height="160" transform="skewX(-22)" fill="url(#flare)" opacity=".45"/>
         </g></g>
       </g>
-      {label(domain,102,44,31,'#ffffff',-.025,True)}
+      {label(domain,102 if liberal else 96,44,31,'#ffffff',-.025,True)}
       <path d="M184 44L202 26M185 26H202V43" class="arrow" stroke="{arrow}" stroke-width="3.4"
            fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     </g>"""

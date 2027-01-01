@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh only the yeon.at artwork from one successful Pages deployment."""
+"""Refresh only the yeony.app artwork from one successful Pages deployment."""
 import argparse
 from hashlib import sha256
 from html.parser import HTMLParser

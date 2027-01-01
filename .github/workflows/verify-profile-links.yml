@@ -29,28 +29,29 @@ jobs:
           import assert from 'node:assert/strict';
           const apps = Object.values(JSON.parse(readFileSync('tools/portfolio/app-urls.json', 'utf8')));
           const liberal = ['https://yacktail.mytyl.app/', 'https://pansamurai.mytyl.app/'];
-          const pages = [...apps, ...liberal, 'https://g.yeon.at/', 'https://yeon.at/', 'https://yeon.at/play/',
-            'https://yeon.at/portfolio/', 'https://mytyl.app/', 'https://mytyl.app/use/'];
+          const pages = [...apps, ...liberal, 'https://g.yeony.app/', 'https://yeony.app/', 'https://yeony.app/play/',
+            'https://yeony.app/portfolio/', 'https://mytyl.app/', 'https://mytyl.app/use/'];
           assert.equal(new Set(apps).size, 9);
           for (const language of ['ko', 'en', 'es', 'fr', 'ja', 'zh']) {
             const file = language === 'ko' ? 'README.md' : 'README.' + language + '.md';
             const profile = readFileSync(file, 'utf8');
             const links = new Set(Array.from(profile.matchAll(/href="([^"]+)"/g), m => m[1]));
-            for (const url of [...apps, 'https://yeon.at/', 'https://yeon.at/play/', 'https://mytyl.app/',
+            for (const url of [...apps, 'https://yeony.app/', 'https://yeony.app/play/', 'https://mytyl.app/',
                 'https://mytyl.app/use/', ...liberal,
-                'https://yeon.at/portfolio/?lang=' + language]) {
+                'https://yeony.app/portfolio/?lang=' + language]) {
               assert(links.has(url), file + ' missing ' + url);
             }
+            assert(profile.includes('alt="Yeony App Creative Suite — '), file + ' missing the Creative Suite name');
             assert(!profile.includes('https://mytyl.app/?open='), file + ' still routes app icons via the Suite');
             assert(!profile.includes('yeon.pro/'), file + ' still links to yeon.pro');
             console.log('Matched profile links in', file);
           }
           const titles = new Map([
             ['https://mytyl.app/use/', '언제까지 참고만 계실 건가요?'],
-            ['https://macguard.yeon.at/', 'MacGuard'],
-            ['https://photo-score.yeon.at/', 'Photo Score'],
-            ['https://film.yeon.at/', 'Film Filter Studio'],
-            ['https://g.yeon.at/', '400자 짤 압축기']
+            ['https://macguard.yeony.app/', 'MacGuard'],
+            ['https://photo-score.yeony.app/', 'Photo Score'],
+            ['https://film.yeony.app/', 'Film Filter Studio'],
+            ['https://g.yeony.app/', '400자 짤 압축기']
           ]);
           // A challenge to the Actions runner cannot confirm availability to a visitor.
           const blocked = (url, status) => {
@@ -60,7 +61,7 @@ jobs:
           };
           const get = url => fetch(url, {redirect:'manual', signal:AbortSignal.timeout(20000), cache:'no-store'});
           async function verify(url) {
-            assert.match(url, /^https:\/\/(?:(?:[a-z0-9-]+\.)?yeon\.at|(?:(?:yacktail|pansamurai)\.)?mytyl\.app)\/[a-z0-9./-]*$/);
+            assert.match(url, /^https:\/\/(?:(?:[a-z0-9-]+\.)?yeony\.app|(?:(?:yacktail|pansamurai)\.)?mytyl\.app)\/[a-z0-9./-]*$/);
             const response = await get(url);
             if (blocked(url, response.status)) {
               await response.body?.cancel();

@@ -20,31 +20,31 @@
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=ff6220a1cec2" /><img src="assets/portfolio/suite/banner.svg?v=f1df073e7a33" width="100%" alt="Yeony Pro Creative Suite — Get started at yeon.at" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=849d75a35e45" /><img src="assets/portfolio/suite/banner.svg?v=3299e7a893e6" width="100%" alt="Yeony App Creative Suite — Get started at yeony.app" /></picture></a></p>
 
 <p align="center"><strong>Extract line art from an illustration or find the chords in a song.</strong><br>From retouching photos to writing a novel, explore six creative apps in one place.<br>Work right in your browser without uploading your files.</p>
 
-<p align="center"><a href="https://illustracy.yeon.at/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeon.at/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeon.at/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeon.at/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeon.at/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeon.at/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeony.app/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeony.app/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeony.app/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeony.app/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeony.app/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
-<p align="center"><a href="https://yeon.at/"><strong>Get started at yeon.at ↗</strong></a> · <a href="https://yeon.at/#install">Installation guide</a></p>
+<p align="center"><a href="https://yeony.app/"><strong>Get started at yeony.app ↗</strong></a> · <a href="https://yeony.app/#install">Installation guide</a></p>
 
-<p align="center"><a href="https://yeon.at/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/play-mobile.svg?v=aaf4c364dec6" /><img src="assets/portfolio/en/play.svg?v=54dc2bb8eedb" width="100%" alt="How long will you keep dreaming about it? — Try all six apps in Korean" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/play-mobile.svg?v=05af85cbd367" /><img src="assets/portfolio/en/play.svg?v=b8dd37723807" width="100%" alt="How long will you keep dreaming about it? — Try all six apps in Korean" /></picture></a></p>
 
-<p align="center">Color a fish, edit a sunset photo, and play a backing track with four chords.<br><a href="https://yeon.at/play/"><strong>Try all six apps in Korean ↗</strong></a></p>
+<p align="center">Color a fish, edit a sunset photo, and play a backing track with four chords.<br><a href="https://yeony.app/play/"><strong>Try all six apps in Korean ↗</strong></a></p>
 
 ---
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/hero-mobile.svg?v=5" /><img src="assets/portfolio/en/hero.svg?v=5" width="100%" alt="Yeony — Ideas. In motion." /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=en"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/hero-mobile.svg?v=5" /><img src="assets/portfolio/en/hero.svg?v=5" width="100%" alt="Yeony — Ideas. In motion." /></picture></a></p>
 
 <p align="center"><strong>Your browser is your studio. No file uploads needed.</strong></p>
 
 <p align="center"><strong>I designed and developed every program independently from scratch, without using other programs as references.</strong><br>Yeony · Velbitty</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en"><strong>Open the full experience ↗</strong></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=en"><strong>Open the full experience ↗</strong></a></p>
 
 <p align="center">Preview here. Interact on the full website.</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/gallery-mobile.svg?v=1" /><img src="assets/portfolio/en/gallery.svg?v=1" width="100%" alt="Where the senses move." /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=en#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/gallery-mobile.svg?v=1" /><img src="assets/portfolio/en/gallery.svg?v=1" width="100%" alt="Where the senses move." /></picture></a></p>
 
 <a id="projects"></a>
 
@@ -52,23 +52,23 @@
 
 In automatic mode, the tools analyse each photo or track as it opens and select a preset to suit the file.
 
-<p align="center"><a href="https://illustracy.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/en/illustracy.svg?v=2" width="100%" alt="Illustracy — Beyond the flat image. Separate even the background and rough sketch. Edit ink, colour and shadows independently in a layered PSD." /></picture></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/en/illustracy.svg?v=2" width="100%" alt="Illustracy — Beyond the flat image. Separate even the background and rough sketch. Edit ink, colour and shadows independently in a layered PSD." /></picture></a></p>
 
-<p align="center"><a href="https://scanner.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posity-mobile.svg?v=2" /><img src="assets/portfolio/en/posity.svg?v=2" width="100%" alt="Posity — Bring memory to light. Scan film negatives in standard mode or use Ai+ for digital prints in sRGB. Colour and exposure adapt to each frame." /></picture></a></p>
+<p align="center"><a href="https://scanner.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posity-mobile.svg?v=2" /><img src="assets/portfolio/en/posity.svg?v=2" width="100%" alt="Posity — Bring memory to light. Scan film negatives in standard mode or use Ai+ for digital prints in sRGB. Colour and exposure adapt to each frame." /></picture></a></p>
 
-<p align="center"><a href="https://chordity.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/chordity-mobile.svg?v=2" /><img src="assets/portfolio/en/chordity.svg?v=2" width="100%" alt="Chordity — See the harmony. Chordity extracts chords, beats and strums from music and plays them on piano, guitar and drums." /></picture></a></p>
+<p align="center"><a href="https://chordity.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/chordity-mobile.svg?v=2" /><img src="assets/portfolio/en/chordity.svg?v=2" width="100%" alt="Chordity — See the harmony. Chordity extracts chords, beats and strums from music and plays them on piano, guitar and drums." /></picture></a></p>
 
-<p align="center"><a href="https://efx.yeon.at/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/en/analog-soul.svg?v=2" width="100%" alt="Analog Soul — Give sound a pulse. Shape tone and space, synthesise high frequencies by preset and export a 384 kHz, 32-bit float WAV." /></picture></a></p>
+<p align="center"><a href="https://efx.yeony.app/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/en/analog-soul.svg?v=2" width="100%" alt="Analog Soul — Give sound a pulse. Shape tone and space, synthesise high frequencies by preset and export a 384 kHz, 32-bit float WAV." /></picture></a></p>
 
-<p align="center"><a href="https://upscaly.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/en/upscaly.svg?v=2" width="100%" alt="Upscaly — Small details. Big difference. Automatic presets bring out fine lines and smooth curves as you enlarge an image." /></picture></a></p>
+<p align="center"><a href="https://upscaly.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/en/upscaly.svg?v=2" width="100%" alt="Upscaly — Small details. Big difference. Automatic presets bring out fine lines and smooth curves as you enlarge an image." /></picture></a></p>
 
-<p align="center"><a href="https://film.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/en/film-filter-studio.svg?v=1" width="100%" alt="Film Filter Studio — Today, in yesterday’s color. Film color, grain and halation. Give your images another atmosphere." /></picture></a></p>
+<p align="center"><a href="https://film.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/en/film-filter-studio.svg?v=1" width="100%" alt="Film Filter Studio — Today, in yesterday’s color. Film color, grain and halation. Give your images another atmosphere." /></picture></a></p>
 
-<p align="center"><a href="https://macguard.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/macguard-mobile.svg?v=1" /><img src="assets/portfolio/en/macguard.svg?v=1" width="100%" alt="MacGuard — Keep watch over your space. PIN-lock a browser page. Detect changes and keep an event log." /></picture></a></p>
+<p align="center"><a href="https://macguard.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/macguard-mobile.svg?v=1" /><img src="assets/portfolio/en/macguard.svg?v=1" width="100%" alt="MacGuard — Keep watch over your space. PIN-lock a browser page. Detect changes and keep an event log." /></picture></a></p>
 
-<p align="center"><a href="https://photo-score.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/en/photo-scorer.svg?v=1" width="100%" alt="Photo Scorer — A good photo has its reasons. Seven ways to read a photo. Pixel- and rule-based scores with improvement tips." /></picture></a></p>
+<p align="center"><a href="https://photo-score.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/en/photo-scorer.svg?v=1" width="100%" alt="Photo Scorer — A good photo has its reasons. Seven ways to read a photo. Pixel- and rule-based scores with improvement tips." /></picture></a></p>
 
-<p align="center"><a href="https://posty.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posty-mobile.svg?v=2" /><img src="assets/portfolio/en/posty.svg?v=2" width="100%" alt="Posty — From plot to page. Turn a synopsis into a Korean novel offline. Edit each chapter and export the draft to Word." /></picture></a></p>
+<p align="center"><a href="https://posty.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/en/posty-mobile.svg?v=2" /><img src="assets/portfolio/en/posty.svg?v=2" width="100%" alt="Posty — From plot to page. Turn a synopsis into a Korean novel offline. Edit each chapter and export the draft to Word." /></picture></a></p>
 
 ### Comparisons after development
 
@@ -267,4 +267,4 @@ These are the standards I want to uphold so needed features work reliably across
 
 <p align="center"><strong>Small tools. Lasting change.</strong></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=en">Open the full experience ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=en">Open the full experience ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>

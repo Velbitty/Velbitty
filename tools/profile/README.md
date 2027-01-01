@@ -6,7 +6,7 @@ the current six READMEs and responsive animated SVGs. The historical
 See [the portfolio source documentation](../portfolio/README.md).
 
 The GitHub profile uses SVG previews linked to the full interactive website at
-<https://yeon.at/portfolio/>. The existing root website and PWA are preserved.
+<https://yeony.app/portfolio/>. The existing root website and PWA are preserved.
 Use `python3 tools/profile/build.py --legacy` only to reproduce the previous
 artwork and READMEs. The original documentation below describes that edition.
 

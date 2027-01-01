@@ -20,31 +20,31 @@
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=ff6220a1cec2" /><img src="assets/portfolio/suite/banner.svg?v=f1df073e7a33" width="100%" alt="Yeony Pro Creative Suite — yeon.at で始める" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=849d75a35e45" /><img src="assets/portfolio/suite/banner.svg?v=3299e7a893e6" width="100%" alt="Yeony App Creative Suite — yeony.app で始める" /></picture></a></p>
 
 <p align="center"><strong>イラストから線画を、好きな曲からコードを。</strong><br>写真の補正から小説の執筆まで、6つの創作アプリをひとつにまとめました。<br>ファイルをアップロードせずに、ブラウザですぐに始められます。</p>
 
-<p align="center"><a href="https://illustracy.yeon.at/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeon.at/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeon.at/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeon.at/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeon.at/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeon.at/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeony.app/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeony.app/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeony.app/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeony.app/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeony.app/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
-<p align="center"><a href="https://yeon.at/"><strong>yeon.at で始める ↗</strong></a> · <a href="https://yeon.at/#install">インストール方法</a></p>
+<p align="center"><a href="https://yeony.app/"><strong>yeony.app で始める ↗</strong></a> · <a href="https://yeony.app/#install">インストール方法</a></p>
 
-<p align="center"><a href="https://yeon.at/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/play-mobile.svg?v=54707ac87ff1" /><img src="assets/portfolio/ja/play.svg?v=42b1373d7204" width="100%" alt="いつまで想像だけで終わらせますか？ — 6つのアプリを体験する（韓国語）" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/play-mobile.svg?v=4051063d5fa5" /><img src="assets/portfolio/ja/play.svg?v=fd5eeab92f23" width="100%" alt="いつまで想像だけで終わらせますか？ — 6つのアプリを体験する（韓国語）" /></picture></a></p>
 
-<p align="center">魚に色を塗り、夕焼けの写真を補正して、4つのコードで伴奏を作ってみましょう。<br><a href="https://yeon.at/play/"><strong>6つのアプリを体験する（韓国語） ↗</strong></a></p>
+<p align="center">魚に色を塗り、夕焼けの写真を補正して、4つのコードで伴奏を作ってみましょう。<br><a href="https://yeony.app/play/"><strong>6つのアプリを体験する（韓国語） ↗</strong></a></p>
 
 ---
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ja"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/hero-mobile.svg?v=5" /><img src="assets/portfolio/ja/hero.svg?v=5" width="100%" alt="ヨニ — 発想を、 感覚へ。" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ja"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/hero-mobile.svg?v=5" /><img src="assets/portfolio/ja/hero.svg?v=5" width="100%" alt="ヨニ — 発想を、 感覚へ。" /></picture></a></p>
 
 <p align="center"><strong>ファイルをアップロードせずに、ブラウザが制作スタジオに。</strong></p>
 
 <p align="center"><strong>ほかのプログラムを参考にせず、すべてのプログラムをゼロから独自に設計し、開発しました。</strong><br>Yeony · Velbitty</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ja"><strong>体験ページを開く ↗</strong></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ja"><strong>体験ページを開く ↗</strong></a></p>
 
 <p align="center">ここではプレビュー。操作は体験ページで。</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ja#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/gallery-mobile.svg?v=1" /><img src="assets/portfolio/ja/gallery.svg?v=1" width="100%" alt="感覚が動き出す。" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ja#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/gallery-mobile.svg?v=1" /><img src="assets/portfolio/ja/gallery.svg?v=1" width="100%" alt="感覚が動き出す。" /></picture></a></p>
 
 <a id="projects"></a>
 
@@ -52,23 +52,23 @@
 
 自動モードではファイルを開くと写真や音源の特徴を読み取り、最適なプリセットを選びます。
 
-<p align="center"><a href="https://illustracy.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/ja/illustracy.svg?v=2" width="100%" alt="イラストレイシー — 1枚の、その先へ。 一枚の絵から背景やラフまで分離。線画、彩色、影を個別に編集できるPSDに保存します。" /></picture></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/ja/illustracy.svg?v=2" width="100%" alt="イラストレイシー — 1枚の、その先へ。 一枚の絵から背景やラフまで分離。線画、彩色、影を個別に編集できるPSDに保存します。" /></picture></a></p>
 
-<p align="center"><a href="https://scanner.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/posity-mobile.svg?v=2" /><img src="assets/portfolio/ja/posity.svg?v=2" width="100%" alt="ポジティ — 記憶を、再び光へ。 通常はネガフィルムのスキャン、Ai+ではデジタルプリント用のsRGB色空間に合わせ、コマごとに色と露出を調整します。" /></picture></a></p>
+<p align="center"><a href="https://scanner.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/posity-mobile.svg?v=2" /><img src="assets/portfolio/ja/posity.svg?v=2" width="100%" alt="ポジティ — 記憶を、再び光へ。 通常はネガフィルムのスキャン、Ai+ではデジタルプリント用のsRGB色空間に合わせ、コマごとに色と露出を調整します。" /></picture></a></p>
 
-<p align="center"><a href="https://chordity.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/chordity-mobile.svg?v=2" /><img src="assets/portfolio/ja/chordity.svg?v=2" width="100%" alt="コーディティ — 音の中の和音を見る。 楽曲からコード、ビート、ストロークを自動抽出し、ピアノやギター、ドラムで演奏します。" /></picture></a></p>
+<p align="center"><a href="https://chordity.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/chordity-mobile.svg?v=2" /><img src="assets/portfolio/ja/chordity.svg?v=2" width="100%" alt="コーディティ — 音の中の和音を見る。 楽曲からコード、ビート、ストロークを自動抽出し、ピアノやギター、ドラムで演奏します。" /></picture></a></p>
 
-<p align="center"><a href="https://efx.yeon.at/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/ja/analog-soul.svg?v=2" width="100%" alt="アナログ・ソウル — 音に、体温を。 音色と空間を整え、プリセットに応じて超高域を合成。384 kHz・32ビット浮動小数点WAVに書き出します。" /></picture></a></p>
+<p align="center"><a href="https://efx.yeony.app/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/ja/analog-soul.svg?v=2" width="100%" alt="アナログ・ソウル — 音に、体温を。 音色と空間を整え、プリセットに応じて超高域を合成。384 kHz・32ビット浮動小数点WAVに書き出します。" /></picture></a></p>
 
-<p align="center"><a href="https://upscaly.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/ja/upscaly.svg?v=2" width="100%" alt="アップスケーリー — 小さな細部。大きな違い。 画像に合うプリセットを自動選択。細い線はくっきり、曲線は滑らかに拡大します。" /></picture></a></p>
+<p align="center"><a href="https://upscaly.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/ja/upscaly.svg?v=2" width="100%" alt="アップスケーリー — 小さな細部。大きな違い。 画像に合うプリセットを自動選択。細い線はくっきり、曲線は滑らかに拡大します。" /></picture></a></p>
 
-<p align="center"><a href="https://film.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/ja/film-filter-studio.svg?v=1" width="100%" alt="フィルムフィルタースタジオ — 今日に、昨日の色を。 フィルムの色、粒子、光のにじみ。写真に新しい空気を。" /></picture></a></p>
+<p align="center"><a href="https://film.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/ja/film-filter-studio.svg?v=1" width="100%" alt="フィルムフィルタースタジオ — 今日に、昨日の色を。 フィルムの色、粒子、光のにじみ。写真に新しい空気を。" /></picture></a></p>
 
-<p align="center"><a href="https://macguard.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/macguard-mobile.svg?v=1" /><img src="assets/portfolio/ja/macguard.svg?v=1" width="100%" alt="マックガード — あなたの場所を見守る。 ブラウザのページをPINでロック。変化を検知して記録します。" /></picture></a></p>
+<p align="center"><a href="https://macguard.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/macguard-mobile.svg?v=1" /><img src="assets/portfolio/ja/macguard.svg?v=1" width="100%" alt="マックガード — あなたの場所を見守る。 ブラウザのページをPINでロック。変化を検知して記録します。" /></picture></a></p>
 
-<p align="center"><a href="https://photo-score.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/ja/photo-scorer.svg?v=1" width="100%" alt="フォトスコアラー — いい写真には、理由がある。 写真を見る7つの視点。画素とルールに基づく評価と改善のヒント。" /></picture></a></p>
+<p align="center"><a href="https://photo-score.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/ja/photo-scorer.svg?v=1" width="100%" alt="フォトスコアラー — いい写真には、理由がある。 写真を見る7つの視点。画素とルールに基づく評価と改善のヒント。" /></picture></a></p>
 
-<p align="center"><a href="https://posty.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/posty-mobile.svg?v=2" /><img src="assets/portfolio/ja/posty.svg?v=2" width="100%" alt="ポスティ — 一行から、一冊へ。 あらすじから韓国語小説の草稿をオフラインで作成し、章ごとに編集してWordに出力します。" /></picture></a></p>
+<p align="center"><a href="https://posty.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/ja/posty-mobile.svg?v=2" /><img src="assets/portfolio/ja/posty.svg?v=2" width="100%" alt="ポスティ — 一行から、一冊へ。 あらすじから韓国語小説の草稿をオフラインで作成し、章ごとに編集してWordに出力します。" /></picture></a></p>
 
 ### 開発後の比較と測定
 
@@ -267,4 +267,4 @@ v1.26.7は合成伴奏48曲の1,536拍中1,488拍で根音が一致。巻弦と�
 
 <p align="center"><strong>小さな道具。長く残る変化。</strong></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=ja">体験ページを開く ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=ja">体験ページを開く ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>

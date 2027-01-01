@@ -20,31 +20,31 @@
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=ff6220a1cec2" /><img src="assets/portfolio/suite/banner.svg?v=f1df073e7a33" width="100%" alt="Yeony Pro Creative Suite — Empezar en yeon.at" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=849d75a35e45" /><img src="assets/portfolio/suite/banner.svg?v=3299e7a893e6" width="100%" alt="Yeony App Creative Suite — Empezar en yeony.app" /></picture></a></p>
 
 <p align="center"><strong>Separa los trazos de una ilustración o descubre los acordes de una canción.</strong><br>Desde retocar fotos hasta escribir una novela, tienes seis aplicaciones creativas en un solo lugar.<br>Trabaja en tu navegador sin subir tus archivos.</p>
 
-<p align="center"><a href="https://illustracy.yeon.at/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeon.at/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeon.at/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeon.at/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeon.at/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeon.at/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeony.app/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeony.app/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeony.app/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeony.app/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeony.app/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
-<p align="center"><a href="https://yeon.at/"><strong>Empezar en yeon.at ↗</strong></a> · <a href="https://yeon.at/#install">Guía de instalación</a></p>
+<p align="center"><a href="https://yeony.app/"><strong>Empezar en yeony.app ↗</strong></a> · <a href="https://yeony.app/#install">Guía de instalación</a></p>
 
-<p align="center"><a href="https://yeon.at/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/play-mobile.svg?v=1b1812689fa2" /><img src="assets/portfolio/es/play.svg?v=fdebf6bde37f" width="100%" alt="¿Hasta cuándo vas a seguir solo soñando? — Probar las seis aplicaciones en coreano" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/play-mobile.svg?v=bc3a126ac3e2" /><img src="assets/portfolio/es/play.svg?v=63da3154a440" width="100%" alt="¿Hasta cuándo vas a seguir solo soñando? — Probar las seis aplicaciones en coreano" /></picture></a></p>
 
-<p align="center">Colorea un pez, retoca una foto del atardecer y crea un acompañamiento con cuatro acordes.<br><a href="https://yeon.at/play/"><strong>Probar las seis aplicaciones en coreano ↗</strong></a></p>
+<p align="center">Colorea un pez, retoca una foto del atardecer y crea un acompañamiento con cuatro acordes.<br><a href="https://yeony.app/play/"><strong>Probar las seis aplicaciones en coreano ↗</strong></a></p>
 
 ---
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=es"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/hero-mobile.svg?v=5" /><img src="assets/portfolio/es/hero.svg?v=5" width="100%" alt="Yeony — Ideas que se sienten." /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=es"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/hero-mobile.svg?v=5" /><img src="assets/portfolio/es/hero.svg?v=5" width="100%" alt="Yeony — Ideas que se sienten." /></picture></a></p>
 
 <p align="center"><strong>Tu navegador se convierte en un taller sin subir archivos a un servidor.</strong></p>
 
 <p align="center"><strong>Diseñé y desarrollé todos los programas de forma independiente, desde cero y sin tomar otros programas como referencia.</strong><br>Yeony · Velbitty</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=es"><strong>Abrir la experiencia completa ↗</strong></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=es"><strong>Abrir la experiencia completa ↗</strong></a></p>
 
 <p align="center">Una vista previa aquí. Interacción en la web.</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=es#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/gallery-mobile.svg?v=1" /><img src="assets/portfolio/es/gallery.svg?v=1" width="100%" alt="Los sentidos en movimiento." /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=es#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/gallery-mobile.svg?v=1" /><img src="assets/portfolio/es/gallery.svg?v=1" width="100%" alt="Los sentidos en movimiento." /></picture></a></p>
 
 <a id="projects"></a>
 
@@ -52,23 +52,23 @@
 
 En modo automático, las herramientas analizan cada foto o pista al abrirla y eligen un ajuste adecuado para el archivo.
 
-<p align="center"><a href="https://illustracy.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/es/illustracy.svg?v=2" width="100%" alt="Illustracy — Más allá de una sola imagen. Separa incluso el fondo y el boceto. Edita líneas, colores y sombras en un PSD por capas." /></picture></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/es/illustracy.svg?v=2" width="100%" alt="Illustracy — Más allá de una sola imagen. Separa incluso el fondo y el boceto. Edita líneas, colores y sombras en un PSD por capas." /></picture></a></p>
 
-<p align="center"><a href="https://scanner.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/posity-mobile.svg?v=2" /><img src="assets/portfolio/es/posity.svg?v=2" width="100%" alt="Posity — Devuelve la luz al recuerdo. Digitaliza negativos o activa Ai+ para copias digitales en sRGB. El color y la exposición se ajustan en cada toma." /></picture></a></p>
+<p align="center"><a href="https://scanner.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/posity-mobile.svg?v=2" /><img src="assets/portfolio/es/posity.svg?v=2" width="100%" alt="Posity — Devuelve la luz al recuerdo. Digitaliza negativos o activa Ai+ para copias digitales en sRGB. El color y la exposición se ajustan en cada toma." /></picture></a></p>
 
-<p align="center"><a href="https://chordity.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/chordity-mobile.svg?v=2" /><img src="assets/portfolio/es/chordity.svg?v=2" width="100%" alt="Chordity — Ve la armonía. Extrae acordes, pulsos y rasgueos de la música y los interpreta con piano, guitarra y batería." /></picture></a></p>
+<p align="center"><a href="https://chordity.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/chordity-mobile.svg?v=2" /><img src="assets/portfolio/es/chordity.svg?v=2" width="100%" alt="Chordity — Ve la armonía. Extrae acordes, pulsos y rasgueos de la música y los interpreta con piano, guitarra y batería." /></picture></a></p>
 
-<p align="center"><a href="https://efx.yeon.at/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/es/analog-soul.svg?v=2" width="100%" alt="Alma analógica — Dale calidez al sonido. Ajusta el timbre y el espacio, sintetiza agudos según el preset y exporta WAV de 384 kHz y 32 bits flotantes." /></picture></a></p>
+<p align="center"><a href="https://efx.yeony.app/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/es/analog-soul.svg?v=2" width="100%" alt="Alma analógica — Dale calidez al sonido. Ajusta el timbre y el espacio, sintetiza agudos según el preset y exporta WAV de 384 kHz y 32 bits flotantes." /></picture></a></p>
 
-<p align="center"><a href="https://upscaly.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/es/upscaly.svg?v=2" width="100%" alt="Upscaly — Pequeños detalles. Gran diferencia. El ajuste automático realza las líneas finas y suaviza las curvas al ampliar cada imagen." /></picture></a></p>
+<p align="center"><a href="https://upscaly.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/es/upscaly.svg?v=2" width="100%" alt="Upscaly — Pequeños detalles. Gran diferencia. El ajuste automático realza las líneas finas y suaviza las curvas al ampliar cada imagen." /></picture></a></p>
 
-<p align="center"><a href="https://film.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/es/film-filter-studio.svg?v=1" width="100%" alt="Estudio de filtros analógicos — Hoy, con los colores de ayer. Color de película, grano y halos. Otra atmósfera para tus fotos." /></picture></a></p>
+<p align="center"><a href="https://film.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/es/film-filter-studio.svg?v=1" width="100%" alt="Estudio de filtros analógicos — Hoy, con los colores de ayer. Color de película, grano y halos. Otra atmósfera para tus fotos." /></picture></a></p>
 
-<p align="center"><a href="https://macguard.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/macguard-mobile.svg?v=1" /><img src="assets/portfolio/es/macguard.svg?v=1" width="100%" alt="MacGuard — Cuida tu espacio. Bloquea una página con PIN. Detecta cambios y registra eventos." /></picture></a></p>
+<p align="center"><a href="https://macguard.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/macguard-mobile.svg?v=1" /><img src="assets/portfolio/es/macguard.svg?v=1" width="100%" alt="MacGuard — Cuida tu espacio. Bloquea una página con PIN. Detecta cambios y registra eventos." /></picture></a></p>
 
-<p align="center"><a href="https://photo-score.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/es/photo-scorer.svg?v=1" width="100%" alt="Evaluador de fotos — Una buena foto tiene sus razones. Siete miradas sobre una foto. Evaluación por píxeles y reglas, con consejos para mejorar." /></picture></a></p>
+<p align="center"><a href="https://photo-score.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/es/photo-scorer.svg?v=1" width="100%" alt="Evaluador de fotos — Una buena foto tiene sus razones. Siete miradas sobre una foto. Evaluación por píxeles y reglas, con consejos para mejorar." /></picture></a></p>
 
-<p align="center"><a href="https://posty.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/posty-mobile.svg?v=2" /><img src="assets/portfolio/es/posty.svg?v=2" width="100%" alt="Posty — De una idea a un libro. Crea una novela en coreano sin conexión a partir de una sinopsis. Edita cada capítulo y exporta a Word." /></picture></a></p>
+<p align="center"><a href="https://posty.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/es/posty-mobile.svg?v=2" /><img src="assets/portfolio/es/posty.svg?v=2" width="100%" alt="Posty — De una idea a un libro. Crea una novela en coreano sin conexión a partir de una sinopsis. Edita cada capítulo y exporta a Word." /></picture></a></p>
 
 ### Comparaciones tras el desarrollo
 
@@ -267,4 +267,4 @@ Son los criterios que quiero respetar para que las funciones necesarias sean fia
 
 <p align="center"><strong>Pequeñas herramientas. Cambios que quedan.</strong></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=es">Abrir la experiencia completa ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=es">Abrir la experiencia completa ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>

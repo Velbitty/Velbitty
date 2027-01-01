@@ -20,31 +20,31 @@
 
 <a id="yeony-pro-creative-suite"></a>
 
-<p align="center"><a href="https://yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=ff6220a1cec2" /><img src="assets/portfolio/suite/banner.svg?v=f1df073e7a33" width="100%" alt="Yeony Pro Creative Suite — 在 yeon.at 开始创作" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/suite/banner-mobile.svg?v=849d75a35e45" /><img src="assets/portfolio/suite/banner.svg?v=3299e7a893e6" width="100%" alt="Yeony App Creative Suite — 在 yeony.app 开始创作" /></picture></a></p>
 
 <p align="center"><strong>从插画中提取线稿，从歌曲中识别和弦。</strong><br>从修饰照片到撰写小说，六款创作应用汇聚一处。<br>无需上传文件，打开浏览器即可开始创作。</p>
 
-<p align="center"><a href="https://illustracy.yeon.at/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeon.at/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeon.at/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeon.at/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeon.at/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeon.at/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/" title="Illustracy"><img src="assets/portfolio/suite/illustracy.svg?v=1970175ff32d" width="16%" alt="Illustracy" /></a><a href="https://scanner.yeony.app/" title="Posity"><img src="assets/portfolio/suite/posity.svg?v=a3b89175cae5" width="16%" alt="Posity" /></a><a href="https://chordity.yeony.app/" title="Chordity"><img src="assets/portfolio/suite/chordity.svg?v=dc9848bdf6be" width="16%" alt="Chordity" /></a><a href="https://posty.yeony.app/" title="Posty"><img src="assets/portfolio/suite/posty.svg?v=f078771c30ea" width="16%" alt="Posty" /></a><a href="https://efx.yeony.app/analog-soul-dsp.html" title="Analog Soul"><img src="assets/portfolio/suite/analog-soul.svg?v=b30effb4f41a" width="16%" alt="Analog Soul" /></a><a href="https://upscaly.yeony.app/" title="Upscaly"><img src="assets/portfolio/suite/upscaly.svg?v=bb80bd8b7a72" width="16%" alt="Upscaly" /></a></p>
 
-<p align="center"><a href="https://yeon.at/"><strong>在 yeon.at 开始创作 ↗</strong></a> · <a href="https://yeon.at/#install">安装指南</a></p>
+<p align="center"><a href="https://yeony.app/"><strong>在 yeony.app 开始创作 ↗</strong></a> · <a href="https://yeony.app/#install">安装指南</a></p>
 
-<p align="center"><a href="https://yeon.at/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/play-mobile.svg?v=ca17a76dcabd" /><img src="assets/portfolio/zh/play.svg?v=65c552299aa6" width="100%" alt="你还打算只想不做到什么时候？ — 体验六款应用（韩语）" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/play/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/play-mobile.svg?v=b8f235c3deb7" /><img src="assets/portfolio/zh/play.svg?v=e1560f73dffb" width="100%" alt="你还打算只想不做到什么时候？ — 体验六款应用（韩语）" /></picture></a></p>
 
-<p align="center">给小鱼上色，调出晚霞的色彩，再用四个和弦编一段伴奏。<br><a href="https://yeon.at/play/"><strong>体验六款应用（韩语） ↗</strong></a></p>
+<p align="center">给小鱼上色，调出晚霞的色彩，再用四个和弦编一段伴奏。<br><a href="https://yeony.app/play/"><strong>体验六款应用（韩语） ↗</strong></a></p>
 
 ---
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=zh"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/hero-mobile.svg?v=5" /><img src="assets/portfolio/zh/hero.svg?v=5" width="100%" alt="延 — 让灵感， 触手可及。" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=zh"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/hero-mobile.svg?v=5" /><img src="assets/portfolio/zh/hero.svg?v=5" width="100%" alt="延 — 让灵感， 触手可及。" /></picture></a></p>
 
 <p align="center"><strong>无需上传文件，浏览器就是你的工作室。</strong></p>
 
 <p align="center"><strong>我没有参考其他程序，所有程序都是我从零开始独立设计和开发的。</strong><br>Yeony · Velbitty</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=zh"><strong>打开完整体验 ↗</strong></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=zh"><strong>打开完整体验 ↗</strong></a></p>
 
 <p align="center">此处预览，完整网页支持交互操作。</p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=zh#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/gallery-mobile.svg?v=1" /><img src="assets/portfolio/zh/gallery.svg?v=1" width="100%" alt="感官，动起来。" /></picture></a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=zh#projects"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/gallery-mobile.svg?v=1" /><img src="assets/portfolio/zh/gallery.svg?v=1" width="100%" alt="感官，动起来。" /></picture></a></p>
 
 <a id="projects"></a>
 
@@ -52,23 +52,23 @@
 
 在自动模式下，打开文件时即可分析照片或音轨的特点，自动选择适合的预设。
 
-<p align="center"><a href="https://illustracy.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/zh/illustracy.svg?v=2" width="100%" alt="伊拉斯特拉西 — 一张图，不止一种可能。 从一张插画中分离出背景和草稿，并保存为可单独编辑线稿、上色和阴影的分层 PSD。" /></picture></a></p>
+<p align="center"><a href="https://illustracy.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/illustracy-mobile.svg?v=2" /><img src="assets/portfolio/zh/illustracy.svg?v=2" width="100%" alt="伊拉斯特拉西 — 一张图，不止一种可能。 从一张插画中分离出背景和草稿，并保存为可单独编辑线稿、上色和阴影的分层 PSD。" /></picture></a></p>
 
-<p align="center"><a href="https://scanner.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/posity-mobile.svg?v=2" /><img src="assets/portfolio/zh/posity.svg?v=2" width="100%" alt="波西蒂 — 让记忆，再次发光。 普通模式扫描胶片负片，Ai+ 使用数码冲印的 sRGB 色彩空间，逐帧调整颜色和曝光。" /></picture></a></p>
+<p align="center"><a href="https://scanner.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/posity-mobile.svg?v=2" /><img src="assets/portfolio/zh/posity.svg?v=2" width="100%" alt="波西蒂 — 让记忆，再次发光。 普通模式扫描胶片负片，Ai+ 使用数码冲印的 sRGB 色彩空间，逐帧调整颜色和曝光。" /></picture></a></p>
 
-<p align="center"><a href="https://chordity.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/chordity-mobile.svg?v=2" /><img src="assets/portfolio/zh/chordity.svg?v=2" width="100%" alt="科迪蒂 — 看见声音里的和弦。 自动提取音乐中的和弦、节拍和扫弦节奏，用钢琴、吉他和鼓等乐器演奏。" /></picture></a></p>
+<p align="center"><a href="https://chordity.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/chordity-mobile.svg?v=2" /><img src="assets/portfolio/zh/chordity.svg?v=2" width="100%" alt="科迪蒂 — 看见声音里的和弦。 自动提取音乐中的和弦、节拍和扫弦节奏，用钢琴、吉他和鼓等乐器演奏。" /></picture></a></p>
 
-<p align="center"><a href="https://efx.yeon.at/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/zh/analog-soul.svg?v=2" width="100%" alt="模拟之魂 — 给声音，一点温度。 调整音色与空间感，按预设合成超高频，导出 384 kHz、32 位浮点 WAV。" /></picture></a></p>
+<p align="center"><a href="https://efx.yeony.app/analog-soul-dsp.html"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/analog-soul-mobile.svg?v=2" /><img src="assets/portfolio/zh/analog-soul.svg?v=2" width="100%" alt="模拟之魂 — 给声音，一点温度。 调整音色与空间感，按预设合成超高频，导出 384 kHz、32 位浮点 WAV。" /></picture></a></p>
 
-<p align="center"><a href="https://upscaly.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/zh/upscaly.svg?v=2" width="100%" alt="阿普斯凯利 — 小细节。大不同。 自动选择适合图像的预设，放大后细线更清晰，曲线更流畅。" /></picture></a></p>
+<p align="center"><a href="https://upscaly.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/upscaly-mobile.svg?v=2" /><img src="assets/portfolio/zh/upscaly.svg?v=2" width="100%" alt="阿普斯凯利 — 小细节。大不同。 自动选择适合图像的预设，放大后细线更清晰，曲线更流畅。" /></picture></a></p>
 
-<p align="center"><a href="https://film.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/zh/film-filter-studio.svg?v=1" width="100%" alt="胶片滤镜工作室 — 以昨日色彩，记录今天。 胶片色彩、颗粒与光晕。为照片换一种氛围。" /></picture></a></p>
+<p align="center"><a href="https://film.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/film-filter-studio-mobile.svg?v=1" /><img src="assets/portfolio/zh/film-filter-studio.svg?v=1" width="100%" alt="胶片滤镜工作室 — 以昨日色彩，记录今天。 胶片色彩、颗粒与光晕。为照片换一种氛围。" /></picture></a></p>
 
-<p align="center"><a href="https://macguard.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/macguard-mobile.svg?v=1" /><img src="assets/portfolio/zh/macguard.svg?v=1" width="100%" alt="Mac 守护 — 守护你的位置。 以PIN锁定浏览器页面，检测并记录变化。" /></picture></a></p>
+<p align="center"><a href="https://macguard.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/macguard-mobile.svg?v=1" /><img src="assets/portfolio/zh/macguard.svg?v=1" width="100%" alt="Mac 守护 — 守护你的位置。 以PIN锁定浏览器页面，检测并记录变化。" /></picture></a></p>
 
-<p align="center"><a href="https://photo-score.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/zh/photo-scorer.svg?v=1" width="100%" alt="照片评分器 — 好照片，自有道理。 用七个角度读懂照片。基于像素与规则评分，给出改进建议。" /></picture></a></p>
+<p align="center"><a href="https://photo-score.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/photo-scorer-mobile.svg?v=1" /><img src="assets/portfolio/zh/photo-scorer.svg?v=1" width="100%" alt="照片评分器 — 好照片，自有道理。 用七个角度读懂照片。基于像素与规则评分，给出改进建议。" /></picture></a></p>
 
-<p align="center"><a href="https://posty.yeon.at/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/posty-mobile.svg?v=2" /><img src="assets/portfolio/zh/posty.svg?v=2" width="100%" alt="Posty — 从一行到一本书。 从故事梗概离线生成韩语小说初稿，逐章修改后导出 Word 文档。" /></picture></a></p>
+<p align="center"><a href="https://posty.yeony.app/"><picture><source media="(max-width: 640px)" srcset="assets/portfolio/zh/posty-mobile.svg?v=2" /><img src="assets/portfolio/zh/posty.svg?v=2" width="100%" alt="Posty — 从一行到一本书。 从故事梗概离线生成韩语小说初稿，逐章修改后导出 Word 文档。" /></picture></a></p>
 
 ### 开发完成后的对比与测量
 
@@ -267,4 +267,4 @@ v1.26.7 在 48 首合成伴奏的 1,536 拍中正确识别了 1,488 拍的根音
 
 <p align="center"><strong>小工具。长久的改变。</strong></p>
 
-<p align="center"><a href="https://yeon.at/portfolio/?lang=zh">打开完整体验 ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://yeony.app/portfolio/?lang=zh">打开完整体验 ↗</a> · <a href="https://github.com/Velbitty?tab=repositories">GitHub</a></p>
