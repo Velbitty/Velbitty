@@ -8,7 +8,7 @@
 
 <p align="center"><strong>用 Yacktail 记录症状，用 Pansamurai 梳理事情的经过。</strong><br>整理就诊时想问的问题和法律咨询时需要的记录。</p>
 
-<p align="center"><a href="https://mytyl.app/?open=yacktail" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://mytyl.app/?open=pansamurai" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
+<p align="center"><a href="https://yacktail.mytyl.app/" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://pansamurai.mytyl.app/" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
 
 <p align="center"><a href="https://mytyl.app/"><strong>在 mytyl.app 开始使用 ↗</strong></a> · <a href="https://mytyl.app/#install">安装指南</a></p>
 

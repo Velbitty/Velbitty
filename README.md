@@ -8,7 +8,7 @@
 
 <p align="center"><strong>증상은 약테일에, 사건의 경위는 판사무라이에.</strong><br>진료 전에 물어볼 질문과 법률 상담에 필요한 기록을 정리해 보세요.</p>
 
-<p align="center"><a href="https://mytyl.app/?open=yacktail" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://mytyl.app/?open=pansamurai" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
+<p align="center"><a href="https://yacktail.mytyl.app/" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://pansamurai.mytyl.app/" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
 
 <p align="center"><a href="https://mytyl.app/"><strong>mytyl.app에서 시작하기 ↗</strong></a> · <a href="https://mytyl.app/#install">설치 안내</a></p>
 

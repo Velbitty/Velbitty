@@ -8,7 +8,7 @@
 
 <p align="center"><strong>Anota tus síntomas en Yacktail y relata los hechos en Pansamurai.</strong><br>Prepara tus preguntas para la consulta médica y tus notas para una consulta jurídica.</p>
 
-<p align="center"><a href="https://mytyl.app/?open=yacktail" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://mytyl.app/?open=pansamurai" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
+<p align="center"><a href="https://yacktail.mytyl.app/" title="Yacktail"><img src="assets/portfolio/liberal/yacktail.svg?v=ba4954bea15b" width="20%" alt="Yacktail (Yt)" /></a><a href="https://pansamurai.mytyl.app/" title="Pansamurai"><img src="assets/portfolio/liberal/pansamurai.svg?v=d0c96c5d8b2e" width="20%" alt="Pansamurai (Ps)" /></a></p>
 
 <p align="center"><a href="https://mytyl.app/"><strong>Empezar en mytyl.app ↗</strong></a> · <a href="https://mytyl.app/#install">Guía de instalación</a></p>
 

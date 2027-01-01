@@ -441,7 +441,7 @@ def liberal_promo(lang):
  for slug,name in suite.LIBERAL.items():
   mark={'yacktail':'Yt','pansamurai':'Ps'}[slug]
   src=suite_src(slug,'liberal')
-  icons.append(f'<a href="{LIBERAL_URL}?open={slug}" title="{name}"><img src="{src}" width="20%" alt="{name} ({mark})" /></a>')
+  icons.append(f'<a href="https://{slug}.mytyl.app/" title="{name}"><img src="{src}" width="20%" alt="{name} ({mark})" /></a>')
  use=LIBERAL_URL+'use/'
  return [
   '<a id="yeony-pro-liberal-suite"></a>',

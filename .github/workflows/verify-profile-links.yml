@@ -28,7 +28,8 @@ jobs:
           import {readFileSync} from 'node:fs';
           import assert from 'node:assert/strict';
           const apps = Object.values(JSON.parse(readFileSync('tools/portfolio/app-urls.json', 'utf8')));
-          const pages = [...apps, 'https://g.yeon.at/', 'https://yeon.at/', 'https://yeon.at/play/',
+          const liberal = ['https://yacktail.mytyl.app/', 'https://pansamurai.mytyl.app/'];
+          const pages = [...apps, ...liberal, 'https://g.yeon.at/', 'https://yeon.at/', 'https://yeon.at/play/',
             'https://yeon.at/portfolio/', 'https://mytyl.app/', 'https://mytyl.app/use/'];
           assert.equal(new Set(apps).size, 9);
           for (const language of ['ko', 'en', 'es', 'fr', 'ja', 'zh']) {
@@ -36,10 +37,11 @@ jobs:
             const profile = readFileSync(file, 'utf8');
             const links = new Set(Array.from(profile.matchAll(/href="([^"]+)"/g), m => m[1]));
             for (const url of [...apps, 'https://yeon.at/', 'https://yeon.at/play/', 'https://mytyl.app/',
-                'https://mytyl.app/use/', 'https://mytyl.app/?open=yacktail', 'https://mytyl.app/?open=pansamurai',
+                'https://mytyl.app/use/', ...liberal,
                 'https://yeon.at/portfolio/?lang=' + language]) {
               assert(links.has(url), file + ' missing ' + url);
             }
+            assert(!profile.includes('https://mytyl.app/?open='), file + ' still routes app icons via the Suite');
             assert(!profile.includes('yeon.pro/'), file + ' still links to yeon.pro');
             console.log('Matched profile links in', file);
           }
@@ -58,7 +60,7 @@ jobs:
           };
           const get = url => fetch(url, {redirect:'manual', signal:AbortSignal.timeout(20000), cache:'no-store'});
           async function verify(url) {
-            assert.match(url, /^https:\/\/(?:(?:[a-z0-9-]+\.)?yeon\.at|mytyl\.app)\/[a-z0-9./-]*$/);
+            assert.match(url, /^https:\/\/(?:(?:[a-z0-9-]+\.)?yeon\.at|(?:(?:yacktail|pansamurai)\.)?mytyl\.app)\/[a-z0-9./-]*$/);
             const response = await get(url);
             if (blocked(url, response.status)) {
               await response.body?.cancel();
